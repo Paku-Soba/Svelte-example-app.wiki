@@ -1,4 +1,4 @@
-`
+```
 CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm create svelte@latest
 
 create-svelte version 5.3.2
@@ -109,6 +109,6 @@ Forced re-optimization of dependencies
   ➜  Network: use --host to expose
   ➜  press h to show help
 3:21:29 PM [vite] ✨ new dependencies optimized: @neoconfetti/svelte
-3:21:29 PM [vite] ✨ optimized dependencies changed. reloading
+3:21:29 PM [vite] ✨ optimized dependencies changed. reloading    
 
-`
+```
