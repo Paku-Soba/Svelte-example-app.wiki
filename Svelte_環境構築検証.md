@@ -1,4 +1,4 @@
-### SvelteKitプロジェクト作成
+### SvelteKitプロジェクト作成及び起動確認
 * SvelteKitでのプロジェクトの作成を検証する。
    * SvelteによるWebアプリケーション構築にはUI以外の部分を提供するフレームワークのSvelteKitが必要である。
    * `npm create svelte@latest`コマンドラインでSvelteKitでのプロジェクト作成を実行。
@@ -129,7 +129,7 @@ Forced re-optimization of dependencies
 
 ```
 
-### sampleソースコード作成
+### sampleソースコード作成及び動作確認
 * 作成したSvelteKitプロジェクト配下にて、sampleソースコードを作成。
 * ブラウザ上にてサンプルページの動作確認済み。
 
