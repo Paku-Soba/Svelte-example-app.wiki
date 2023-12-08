@@ -133,19 +133,24 @@ Forced re-optimization of dependencies
 * 作成したSvelteKitプロジェクト配下にて、sampleソースコードを作成。
 * ブラウザ上にてサンプルページの動作確認済み。
 
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/092a412f-05dd-4f5d-a9a5-4cf4e42c4671
 
 
+<details>
+<summary>+page.svelte サンプルコード</summary>
+
+* create-svelte/src/routes/sample/+page.svelte
 ```
 <script>
     function load(){
         alert('送信は未実装です。');
     }
 </script>
+
 <div>
     <!-- 各要素を配置していく -->
         <div class="centered">
             <h1>Today todos</h1>
-
             <ul>
                 <li>
                     <label for="namelabel01">TODO_01.</label>
@@ -175,3 +180,4 @@ Forced re-optimization of dependencies
     }
 </style>
 ```
+</details>
