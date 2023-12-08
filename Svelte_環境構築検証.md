@@ -1,4 +1,8 @@
-* 
+### SvelteKitプロジェクト作成
+* SvelteKitでのプロジェクトの作成検証
+   * SvelteによるWebアプリケーション構築にはSvelteKitが必要
+ 
+
 ```
 CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm create svelte@latest
 
