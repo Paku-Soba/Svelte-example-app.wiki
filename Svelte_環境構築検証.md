@@ -128,3 +128,50 @@ Forced re-optimization of dependencies
 3:21:29 PM [vite] ✨ optimized dependencies changed. reloading    
 
 ```
+
+### sampleソースコード作成
+* 作成したSvelteKitプロジェクト配下にて、sampleソースコードを作成。
+* ブラウザ上にてサンプルページの動作確認済み。
+
+
+
+```
+<script>
+    function load(){
+        alert('送信は未実装です。');
+    }
+</script>
+<div>
+    <!-- 各要素を配置していく -->
+        <div class="centered">
+            <h1>Today todos</h1>
+
+            <ul>
+                <li>
+                    <label for="namelabel01">TODO_01.</label>
+                    <input type="text" name="name" id="namelabel01" />
+                </li>
+                <li>
+                    <label for="namelabel02">TODO_02.</label>
+                    <input type="text" name="name" id="namelabel02" />
+                </li>
+                <li>
+                    <label for="namelabel03">TODO_03.</label>
+                    <input type="text" name="name" id="namelabel03" />
+                </li>
+                <li>
+                    <label for="namelabel04">TODO_04.</label>
+                    <input type="text" name="name" id="namelabel04" />
+                </li>
+            </ul>
+            <input on:click={load} type="submit" value="送信する">
+        </div>
+</div>
+
+<style>
+    .centered {
+        max-width: 20em;
+        margin: 0 auto;
+    }
+</style>
+```
