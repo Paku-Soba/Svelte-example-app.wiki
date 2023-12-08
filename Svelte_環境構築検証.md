@@ -129,7 +129,7 @@ Forced re-optimization of dependencies
 
 ```
 
-### sampleソースコード作成及び動作確認
+### .svelteのsampleソースコード作成及び動作確認
 * 作成したSvelteKitプロジェクト配下にて、sampleソースコードを作成。
 * ブラウザ上にてサンプルページの動作確認済み。
 
