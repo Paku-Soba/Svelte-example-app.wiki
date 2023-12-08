@@ -1,6 +1,10 @@
 ### SvelteKitプロジェクト作成
 * SvelteKitでのプロジェクトの作成検証
    * SvelteによるWebアプリケーション構築にはSvelteKitが必要
+   * npmコマンドラインでSvelteKitプロジェクト作成
+   * npm run dev -- --openコマンドラインで起動確認済み
+
+
  
 
 ```
