@@ -4,7 +4,7 @@
 # 技術検証
 * [[Svelte_環境構築検証]]
 * [[TailwindCSS_環境構築検証]]
-   * [[daisyUI_環境構築検証]]
+   * [[Plugin1.　daisyUI_環境構築検証]]
 
 
 
