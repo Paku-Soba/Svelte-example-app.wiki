@@ -14,6 +14,23 @@ Rebuilding...
 
 ### MEMO
 
-12/11（月）時点＿検証内容
+◾️ 12/11 (月)時点_検証内容
 * .svelteファイルにて、import文を使用及びtailwind取り込み検証
 * 反映されない為、引き続き原因調査及び検証を行う
+
+◾️ 12/12 (火)時点_検証及び設定修正内容
+* 今何をしようとしているのか、目的を振り返る
+   * 「Svelte Kitプロジェクトにて、Tailwind CSSフレームワークを反映できるようにする」のが目的であり、そのための手段と方法を考える
+      * andalusia/gibraltarプロジェクト構成での設定ファイルなどを見直し
+      * package.jsonにて、Tailwind CLIを使用した指定は見当たらず
+      * Tailwind CLIを使用したインストール方法ではなく、[PostCSSを使用したインストール方法](https://tailwindcss.com/docs/installation/using-postcss
+)でTailwind CSSフレームワークを設定していることを判明
+         * [What is PostCSS？](https://postcss.org/docs/postcss-architecture)
+      * [SvelteKitプロジェクトでのTailwind CSS設定方法](https://tailwindcss.com/docs/guides/sveltekit)のドキュメントあり
+* 設定修正内容
+   * ① PostCSSを使用したTailwind CSSインストール方法　`npm install -D tailwindcss postcss autoprefixer`
+   * ② svelte.config.js ファイルにて、vitePreprocess をインポートして、<style> ブロックを PostCSS として処理できるように設定
+
+
+
+
