@@ -18,7 +18,7 @@
 ⑤ ./src/routes/+layout.svelteファイルを作成し、新しく作成したapp.cssファイルをインポートする。
 
 ⑥ `npm run dev -- --open`コマンドを実行、プロジェクトを起動しフレームワーク反映を確認する。
-   * PostCSSを使用したインストール及び設定方法は公式ドキュメントを参考にする。
+   * PostCSSを使用したインストール及び設定方法は、公式ドキュメントを参考にする。
    * [Setting up Tailwind CSS in a SvelteKit project.](https://tailwindcss.com/docs/guides/sveltekit)
 
 ```
