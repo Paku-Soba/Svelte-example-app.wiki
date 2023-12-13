@@ -41,6 +41,7 @@ Forced re-optimization of dependencies
 
 ```
 
+### Tailwind CSSサンプルコード作成及びフレームワーク反映確認
 
 ### 環境構築がうまく行かなかった時の解決方法まとめ
 * Tailwind CLI toolを使用したインストール方法の検証実施
