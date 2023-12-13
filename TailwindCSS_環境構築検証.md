@@ -1,4 +1,26 @@
 ### Svelte KitプロジェクトでのTailwind CSS環境構築検証
+
+
+**◾️ Tailwind CSSインストール及び設定方法手順**
+
+① SvelteKitプロジェクト配下にて
+   * `npm install -D tailwindcss postcss autoprefixer`
+   * `npx tailwindcss init -p` Tailwind CSSインストールコマンドを実行する。
+
+② svelte.config.js設定ファイルにて
+   * vitePreprocess をインポートし、<style> ブロックを PostCSS として処理できるように設定する。
+
+③ tailwind.config.js設定ファイルにて
+   * 本プロジェクトで使用するすべてのテンプレートファイルへのパスを追記する。
+
+④ ./src/app.cssファイルを作成し、Tailwindの各レイヤーに@tailwindディレクティブを追記する。
+
+⑤ ./src/routes/+layout.svelteファイルを作成し、新しく作成したapp.cssファイルをインポートする。
+
+⑥ `npm run dev -- --open`コマンドを実行、プロジェクトを起動しフレームワーク反映を確認する。
+   * PostCSSを使用したインストール及び設定方法は公式ドキュメントを参考にする。
+   * [Setting up Tailwind CSS in a SvelteKit project.](https://tailwindcss.com/docs/guides/sveltekit)
+
 ```
 CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm install -D tailwindcss postcss autoprefixer
 
