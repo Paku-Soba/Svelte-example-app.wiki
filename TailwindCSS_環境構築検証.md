@@ -1,4 +1,4 @@
-### Svelte KitプロジェクトでのTailwind CSSインストール方法検証
+### Svelte KitプロジェクトでのTailwind CSS環境構築検証
 ```
 CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm install -D tailwindcss postcss autoprefixer
 
