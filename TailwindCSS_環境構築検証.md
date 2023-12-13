@@ -1,3 +1,45 @@
+```
+CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm install -D tailwindcss postcss autoprefixer
+
+added 9 packages, and audited 162 packages in 2s
+
+25 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npx tailwindcss init -p
+
+tailwind.config.js already exists.
+Created PostCSS config file: postcss.config.js
+CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ git init && git add -A && git commit -m "Initial commit"
+/Users/mac-mr9v2j001/Documents/GitHub/Svelte-example-app/create-svelte/.git/ 안의 기존 깃 저장소를 다시 초기화했습니다
+[master 66cc111] Initial commit
+ 5 files changed, 176 insertions(+), 1 deletion(-)
+ create mode 100644 postcss.config.js
+CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm install
+
+up to date, audited 162 packages in 597ms
+
+25 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm run dev -- --open
+
+> create-svelte@0.0.1 dev
+> vite dev --open
+
+
+Forced re-optimization of dependencies
+
+  VITE v4.5.1  ready in 7696 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h to show help
+
+```
+
 * Tailwind CLI toolを使用したインストール方法の検証実施
    * The simplest and fastest way to get up and running with Tailwind CSS from scratch is with the Tailwind CLI tool. The CLI is also available as a [standalone executable](https://tailwindcss.com/blog/standalone-cli) if you want to use it without installing Node.js.
    * 12/8(金)時点_ビルドプロセスがうまくいかず、反映されなかった 
