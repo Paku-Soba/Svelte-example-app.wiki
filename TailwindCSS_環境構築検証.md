@@ -92,37 +92,51 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/c0fe0212-484c-4f
             </h1>
         </div>
         <div class="mx-20">
-            <h2 class="font-mono font-medium text-1xl text-stone-600">{subTitle.No01}</h2>
+            <h2 class="font-mono font-medium text-1xl text-stone-600">{subTitle.No01}
+            </h2>
         </div>
         <div class="mx-20 my-5">
-            <p class="font-mono font-medium text-1xl text-stone-600">{subTitle.No02}</p>
+            <p class="font-mono font-medium text-1xl text-stone-600">{subTitle.No02}
+            </p>
         </div>
         <div class="mx-12">
             <div class="border-b rounded-full border-red-300"></div>
         </div>
         <div class="mx-20 my-5">
-            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No01}</p>
-            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation01}</p>
+            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No01}
+            </p>
+            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation01}
+            </p>
         </div>
         <div class="mx-20 my-5">
-            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No02}</p>
-            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation02}</p>
+            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No02}
+            </p>
+            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation02}
+            </p>
         </div>
         <div class="mx-20 my-5">
-            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No03}</p>
-            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation03}</p>
+            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No03}
+            </p>
+            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation03}
+            </p>
         </div>
         <div class="mx-20 my-5">
-            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No04}</p>
-            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation04}</p>
+            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No04}
+            </p>
+            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation04}
+            </p>
         </div>
         <div class="mx-20 my-5">
-            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No05}</p>
-            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation05}</p>
+            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No05}
+            </p>
+            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation05}
+            </p>
         </div>
         <div class="mx-20 my-5">
-            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No06}</p>
-            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation06}</p>
+            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No06}
+            </p>
+            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation06}
+            </p>
         </div>
         <div class="flex mx-20 mb-10 items-end justify-end">
             <button class="px-4 py-2 opacity-100 rounded-lg bg-blue-500 hover:bg-blue-600 text-white shadow-lg shadow-blue-500/50">
