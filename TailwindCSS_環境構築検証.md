@@ -45,6 +45,93 @@ Forced re-optimization of dependencies
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/c0fe0212-484c-4fa9-bb33-f9c58f0153fe
 
+<details>
+<summary>Tailwind CSSサンプルコード</summary>
+
+* src/routes/tailwindcss/+layout.svelte
+```
+<div>
+    <div class="my-5 py-5 px-5">
+        <slot/>
+    </div>
+</div>
+```
+* src/routes/tailwindcss/+page.svelte
+```
+<script>
+    let title = 'Get started with Tailwind CSS';
+    let subTitle = {
+        No01:'Tailwind CSS works by scanning all of your HTML files, JavaScript components, and any other templates for class names, generating the corresponding styles and then writing them to a static CSS file.\n' +
+            '                It\'s fast, flexible, and reliable — with zero-runtime.',
+        No02:'Installing Tailwind CSS as a PostCSS plugin is the most seamless way to integrate it with build tools like webpack, Rollup, Vite, and Parcel.',
+    };
+    let setUpValue = {
+        No01:'① Install Tailwind CSS',
+            Explanation01:'Install tailwindcss and its peer dependencies via npm, and create your tailwind.config.js file.',
+        No02:'② Add Tailwind to your PostCSS configuration',
+            Explanation02:'Add tailwindcss and autoprefixer to your postcss.config.js file, or wherever PostCSS is configured in your project.',
+        No03:'③ Configure your template paths',
+            Explanation03:'Add the paths to all of your template files in your tailwind.config.js file.',
+        No04:'④ Add the Tailwind directives to your CSS',
+            Explanation04:'Add the @tailwind directives for each of Tailwind’s layers to your main CSS file.',
+        No05:'⑤ Configure your template paths',
+            Explanation05:'Run your build process with npm run dev or whatever command is configured in your package.json file.',
+        No06:'⑥ Configure your template paths',
+            Explanation06:'Make sure your compiled CSS is included in the ＜head＞(your framework might handle this for you), then start using Tailwind’s utility classes to style your content.',
+    };
+
+</script>
+
+<!-- TailwindCSSを使用したサンプルコード作成 -->
+<div class="h-full px-5">
+    <div class="h-full w-full p-4 box-border rounded-md shadow-lg shadow-red-500/50 bg-stone-50">
+        <div class="mx-16 my-10">
+            <h1 class="px-5 font-bold text-5xl text-red-500">{title}
+            </h1>
+        </div>
+        <div class="mx-20">
+            <h2 class="font-mono font-medium text-1xl text-stone-600">{subTitle.No01}</h2>
+        </div>
+        <div class="mx-20 my-5">
+            <p class="font-mono font-medium text-1xl text-stone-600">{subTitle.No02}</p>
+        </div>
+        <div class="mx-12">
+            <div class="border-b rounded-full border-red-300"></div>
+        </div>
+        <div class="mx-20 my-5">
+            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No01}</p>
+            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation01}</p>
+        </div>
+        <div class="mx-20 my-5">
+            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No02}</p>
+            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation02}</p>
+        </div>
+        <div class="mx-20 my-5">
+            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No03}</p>
+            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation03}</p>
+        </div>
+        <div class="mx-20 my-5">
+            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No04}</p>
+            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation04}</p>
+        </div>
+        <div class="mx-20 my-5">
+            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No05}</p>
+            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation05}</p>
+        </div>
+        <div class="mx-20 my-5">
+            <p class="py-2 font-semibold text-2xl text-red-400">{setUpValue.No06}</p>
+            <p class="font-mono font-medium text-1xl text-stone-500">{setUpValue.Explanation06}</p>
+        </div>
+        <div class="flex mx-20 mb-10 items-end justify-end">
+            <button class="px-4 py-2 opacity-100 rounded-lg bg-blue-500 hover:bg-blue-600 text-white shadow-lg shadow-blue-500/50">
+                <a href="https://tailwindcss.com/docs/installation/using-postcss"> Follow Me →</a>
+            </button>
+        </div>
+    </div>
+</div>
+
+```
+</details>
 
 
 ### 環境構築がうまく行かなかった時の解決方法まとめ
