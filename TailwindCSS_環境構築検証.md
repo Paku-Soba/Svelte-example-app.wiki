@@ -42,7 +42,7 @@ Forced re-optimization of dependencies
 ```
 
 
-### 設定が反映されなかった時の解決方法まとめ
+### 環境構築がうまく行かなかった時の解決方法まとめ
 * Tailwind CLI toolを使用したインストール方法の検証実施
    * The simplest and fastest way to get up and running with Tailwind CSS from scratch is with the Tailwind CLI tool. The CLI is also available as a [standalone executable](https://tailwindcss.com/blog/standalone-cli) if you want to use it without installing Node.js.
    * 12/8(金)時点_ビルドプロセスがうまくいかず、反映されなかった 
