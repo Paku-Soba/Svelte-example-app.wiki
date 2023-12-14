@@ -17,9 +17,13 @@
    *  `content: ['./src/**/*.{html,js,svelte,ts}'],`
       * 本プロジェクトで使用するすべてのテンプレートファイルへのパスを追記する。
 
-④ 「./src/app.css」　ファイルを作成し、Tailwindの各レイヤーに@tailwindディレクティブを追記する。
+④ 「./src/app.css」ファイルを作成する。
+* `@tailwind base;　@tailwind components;　@tailwind utilities;`
+   * Tailwindの各レイヤーに@tailwindディレクティブを追記する。
 
-⑤ 「./src/routes/+layout.svelte」　ファイルを作成し、新しく作成したapp.cssファイルをインポートする。
+⑤ 「./src/routes/+layout.svelte」ファイルを作成する。
+* `import '../app.css';`
+   * 新しく作成したapp.cssファイルをインポートする。
 
 ⑥ `npm run dev -- --open`コマンドを実行、プロジェクトを起動しフレームワーク反映を確認する。
    * PostCSSを使用したインストール及び設定方法は、公式ドキュメントを参考にする。
