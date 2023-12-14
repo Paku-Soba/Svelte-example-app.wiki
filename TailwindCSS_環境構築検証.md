@@ -9,7 +9,8 @@
       * PostCSSを使用したTailwind CSSインストールコマンドを実行する。
 
 ② 「svelte.config.js」　設定ファイルにて
-   * `import { vitePreprocess } from '@sveltejs/kit/vite';`　vitePreprocessをインポートする。
+   * `import { vitePreprocess } from '@sveltejs/kit/vite';`
+      * 　vitePreprocessをインポートする。
       * <style> ブロックを PostCSS として処理できるように設定する。
 
 ③ 「tailwind.config.js」　設定ファイルにて
