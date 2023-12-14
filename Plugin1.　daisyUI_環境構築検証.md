@@ -28,5 +28,6 @@ CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm run dev -- --open
 ├─ ✔︎ 2 themes added            https://daisyui.com/docs/themes
 ╰─ ★ Star daisyUI on GitHub     https://github.com/saadeghi/daisyui
 
-
 ```
+
+### daisyUIサンプルコード作成及び動作確認
