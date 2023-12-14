@@ -197,11 +197,11 @@ Rebuilding...
       * Tailwind CLIを使用したインストール方法ではなく、[PostCSSを使用したインストール方法](https://tailwindcss.com/docs/installation/using-postcss
 )でTailwind CSSフレームワークを設定していることを判明。
          * [What is PostCSS？](https://postcss.org/docs/postcss-architecture)
-         * [SvelteKitプロジェクトでのTailwind CSS設定方法](https://tailwindcss.com/docs/guides/sveltekit)のドキュメントあり。
+         * [SvelteKitプロジェクトでのTailwind CSS設定方法](https://tailwindcss.com/docs/guides/sveltekit)の公式ドキュメントあり。
 * **設定修正内容**
    * Tailwind CSSのインストール方法見直し。 
       * ① PostCSSを使用したTailwind CSSインストール方法　`npm install -D tailwindcss postcss autoprefixer`にて設定。
-      * ② svelte.config.js ファイルにて、vitePreprocess をインポートして、<style> ブロックを PostCSS として処理できるように設定。
+      * ② svelte.config.js ファイルにて、vitePreprocess をインポートし、<style> ブロックを PostCSS として処理できるように設定。
          * 　Tailwind CSSフレームワーク反映確認済み。
 
 
