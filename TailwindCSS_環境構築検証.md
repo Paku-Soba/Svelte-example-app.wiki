@@ -72,7 +72,7 @@ Forced re-optimization of dependencies
 ```
 
 ### Tailwind CSSサンプルコード作成及びフレームワーム反映動作確認
-* .svelteファイルにてTailwind CSSクラスを使用したソースコードを作成。
+* .svelteファイルにてTailwind CSSクラスを使用したソースコード作成。
 * ブラウザ上にてTailwind CSSでスタイリングしたページの動作確認済み。
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/c0fe0212-484c-4fa9-bb33-f9c58f0153fe
