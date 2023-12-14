@@ -73,7 +73,7 @@ Forced re-optimization of dependencies
 
 ### Tailwind CSSサンプルコード作成及びフレームワーム反映動作確認
 * .svelteファイルにてTailwind CSSクラスを使用したソースコードを作成。
-* ブラウザ上にてTailwind CSSでスタイリングしたページの動作を確認済み。
+* ブラウザ上にてTailwind CSSでスタイリングしたページの動作確認済み。
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/c0fe0212-484c-4fa9-bb33-f9c58f0153fe
 
@@ -91,30 +91,11 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/c0fe0212-484c-4f
 * src/routes/tailwindcss/+page.svelte
 ```
 <script>
-    let title = 'Get started with Tailwind CSS';
-    let subTitle = {
-        No01:'Tailwind CSS works by scanning all of your HTML files, JavaScript components, and any other templates for class names, generating the corresponding styles and then writing them to a static CSS file.\n' +
-            '                It\'s fast, flexible, and reliable — with zero-runtime.',
-        No02:'Installing Tailwind CSS as a PostCSS plugin is the most seamless way to integrate it with build tools like webpack, Rollup, Vite, and Parcel.',
-    };
-    let setUpValue = {
-        No01:'① Install Tailwind CSS',
-            Explanation01:'Install tailwindcss and its peer dependencies via npm, and create your tailwind.config.js file.',
-        No02:'② Add Tailwind to your PostCSS configuration',
-            Explanation02:'Add tailwindcss and autoprefixer to your postcss.config.js file, or wherever PostCSS is configured in your project.',
-        No03:'③ Configure your template paths',
-            Explanation03:'Add the paths to all of your template files in your tailwind.config.js file.',
-        No04:'④ Add the Tailwind directives to your CSS',
-            Explanation04:'Add the @tailwind directives for each of Tailwind’s layers to your main CSS file.',
-        No05:'⑤ Configure your template paths',
-            Explanation05:'Run your build process with npm run dev or whatever command is configured in your package.json file.',
-        No06:'⑥ Configure your template paths',
-            Explanation06:'Make sure your compiled CSS is included in the ＜head＞(your framework might handle this for you), then start using Tailwind’s utility classes to style your content.',
-    };
+    ... 省略　　...
 
 </script>
 
-<!-- TailwindCSSを使用したサンプルコード作成 -->
+<!-- TailwindCSSクラスを使用したサンプルコード作成 -->
 <div class="h-full px-5">
     <div class="h-full w-full p-4 box-border rounded-md shadow-lg shadow-red-500/50 bg-stone-50">
         <div class="mx-16 my-10">
