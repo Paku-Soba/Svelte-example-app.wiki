@@ -22,7 +22,7 @@
 
 ⑥ `npm run dev -- --open`コマンドを実行、プロジェクトを起動しフレームワーク反映を確認する。
    * PostCSSを使用したインストール及び設定方法は、公式ドキュメントを参考にする。
-   * [Setting up Tailwind CSS in a SvelteKit project.](https://tailwindcss.com/docs/guides/sveltekit)
+      * [Setting up Tailwind CSS in a SvelteKit project.](https://tailwindcss.com/docs/guides/sveltekit)
 
 ```
 CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm install -D tailwindcss postcss autoprefixer
