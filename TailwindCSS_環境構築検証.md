@@ -165,7 +165,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/c0fe0212-484c-4f
 * Tailwind CLI toolを使用したインストール方法での環境構築検証実施
    * The simplest and fastest way to get up and running with Tailwind CSS from scratch is with the Tailwind CLI tool. The CLI is also available as a [standalone executable](https://tailwindcss.com/blog/standalone-cli) if you want to use it without installing Node.js.
    * 12/8(金)時点_ビルドプロセスがうまくいかず、反映されなかった。
-   * インストール方法の見直し。
+   * インストール方法のを見直し。
       * Installing Tailwind CSS as a PostCSS plugin is the most seamless way to integrate it with build tools like webpack, Rollup, Vite, and Parcel. 
 ```
 CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npx tailwindcss -i ./src/app.css -o ./dist/app.css --watch
@@ -199,10 +199,10 @@ Rebuilding...
          * [What is PostCSS？](https://postcss.org/docs/postcss-architecture)
          * [SvelteKitプロジェクトでのTailwind CSS設定方法](https://tailwindcss.com/docs/guides/sveltekit)の公式ドキュメントあり。
 * **設定修正内容**
-   * Tailwind CSSのインストール方法見直し。 
-      * ① PostCSSを使用したTailwind CSSインストール方法　`npm install -D tailwindcss postcss autoprefixer`にて設定。
+   * Tailwind CSSインストール方法見直し。 
+      * ① PostCSSを使用したTailwind CSSインストール方法　`npm install -D tailwindcss postcss autoprefixer`コマンドにて環境構築実施。
       * ② svelte.config.js ファイルにて、vitePreprocess をインポートし、<style> ブロックを PostCSS として処理できるように設定。
-         * 　Tailwind CSSフレームワーク反映確認済み。
+         * 　Svelte KitプロジェクトにてTailwind CSSフレームワーク反映確認済み。
 
 
 
