@@ -14,7 +14,7 @@
       * <style> ブロックを PostCSS として処理できるように設定する。
 
 ③ 「tailwind.config.js」設定ファイルにて
-   *  `content: ['./src/**/*.{html,js,svelte,ts}'],`
+   *  `module.exports = {  content: ['./src/**/*.{html,js,svelte,ts}'], ...//  };`
       * 本プロジェクトで使用するすべてのテンプレートファイルへのパスを追記する。
 
 ④ 「./src/app.css」ファイルを作成する。
