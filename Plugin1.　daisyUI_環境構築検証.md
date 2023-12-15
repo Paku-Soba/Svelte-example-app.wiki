@@ -56,7 +56,10 @@ CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm run dev -- --open
 * .svelteファイルにてdaisyUIコンポーネントを使用したサンプルコード作成。
 * ブラウザ上にてTailwindCSS、daisyUIコンポーネントでスタイリングしたページの動作確認済み。
 
-　**◾️使用した daisyUIコンポーネント**
+
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/6a68e49f-3210-4da5-bed0-a292301cece5
+
+**◾️使用した daisyUIコンポーネント**
       
 * Components
    * Layout 
@@ -73,7 +76,7 @@ CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm run dev -- --open
   
 
 <details>
-<summary>daisyUI Components Table,Badgeサンプルコード</summary>
+<summary>daisyUIコンポーネント Table,Badgeサンプルコード</summary>
 
 * create-svelte/src/routes/about/+page.svelte
 ```
@@ -119,7 +122,7 @@ CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm run dev -- --open
 </details>
 
 <details>
-<summary>daisyUI Components Hero,Card,Buttonサンプルコード</summary>
+<summary>daisyUIコンポーネント Hero,Card,Buttonサンプルコード</summary>
 
 * create-svelte/src/routes/about/+page.svelte
 ```
@@ -167,7 +170,7 @@ CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm run dev -- --open
 </details>
 
 <details>
-<summary>daisyUI Components Modal,Selectサンプルコード</summary>
+<summary>daisyUIコンポーネント Modal,Selectサンプルコード</summary>
 
 * create-svelte/src/routes/daisyUI/+page.svelte
 ```
@@ -195,7 +198,7 @@ CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm run dev -- --open
         <div class="modal-action pr-5">
             <form method="dialog">
                 <!-- if there is a button in form, it will close the modal -->
-                <button class="btn px-10 bg-slate-300 text-background hover:text-accent-content/70">Close</button>
+                <button class="btn px-10 bg-slate-300 text-background hover:text-accent-content/70">Choose!</button>
             </form>
         </div>
     </div>
