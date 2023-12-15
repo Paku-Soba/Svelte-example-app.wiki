@@ -1,6 +1,7 @@
-### Tailwind CSSのプラグインとしてdaisyUI環境構築検証
+### Tailwind CSSプラグインとしてdaisyUI環境構築検証
 　**◾️ daisyUIインストール及び設定方法手順**
 
+[]()
 [Install daisyUI as a Tailwind CSS plugin](https://daisyui.com/docs/install/)
 
 ```
