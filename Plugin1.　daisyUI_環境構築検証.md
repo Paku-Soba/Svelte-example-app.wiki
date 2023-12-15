@@ -1,5 +1,7 @@
-### Install daisyUI as a Tailwind CSS plugin
-https://daisyui.com/docs/install/
+### Tailwind CSSのプラグインとしてdaisyUI環境構築検証
+　**◾️ daisyUIインストール及び設定方法手順**
+
+[Install daisyUI as a Tailwind CSS plugin](https://daisyui.com/docs/install/)
 
 ```
 CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm i -D daisyui@latest
