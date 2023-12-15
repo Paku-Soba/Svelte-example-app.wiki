@@ -53,3 +53,21 @@ CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm run dev -- --open
 ```
 
 ### daisyUIサンプルコード作成及び動作確認
+* .svelteファイルにてdaisyUIコンポーネントを使用したサンプルコード作成。
+* ブラウザ上にてTailwindCSS、daisyUIコンポーネントでスタイリングしたページの動作確認済み。
+
+　**◾️使用した daisyUIコンポーネント**
+      
+* Components
+   * Layout 
+      * [Hero #hero-with-form](https://daisyui.com/components/hero/#hero-with-form)
+   * Data display 
+      * [Table #table-md](https://daisyui.com/components/table/#table-xs)
+      * [Card #card](https://daisyui.com/components/card/#card)
+      * [badge #outline-badge](https://daisyui.com/components/badge/#outline-badge)  
+   * Data input
+      * [Select #select-with-border](https://daisyui.com/components/select/#select-with-border)
+   * Actions
+      * [Modal #dialog-modal](https://daisyui.com/components/modal/#dialog-modal)
+      * [Button #button](https://daisyui.com/components/button/#button) 
+  
