@@ -6,7 +6,7 @@
 ① SvelteKitプロジェクト配下にて
    * `npm install -D tailwindcss postcss autoprefixer`
    * `npx tailwindcss init -p` 
-      * PostCSSを使用したTailwind CSSインストールコマンドを実行する。
+      * TailwindCSSをPostCSSのプラグインとしてインストールするコマンドを実行する。
 
 ② 「svelte.config.js」設定ファイルにて
    * `import { vitePreprocess } from '@sveltejs/kit/vite';`
