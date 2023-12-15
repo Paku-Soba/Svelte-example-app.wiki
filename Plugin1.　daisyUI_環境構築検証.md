@@ -1,8 +1,20 @@
 ### Tailwind CSSプラグインとしてdaisyUI環境構築検証
 　**◾️ daisyUIインストール及び設定方法手順**
 
-[]()
-[Install daisyUI as a Tailwind CSS plugin](https://daisyui.com/docs/install/)
+① SvelteKitプロジェクト配下にて
+   * `npm i -D daisyui@latest`
+      * daisyUIをインストールするコマンドを実行する。
+
+② 「tailwind.config.js」設定ファイルにて
+   *  `module.exports = {
+  //...
+  plugins: [require("daisyui")],
+}`
+      * プラグインとしてdaisyuiを追記する。
+
+③ `npm run dev -- --open`コマンドを実行、プロジェクトを起動しフレームワーク反映を確認する。
+   * daisyUIインストール及び設定方法は、公式ドキュメントを参考にする。
+      * [Install daisyUI as a Tailwind CSS plugin](https://daisyui.com/docs/install/)
 
 ```
 CSAMC-FVFDM030P3YW:create-svelte mac-mr9v2j001$ npm i -D daisyui@latest
