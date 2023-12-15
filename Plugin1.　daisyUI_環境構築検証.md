@@ -9,7 +9,7 @@
    *  `module.exports = {
   //...
   plugins: [require("daisyui")],
-}`
+};`
       * プラグインとしてdaisyuiを追記する。
 
 ③ `npm run dev -- --open`コマンドを実行、プロジェクトを起動しフレームワーク反映を確認する。
