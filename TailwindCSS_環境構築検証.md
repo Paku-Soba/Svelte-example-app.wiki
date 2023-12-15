@@ -80,7 +80,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/c0fe0212-484c-4f
 <details>
 <summary>Tailwind CSSサンプルコード</summary>
 
-* src/routes/tailwindcss/+layout.svelte
+* create-svelte/src/routes/tailwindcss/+layout.svelte
 ```
 <div>
     <div class="my-5 py-5 px-5">
@@ -88,7 +88,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/c0fe0212-484c-4f
     </div>
 </div>
 ```
-* src/routes/tailwindcss/+page.svelte
+* create-svelte/src/routes/tailwindcss/+page.svelte
 ```
 <script>
     ... 省略　　...
