@@ -5,4 +5,4 @@ Try different ways to input / output information.
    * Information Gathering → Understanding the Content → Summarizing Relevant Information → Implementation
 
 * PlanB
-   * Implementation → Information Gathering → Understanding the Content → Implementation
+   * Implementation → Finding essential information → Understanding the Content → Implementation
