@@ -8,6 +8,6 @@
 
 ## 開発環境構築
 * [[GitHubリポジトリ作成]]
-   * [[Git＆GitHubまとめ]]
+   * [[Git&GitHubまとめ]]
 
 
