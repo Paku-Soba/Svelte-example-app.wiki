@@ -1,4 +1,4 @@
-compile information
+### compile information
 
 * PlanA
    * Information Gathering → Understanding the Content　→ Summarizing Relevant Information　→ Implementation
