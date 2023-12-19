@@ -1,6 +1,9 @@
 * [AboutRepositories](https://docs.github.com/ja/repositories/creating-and-managing-repositories/about-repositories)
 
 
+<details>
+<summary>Compile Information</summary>
+
 ### Compile Information
 Try different ways to input / output information.
 
@@ -9,3 +12,5 @@ Try different ways to input / output information.
 
 * PlanB
    * Implementation → Finding essential information → Understanding the Content → Implementation
+
+</details>
