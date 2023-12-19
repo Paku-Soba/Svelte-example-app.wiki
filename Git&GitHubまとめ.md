@@ -7,6 +7,9 @@ https://qiita.com/daikideal/items/819f63e5f936bd5155fd
 
 https://www.sejuku.net/blog/70775
 
+* ローカルで作成したプロジェクトをGitHubリポジトリにPUSH
+* GitHubリポジトリからプロジェクトを作成しPUSH
+
 <details>
 <summary>Compile Information</summary>
 
