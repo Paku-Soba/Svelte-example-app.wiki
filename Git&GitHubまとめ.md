@@ -11,7 +11,7 @@ https://www.sejuku.net/blog/70775
 * GitHubリポジトリからプロジェクトを作成しPUSH
 
 <details>
-<summary>Compile Information</summary>
+<summary>Compile Information Plan</summary>
 
 ### Compile Information
 Try different ways to input / output information.
