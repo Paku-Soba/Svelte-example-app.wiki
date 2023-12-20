@@ -45,6 +45,11 @@ fatal: Authentication failed for 'https://github.com/Paku-Soba/Svelte-SampleApp.
 
 ```
 
+### Gitコマンドライン
+* `echo "# Svelte-SampleApp" >> README.md`
+「# Svelte-SampleApp」をREADME.mdに出力する。
+
+
 <details>
 <summary>Compile Information Plan</summary>
 
