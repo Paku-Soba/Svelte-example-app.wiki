@@ -24,11 +24,13 @@ For more details, please visit https://support.apple.com/kb/HT208050.
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ echo "# Svelte-SampleApp" >> README.md
 
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git init
+
 /Users/mac-mr9v2j001/Documents/GitHub/Svelte-SampleApp/.git/ 안의 기존 깃 저장소를 다시 초기화했습니다
 
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git add README.md
 
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git commit -m "first commit"
+
 [main (최상위-커밋) e3d2410] first commit
  1 file changed, 1 insertion(+)
  create mode 100644 README.md
@@ -36,14 +38,17 @@ CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git commit -m "first commit"
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git branch -M main
 
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git remote add origin https://github.com/Paku-Soba/Svelte-SampleApp.git
+
 error: origin 리모트가 이미 있습니다.
 
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git push -u origin main
+
 remote: Support for password authentication was removed on August 13, 2021.
 remote: Please see https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls for information on currently recommended modes of authentication.
 fatal: Authentication failed for 'https://github.com/Paku-Soba/Svelte-SampleApp.git/'
 
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git log
+
 commit 9cf74644213663ad8bfbbd130b67282f9fe77f5a (origin/main, origin/HEAD, main)
 Author: Paku-Soba <77097783+Paku-Soba@users.noreply.github.com>
 Date:   Wed Dec 20 16:39:43 2023 +0900
