@@ -8,6 +8,7 @@
 <details>
 <summary>GitHubリポジトリ作成方法</summary>
 * ローカルリポジトリ作成
+
 </details>
 
 ### Svelte Kitプロジェクトの起動動作確認
