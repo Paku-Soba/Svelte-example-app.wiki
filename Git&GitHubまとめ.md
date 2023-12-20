@@ -67,8 +67,8 @@ Date:   Wed Dec 20 16:32:11 2023 +0900
    * この作業でGitでバージョン管理をするための準備は完了となる。 
 
 ※ `echo "# Svelte-SampleApp" >> README.md`
-: 「# Svelte-SampleApp」をREADME.mdに出力する。
-   * [echoコマンド](https://eng-entrance.com/linux-command-echo )
+*  「# Svelte-SampleApp」をREADME.mdに出力する。
+* [echoコマンド](https://eng-entrance.com/linux-command-echo )
 
 
 
