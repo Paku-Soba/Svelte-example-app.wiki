@@ -60,7 +60,6 @@ Author: Paku-Soba <77097783+Paku-Soba@users.noreply.github.com>
 Date:   Wed Dec 20 16:32:11 2023 +0900
 
     first commit
-
 ```
 
 ### Gitコマンドライン
