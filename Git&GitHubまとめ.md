@@ -64,11 +64,12 @@ Date:   Wed Dec 20 16:32:11 2023 +0900
 ```
 
 ### Gitコマンドライン
-* `echo "# Svelte-SampleApp" >> README.md`
-: 「# Svelte-SampleApp」をREADME.mdに出力する。
-   * [echoコマンド](https://eng-entrance.com/linux-command-echo )
 * `git init`:　ローカルリポジトリを作成する。コマンドを実行すると、そのディレクトリにローカルリポジトリが作られる。
    * この作業でGitでバージョン管理をするための準備は完了となる。 
+
+※ `echo "# Svelte-SampleApp" >> README.md`
+: 「# Svelte-SampleApp」をREADME.mdに出力する。
+   * [echoコマンド](https://eng-entrance.com/linux-command-echo )
 
 
 
