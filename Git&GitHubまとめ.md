@@ -43,6 +43,19 @@ remote: Support for password authentication was removed on August 13, 2021.
 remote: Please see https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls for information on currently recommended modes of authentication.
 fatal: Authentication failed for 'https://github.com/Paku-Soba/Svelte-SampleApp.git/'
 
+CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git log
+commit 9cf74644213663ad8bfbbd130b67282f9fe77f5a (origin/main, origin/HEAD, main)
+Author: Paku-Soba <77097783+Paku-Soba@users.noreply.github.com>
+Date:   Wed Dec 20 16:39:43 2023 +0900
+
+    [add] Create GitHub Remote repository
+
+commit e3d241007f5fb879f298eff09400ce29d52fa64e
+Author: Paku-Soba <77097783+Paku-Soba@users.noreply.github.com>
+Date:   Wed Dec 20 16:32:11 2023 +0900
+
+    first commit
+
 ```
 
 ### Gitコマンドライン
