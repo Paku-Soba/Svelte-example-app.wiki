@@ -15,7 +15,9 @@
 
 ### Svelte Kitプロジェクトの起動動作確認
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
+* `npm install`コマンド実行時、エラー発生
 
+```
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ npm install
 npm ERR! code EBADENGINE
 npm ERR! engine Unsupported engine
@@ -26,6 +28,5 @@ npm ERR! notsup Actual:   {"npm":"9.5.0","node":"v19.7.0"}
 
 npm ERR! A complete log of this run can be found in:
 npm ERR!     /Users/mac-mr9v2j001/.npm/_logs/2023-12-21T03_40_08_591Z-debug-0.log
-
-
+```
 
