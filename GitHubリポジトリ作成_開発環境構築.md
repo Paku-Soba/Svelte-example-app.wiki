@@ -68,6 +68,15 @@ To close the dev server, hit Ctrl-C
 
 Stuck? Visit us at https://svelte.dev/chat
 ```
+**◾️ プロジェクト作成時に質問される設定項目**
+1. Which Svelte app template? >> SvelteKit demo app
+1. Add type checking with TypeScript? >> Yes, using JavaScript with JSDoc comments
+1. Add ESLint for code linting? >> Yes.
+1. Add Prettier for code formatting? >> Yes.
+1. Add Playwright for browser testing? >> Yes.
+1. Add Vitest for unit testing? >> Yes.
+ 
+
 
 ### Svelte Kitプロジェクトの起動動作確認
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
