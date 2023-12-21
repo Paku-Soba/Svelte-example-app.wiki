@@ -2,8 +2,8 @@
 
 * [About Repositories](https://docs.github.com/ja/repositories/creating-and-managing-repositories/about-repositories)
 * [Creating A NewRepository](https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-new-repository)
-* ローカルで作成したプロジェクトをGitHubリポジトリにPUSH
-* GitHubリポジトリからプロジェクトを作成しPUSH
+   * ローカルで作成したプロジェクトをGitHubリポジトリにPUSH
+   * GitHubリポジトリからプロジェクトを作成しPUSH
 
 
 ### Gitコマンドライン
