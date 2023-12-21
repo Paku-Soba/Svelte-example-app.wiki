@@ -13,6 +13,62 @@
 
 </details>
 
+```
+CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ npm create svelte@latest
+Need to install the following packages:
+  create-svelte@6.0.4
+Ok to proceed? (y) y
+
+create-svelte version 6.0.4
+
+┌  Welcome to SvelteKit!
+│
+◇  Where should we create your project?
+│    (hit Enter to use current directory)
+│
+◇  Directory not empty. Continue?
+│  Yes
+│
+◇  Which Svelte app template?
+│  SvelteKit demo app
+│
+◇  Add type checking with TypeScript?
+│  Yes, using JavaScript with JSDoc comments
+│
+◇  Select additional options (use arrow keys/space bar)
+│  Add ESLint for code linting, Add Prettier for code formatting, Add Playwright for browser testing, Add Vitest for unit testing
+│
+└  Your project is ready!
+
+✔ Type-checked JavaScript
+  https://www.typescriptlang.org/tsconfig#checkJs
+
+✔ ESLint
+  https://github.com/sveltejs/eslint-plugin-svelte
+
+✔ Prettier
+  https://prettier.io/docs/en/options.html
+  https://github.com/sveltejs/prettier-plugin-svelte#options
+
+✔ Playwright
+  https://playwright.dev
+
+✔ Vitest
+  https://vitest.dev
+
+Install community-maintained integrations:
+  https://github.com/svelte-add/svelte-add
+
+Next steps:
+  1: npm install
+  2: git init && git add -A && git commit -m "Initial commit" (optional)
+  3: npm run dev -- --open
+
+To close the dev server, hit Ctrl-C
+
+Stuck? Visit us at https://svelte.dev/chat
+```
+
 ### Svelte Kitプロジェクトの起動動作確認
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
 * `npm install`コマンド実行時、エラー発生
