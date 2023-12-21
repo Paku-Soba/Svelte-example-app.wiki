@@ -69,8 +69,7 @@ Date:   Wed Dec 20 16:32:11 2023 +0900
    * Gitのワークツリーとは、実際に作業をしているディレクトリのことを指す。
    * ステージングエリアとは、コミットするファイルを登録する場所のことを指す。
 
-※ `echo "# Svelte-SampleApp" >> README.md`
-*  「# Svelte-SampleApp」をREADME.mdに出力する。
+※ `echo "# Svelte-SampleApp" >> README.md`: 「# Svelte-SampleApp」をREADME.mdに出力する。
 * [echoコマンド](https://eng-entrance.com/linux-command-echo )
 
 
