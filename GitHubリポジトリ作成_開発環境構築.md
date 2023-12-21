@@ -10,6 +10,7 @@
 <details>
 <summary>GitHubリポジトリ作成方法</summary>
 
+* [Creating A NewRepository](https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-new-repository)
 
 </details>
 
