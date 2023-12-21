@@ -3,6 +3,8 @@
    * Svelte Kitプロジェクト配下にてTailwindCSS、daisyUIインストール及び設定を行い、開発環境を構築する。
       * フロントエンド側の開発環境を構築するのが目的である。 
 
+## UIフレームワーク
+
 ### GitHubリポジトリ作成でのSvelte Kitプロジェクト環境構築
 
 <details>
