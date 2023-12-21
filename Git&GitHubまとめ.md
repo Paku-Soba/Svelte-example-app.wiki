@@ -14,6 +14,10 @@
    * Gitのワークツリーとは、実際に作業をしているディレクトリのことを指す。
    * ステージングエリアとは、コミットするファイルを登録する場所のことを指す。
    * `git add .`: カントリディレクトリ配下のすべてのファイルを追加する。
+* `git commit -m "first commit"`: ステージングエリアに登録したファイルをコミットする。
+   * -mオプションを付けると、コマンドラインから直接コミットメッセージを指定できる。
+* 
+
 
 ※ `echo "# Svelte-SampleApp" >> README.md`: 「# Svelte-SampleApp」をREADME.mdに出力する。
 * [【Linux】echoコマンドの使用方法](https://qiita.com/empty948/items/6031785e23d8fdbb1a5a#%E6%96%87%E5%AD%97%E5%88%97%E3%82%92%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E5%87%BA%E5%8A%9B)
@@ -33,9 +37,10 @@ CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git add README.md
 
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git commit -m "first commit"
 
+// コミットされて結果が表示される。
 [main (최상위-커밋) e3d2410] first commit
  1 file changed, 1 insertion(+)
- create mode 100644 README.md
+ create mode 100644 README.md　
 
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git branch -M main
 
