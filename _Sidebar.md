@@ -7,7 +7,7 @@
    * [[Plugin1.　daisyUI_環境構築検証]]
 
 ## 開発環境構築
-* [[GitHubリポジトリ作成]]
+* [[GitHubリポジトリ作成及び環境構築]]
    * [[Git&GitHubまとめ]]
 
 
