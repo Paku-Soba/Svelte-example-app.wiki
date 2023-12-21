@@ -65,7 +65,7 @@ Date:   Wed Dec 20 16:32:11 2023 +0900
 ※ `echo "# Svelte-SampleApp" >> README.md`: 「# Svelte-SampleApp」をREADME.mdに出力する。
 * [echoコマンド](https://eng-entrance.com/linux-command-echo )
 
-#### 参考記事
+### 参考記事
 * [GitHubでリポジトリを作成した後に出てくるコマンドラインの説明](https://qiita.com/JetNel0/items/052e704ff747380a6c33)
 
 https://zenn.dev/ymkn8crz/articles/0ce05e8a1e472e
