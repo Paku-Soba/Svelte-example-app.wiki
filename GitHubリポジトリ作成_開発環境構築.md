@@ -10,7 +10,14 @@
 <details>
 <summary>GitHubリポジトリ作成方法</summary>
 
-* [Creating A NewRepository](https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-new-repository)
+① GitHubページの右上隅で **[+]** を選択し、**[New repository]** をクリックする。
+<img width="1355" alt="新しいリポジトリ作成①" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/dbb4383f-a267-48c7-81f8-c77952a987f8">
+
+② **[New repository]** をクリックすると新しくリポジトリを作成するページが表示される。
+<img width="1355" alt="新しいリポジトリ作成②" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/6cc4e048-58a9-4e59-93de-9450a980a88e">
+
+③ 各入力項目については、GitHub公式ドキュメントを参考にしてリポジトリを作成する。
+* [Creating A NewRepository](https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-new-repository) 
 
 </details>
 
