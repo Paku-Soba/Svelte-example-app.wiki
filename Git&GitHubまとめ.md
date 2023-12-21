@@ -71,7 +71,7 @@ Date:   Wed Dec 20 16:32:11 2023 +0900
 * `git add 「ファイルパスまたはディレクトリパス」`: ワークツリーで作成したファイルをステージングエリアに登録する。
    * Gitのワークツリーとは、実際に作業をしているディレクトリのことを指す。
    * ステージングエリアとは、コミットするファイルを登録する場所のことを指す。
-   * `git add .`:カントリディレクトリ配下のすべてのファイルを追加する。
+   * `git add .`: カントリディレクトリ配下のすべてのファイルを追加する。
 
 ※ `echo "# Svelte-SampleApp" >> README.md`: 「# Svelte-SampleApp」をREADME.mdに出力する。
 * [echoコマンド](https://eng-entrance.com/linux-command-echo )
