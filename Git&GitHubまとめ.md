@@ -67,13 +67,15 @@ Date:   Wed Dec 20 16:32:11 2023 +0900
 
 ### 参考記事
 * [【GitHub】リポジトリを作成する手順](https://zenn.dev/ymkn8crz/articles/0ce05e8a1e472e)
+* [【Git初心者向け】リポジトリの作成からpushまでを解説](https://www.sejuku.net/blog/70775)
 * [GitHubでリポジトリを作成した後に出てくるコマンドラインの説明](https://qiita.com/JetNel0/items/052e704ff747380a6c33)
 * [GitHubを使って新規プロジェクト開発を始めるまで](https://qiita.com/daikideal/items/819f63e5f936bd5155fd)
 
 
 
 
-https://www.sejuku.net/blog/70775
+
+
 
 https://prograshi.com/general/git/push-an-existing-repository-from-the-command-line/
 
