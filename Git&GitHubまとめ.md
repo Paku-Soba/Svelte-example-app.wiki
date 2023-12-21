@@ -7,17 +7,6 @@
 * GitHubリポジトリからプロジェクトを作成しPUSH
 
 
-#### 参考記事
-* [GitHubでリポジトリを作成した後に出てくるコマンドラインの説明](https://qiita.com/JetNel0/items/052e704ff747380a6c33)
-
-https://zenn.dev/ymkn8crz/articles/0ce05e8a1e472e
-
-https://qiita.com/daikideal/items/819f63e5f936bd5155fd
-
-https://www.sejuku.net/blog/70775
-
-https://prograshi.com/general/git/push-an-existing-repository-from-the-command-line/
-
 ```
 
 The default interactive shell is now zsh.
@@ -76,6 +65,16 @@ Date:   Wed Dec 20 16:32:11 2023 +0900
 ※ `echo "# Svelte-SampleApp" >> README.md`: 「# Svelte-SampleApp」をREADME.mdに出力する。
 * [echoコマンド](https://eng-entrance.com/linux-command-echo )
 
+#### 参考記事
+* [GitHubでリポジトリを作成した後に出てくるコマンドラインの説明](https://qiita.com/JetNel0/items/052e704ff747380a6c33)
+
+https://zenn.dev/ymkn8crz/articles/0ce05e8a1e472e
+
+https://qiita.com/daikideal/items/819f63e5f936bd5155fd
+
+https://www.sejuku.net/blog/70775
+
+https://prograshi.com/general/git/push-an-existing-repository-from-the-command-line/
 
 
 <details>
