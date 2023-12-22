@@ -162,7 +162,7 @@ CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ npm run dev -- --open
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/8317b8f7-8e43-40c9-bbda-a44272f0c357
 
-※起動動作確認が正常にできた為、GitHubリポジトリ名を「Svelte-example-app」から「[whisper-front](https://github.com/Paku-Soba/whisper-front)」へ変更。
+※起動動作確認が正常にできた為、GitHubリポジトリ名を「Svelte-example-app」から「whisper-front」へ変更。
 
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
 * Svelte-SampleApp配下にて`npm install`コマンド実行時、ローカル上のnode/npmバージョンと互換性がないとのエラー発生。
