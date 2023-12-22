@@ -24,7 +24,11 @@
 </details>
 
 <details>
-<summary>GitHubリポジトリ作成からPUSHまでGitコマンドライン</summary>
+<summary>GitHubリポジトリ作成からPushまでGitコマンドライン</summary>
+
+* ローカル上での作業は、新しく作成したGitHubリポジトリをGitHub Desktopツールからクローンして対応。
+   * IntelliJのターミナルからGitコマンドラインを実行。
+   * ローカルポジトリを作成し、Commit&Push Gitでの管理下へ。
 
 ```
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ echo "# Svelte-SampleApp" >> README.md
@@ -70,8 +74,7 @@ Date:   Wed Dec 20 16:32:11 2023 +0900
 
 </details>
 
-* PUSHしたGitHubリポジトリからブランチを作成し、SvelteKitプロジェクトの環境構築を実施。
-   * GitHubリポジトリは、GitHub Desktopツールを使ってクローンし、ローカル上で作業。
+* リモートリポジトリから新しいブランチを作成し、SvelteKitプロジェクトの環境構築を実施。
 ```
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ npm create svelte@latest
 Need to install the following packages:
