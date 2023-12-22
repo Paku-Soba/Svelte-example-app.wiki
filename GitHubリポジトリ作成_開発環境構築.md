@@ -94,9 +94,32 @@ Stuck? Visit us at https://svelte.dev/chat
 
 
 ### Svelte Kitプロジェクトの起動動作確認
+* GitHubリポジトリから作成したSvelteKitプロジェクトを起動し、動作確認済み。
+
+```
+CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ npm run dev -- --open
+
+> svelte-sampleapp@0.0.1 dev
+> vite dev --open
+
+
+  VITE v5.0.10  ready in 4273 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+4:16:00 PM [vite] ✨ new dependencies optimized: @neoconfetti/svelte
+4:16:00 PM [vite] ✨ optimized dependencies changed. reloading
+```
+
+
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/8317b8f7-8e43-40c9-bbda-a44272f0c357
+
+
+
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
-* Svelte-SampleApp配下にて`npm install`コマンド実行時、ローカル上バージョンのnode/npmと互換性がないとのエラー発生。
-   * インストールのためには、node.jsのバージョンが v18 もしくは v20以上であることが必須となる。
+* Svelte-SampleApp配下にて`npm install`コマンド実行時、ローカル上のnode/npmバージョンと互換性がないとのエラー発生。
+   * パッケージインストールのためには、node.jsのバージョンが v18 もしくは v20以上であることが必須となる。
    * 現在ローカル上のバージョン状況`{"npm":"9.5.0","node":"v19.7.0"}`node.jsはv19.7.0である。
    * node.jsのバージョンをv18.0.0へ変更もしくは最新版バージョンへアップデートする必要がある。
   
