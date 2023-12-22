@@ -95,8 +95,11 @@ Stuck? Visit us at https://svelte.dev/chat
 
 ### Svelte Kitプロジェクトの起動動作確認
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
-* `npm install`コマンド実行時、エラー発生
-
+* Svelte-SampleApp配下にて`npm install`コマンド実行時、ローカル上バージョンのnode/npmと互換性がないとのエラー発生。
+   * インストールのためには、node.jsのバージョンが v18 もしくは v20以上であることが必須となる。
+   * 現在ローカル上のバージョン状況`{"npm":"9.5.0","node":"v19.7.0"}`node.jsはv19.7.0である。
+   * node.jsのバージョンをv18.0.0へ変更もしくは最新版バージョンへアップデートする必要がある。
+  
 ```
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ npm install
 npm ERR! code EBADENGINE
@@ -109,4 +112,81 @@ npm ERR! notsup Actual:   {"npm":"9.5.0","node":"v19.7.0"}
 npm ERR! A complete log of this run can be found in:
 npm ERR!     /Users/mac-mr9v2j001/.npm/_logs/2023-12-21T03_40_08_591Z-debug-0.log
 ```
+<details>
+<summary>解決方法まとめ</summary>
 
+① npm/node.jsのアンインストールを実施する。
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % npm uninstall -g npm
+
+up to date in 60ms
+
+mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % rm -rf .npm \
+> node_modules
+
+mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % brew uninstall node
+==> Downloading https://formulae.brew.sh/api/cask.jws.json
+######################################################################## 100.0%
+==> Downloading https://formulae.brew.sh/api/formula.jws.json
+######################################################################## 100.0%
+Error: Refusing to uninstall /usr/local/Cellar/node/19.7.0
+because it is required by yarn, which is currently installed.
+You can override this and force removal with:
+  brew uninstall --ignore-dependencies node
+
+mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % which node
+/usr/local/opt/node/bin/node
+mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % rm -rf /.nodebrew/current/bin/node \
+> node_modules
+```
+② nodebrewをインストールして環境変数を設定し、node.jsを再インストールする。
+※最新版node.jsを指定してインストール実施。
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % curl -L git.io/nodebrew | perl - setup
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+100 26039  100 26039    0     0  12792      0  0:00:02  0:00:02 --:--:-- 4387k
+Fetching nodebrew...
+Installed nodebrew in $HOME/.nodebrew
+
+========================================
+Export a path to nodebrew:
+
+export PATH=$HOME/.nodebrew/current/bin:$PATH
+========================================
+
+mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % nodebrew install-binary latest
+Fetching: https://nodejs.org/dist/v21.5.0/node-v21.5.0-darwin-x64.tar.gz
+######################################################################################################################################################## 100.0%
+Installed successfully
+```
+
+③ インストールしたバージョン確認を行う。今回エラー対応の為、最新版node.jsバージョンに設定する。
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % nodebrew ls
+v14.15.4
+v19.7.0
+v21.5.0
+
+current: v19.7.0
+
+mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % nodebrew use v21.5.0
+use v21.5.0
+```
+
+④ Svelte-SampleApp配下にて`npm install`コマンド再度実行、エラー解決及び正常終了確認。
+```
+CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ npm install
+
+added 257 packages, and audited 258 packages in 38s
+
+57 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+```
+
+</details>
