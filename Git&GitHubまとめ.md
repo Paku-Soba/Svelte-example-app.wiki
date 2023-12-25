@@ -5,6 +5,7 @@
 * [Creating A NewRepository](https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-new-repository)
    * ローカルで作成したプロジェクトをGitHubリポジトリにPUSHする。
    * GitHubリポジトリからプロジェクトを作成しPUSHする。
+     * 今回はGitHubリポジトリからブランチを作成して対応を行う。
 
 
 ### Gitコマンドライン
