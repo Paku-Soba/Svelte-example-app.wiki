@@ -4,8 +4,8 @@
    * Svelte Kitプロジェクト配下にてTailwindCSS、daisyUIインストール及び設定を行い、開発環境を構築する。
       * フロントエンド側の開発環境を構築するのが目的である。 
 * [UIフレームワーク](https://github.com/Paku-Soba/Svelte-example-app/wiki/GitHub%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E4%BD%9C%E6%88%90_%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#ui%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF)
-   *[GitHubリポジトリ作成でのSvelte Kitプロジェクト環境構築](https://github.com/Paku-Soba/Svelte-example-app/wiki/GitHub%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E4%BD%9C%E6%88%90_%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#github%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E4%BD%9C%E6%88%90%E3%81%A7%E3%81%AEsvelte-kit%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89) 
-   * [Svelte Kitプロジェクトの起動動作確認]()
+   * [GitHubリポジトリ作成でのSvelte Kitプロジェクト環境構築](https://github.com/Paku-Soba/Svelte-example-app/wiki/GitHub%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E4%BD%9C%E6%88%90_%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#github%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E4%BD%9C%E6%88%90%E3%81%A7%E3%81%AEsvelte-kit%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89) 
+   * [Svelte Kitプロジェクトの起動動作確認](https://github.com/Paku-Soba/Svelte-example-app/wiki/GitHub%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E4%BD%9C%E6%88%90_%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#svelte-kit%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E8%B5%B7%E5%8B%95%E5%8B%95%E4%BD%9C%E7%A2%BA%E8%AA%8D)
    * [環境構築時、発生したエラーの原因調査及び解決方法まとめ]()  
 * [CSSフレームワーク](https://github.com/Paku-Soba/Svelte-example-app/wiki/GitHub%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E4%BD%9C%E6%88%90_%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89#css%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF)
 
