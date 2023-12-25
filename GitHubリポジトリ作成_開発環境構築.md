@@ -271,3 +271,6 @@ found 0 vulnerabilities
 </details>
 
 ## CSSフレームワーク
+
+### Svelte KitプロジェクトでのTailwindCSS、daisyUI環境構築
+### プロジェクトの起動、TailwindCSS、daisyUI動作確認
