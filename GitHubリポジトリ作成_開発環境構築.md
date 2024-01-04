@@ -275,4 +275,23 @@ found 0 vulnerabilities
 ## CSSフレームワーク
 
 ### Svelte KitプロジェクトでのTailwindCSS、daisyUI環境構築
+
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW whisper-front % npm install -D tailwindcss postcss autoprefixer
+
+added 70 packages, and audited 328 packages in 11s
+
+81 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+mac-mr9v2j001@CSAMC-FVFDM030P3YW whisper-front % npx tailwindcss init -p
+
+Created Tailwind CSS config file: tailwind.config.js
+Created PostCSS config file: postcss.config.js
+
+```
+
 ### プロジェクト起動、TailwindCSS、daisyUI動作確認
+
+### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
