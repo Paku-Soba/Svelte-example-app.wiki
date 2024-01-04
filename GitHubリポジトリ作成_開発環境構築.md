@@ -296,6 +296,7 @@ Created PostCSS config file: postcss.config.js
 
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
 PATHを通す方法
+
 ログからエラー内容確認
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % cat 2024-01-04T06_16_26_758Z-debug-0.log 
