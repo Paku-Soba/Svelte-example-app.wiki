@@ -301,8 +301,10 @@ Created PostCSS config file: postcss.config.js
       * `info using node@v19.7.0`エラー内容からnode.jsバージョンの切り替えが反映されてないことを確認。
       * 作業途中でデフォルトシェルを【bash】から【zsh】に変更した為、nodebrewのPATHが通ってなかったのが原因で再度エラー発生。
       * シェルに応じた設定ファイルにて、nodebrewのPATHを追記する必要がある。
+
 <details>
 <summary>debug logエラー内容</summary>
+
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % cat 2024-01-04T06_16_26_758Z-debug-0.log 
 
@@ -379,12 +381,11 @@ mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % which node
 mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % node -v
 v19.7.0
 ```
-</details>
 
+</details>
 
 <details>
 <summary>解決方法まとめ</summary>
-
 ① echoコマンドを使ってデフォルトシェルを確認する。
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % echo $SHELL
