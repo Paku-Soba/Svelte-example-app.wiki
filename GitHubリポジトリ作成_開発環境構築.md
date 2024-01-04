@@ -296,6 +296,84 @@ Created PostCSS config file: postcss.config.js
 
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
 PATHを通す方法
+ログからエラー内容確認
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % cat 2024-01-04T06_16_26_758Z-debug-0.log 
+
+0 verbose cli /usr/local/Cellar/node/19.7.0/bin/node /usr/local/bin/npm
+1 info using npm@9.5.0
+2 info using node@v19.7.0
+3 timing npm:load:whichnode Completed in 1ms
+4 timing config:load:defaults Completed in 2ms
+5 timing config:load:file:/usr/local/lib/node_modules/npm/npmrc Completed in 2ms
+6 timing config:load:builtin Completed in 2ms
+7 timing config:load:cli Completed in 3ms
+8 timing config:load:env Completed in 1ms
+9 timing config:load:file:/Users/mac-mr9v2j001/Documents/GitHub/whisper-front-main 2/.npmrc Completed in 1ms
+10 timing config:load:project Completed in 3ms
+11 timing config:load:file:/Users/mac-mr9v2j001/.npmrc Completed in 1ms
+12 timing config:load:user Completed in 1ms
+13 timing config:load:file:/usr/local/Cellar/node/19.7.0/etc/npmrc Completed in 0ms
+14 timing config:load:global Completed in 0ms
+15 timing config:load:setEnvs Completed in 1ms
+16 timing config:load Completed in 13ms
+17 timing npm:load:configload Completed in 13ms
+18 timing npm:load:mkdirpcache Completed in 0ms
+19 timing npm:load:mkdirplogs Completed in 0ms
+20 verbose title npm install
+21 verbose argv "install"
+22 timing npm:load:setTitle Completed in 3ms
+23 timing config:load:flatten Completed in 2ms
+24 timing npm:load:display Completed in 3ms
+25 verbose logfile logs-max:10 dir:/Users/mac-mr9v2j001/.npm/_logs/2024-01-04T06_16_26_758Z-
+26 verbose logfile /Users/mac-mr9v2j001/.npm/_logs/2024-01-04T06_16_26_758Z-debug-0.log
+27 timing npm:load:logFile Completed in 4ms
+28 timing npm:load:timers Completed in 0ms
+29 timing npm:load:configScope Completed in 0ms
+30 timing npm:load Completed in 24ms
+31 timing arborist:ctor Completed in 1ms
+32 silly logfile start cleaning logs, removing 1 files
+33 silly logfile done cleaning log files
+34 timing idealTree:init Completed in 135ms
+35 timing idealTree:userRequests Completed in 0ms
+36 silly idealTree buildDeps
+37 timing idealTree:#root Completed in 0ms
+38 timing idealTree:buildDeps Completed in 1ms
+39 timing idealTree:fixDepFlags Completed in 0ms
+40 timing idealTree Completed in 139ms
+41 timing command:install Completed in 153ms
+42 verbose stack Error: Unsupported engine
+42 verbose stack     at checkEngine (/usr/local/lib/node_modules/npm/node_modules/npm-install-checks/lib/index.js:14:25)
+42 verbose stack     at [checkEngineAndPlatform] (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:224:11)
+42 verbose stack     at Arborist.buildIdealTree (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:210:42)
+42 verbose stack     at async Promise.all (index 1)
+42 verbose stack     at async Arborist.reify (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:159:5)
+42 verbose stack     at async Install.exec (/usr/local/lib/node_modules/npm/lib/commands/install.js:146:5)
+42 verbose stack     at async module.exports (/usr/local/lib/node_modules/npm/lib/cli.js:134:5)
+43 verbose pkgid @sveltejs/vite-plugin-svelte@3.0.1
+44 verbose cwd /Users/mac-mr9v2j001/Documents/GitHub/whisper-front-main 2
+45 verbose Darwin 22.5.0
+46 verbose node v19.7.0
+47 verbose npm  v9.5.0
+48 error code EBADENGINE
+49 error engine Unsupported engine
+50 error engine Not compatible with your version of node/npm: @sveltejs/vite-plugin-svelte@3.0.1
+51 error notsup Not compatible with your version of node/npm: @sveltejs/vite-plugin-svelte@3.0.1
+51 error notsup Required: {"node":"^18.0.0 || >=20"}
+51 error notsup Actual:   {"npm":"9.5.0","node":"v19.7.0"}
+52 verbose exit 1
+53 timing npm Completed in 200ms
+54 verbose unfinished npm timer reify 1704348986805
+55 verbose unfinished npm timer reify:loadTrees 1704348986815
+56 verbose code 1
+57 error A complete log of this run can be found in:
+57 error     /Users/mac-mr9v2j001/.npm/_logs/2024-01-04T06_16_26_758Z-debug-0.log
+mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % which node
+/usr/local/opt/node/bin/node
+mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % node -v
+v19.7.0
+```
+
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW whisper-front % node -v
 v21.5.0
