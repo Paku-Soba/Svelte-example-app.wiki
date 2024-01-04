@@ -387,12 +387,13 @@ v19.7.0
 <details>
 <summary>解決方法まとめ</summary>
 ① echoコマンドを使ってデフォルトシェルを確認する。
+
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % echo $SHELL
 /bin/zsh
 ```
 
-② カレントディレクトリの情報から設定ファイルが存在するか確認する。※zshの場合、「.zshrc」が設定ファイルとなる。
+② カレントディレクトリの情報から使用しているシェルの設定ファイルが存在するか確認する。※【zsh】の場合、「.zshrc」が設定ファイルとなる。
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % ls -a
 ```
@@ -411,7 +412,7 @@ export PATH=$HOME/.nodebrew/current/bin:$PATH
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % source .zshrc
 ```
-⑥ node.jsのバージョンを再度設定し、バージョン確認を行う。`npm install`コマンド実行し、エラー解決及びパッケージインストール正常終了確認。
+⑥ node.jsのバージョンを再度設定し、バージョン確認を行う。<br>`npm install`コマンド実行し、エラー解決及びパッケージインストール正常終了確認。
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % nodebrew ls  
 v14.15.4
