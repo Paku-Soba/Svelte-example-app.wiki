@@ -295,9 +295,11 @@ Created PostCSS config file: postcss.config.js
 ### プロジェクト起動、TailwindCSS、daisyUI動作確認
 
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
-PATHを通す方法
-
-ログからエラー内容確認
+* node.js最新版バージョンインストール及び設定済み
+* ログからエラー内容確認
+* バージョンの切り替えが反映されてないことを確認
+* デフォルトシェルをbashからzshに変更した為、nodebrewのPATHが通ってなかったのが原因でエラー発生
+* PATHを通す
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % cat 2024-01-04T06_16_26_758Z-debug-0.log 
 
