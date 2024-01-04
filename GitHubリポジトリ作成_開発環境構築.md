@@ -295,11 +295,12 @@ Created PostCSS config file: postcss.config.js
 ### プロジェクト起動、TailwindCSS、daisyUI動作確認
 
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
-* node.js最新版バージョンインストール及び設定済み
-* ログからエラー内容確認
-* バージョンの切り替えが反映されてないことを確認
-* デフォルトシェルをbashからzshに変更した為、nodebrewのPATHが通ってなかったのが原因でエラー発生
-* PATHを通す
+* `npm install`コマンド実行時、再度エラー発生。
+   * node.js最新版バージョンインストール及び設定済み。
+   * debug logからエラー内容確認。
+      * `info using node@v19.7.0`エラー内容からnode.jsバージョンの切り替えが反映されてないことを確認。
+      * 作業途中でデフォルトシェルを【bash】から【zsh】に変更した為、nodebrewのPATHが通ってなかったのが原因で再度エラー発生。
+      * シェルに応じた設定ファイルにて、nodebrewのPATHを追記する必要がある。
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % cat 2024-01-04T06_16_26_758Z-debug-0.log 
 
@@ -354,7 +355,7 @@ mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % cat 2024-01-04T06_16_26_758Z-debug-0.lo
 42 verbose stack     at async Install.exec (/usr/local/lib/node_modules/npm/lib/commands/install.js:146:5)
 42 verbose stack     at async module.exports (/usr/local/lib/node_modules/npm/lib/cli.js:134:5)
 43 verbose pkgid @sveltejs/vite-plugin-svelte@3.0.1
-44 verbose cwd /Users/mac-mr9v2j001/Documents/GitHub/whisper-front-main 2
+44 verbose cwd /Users/mac-mr9v2j001/Documents/GitHub/whisper-front
 45 verbose Darwin 22.5.0
 46 verbose node v19.7.0
 47 verbose npm  v9.5.0
@@ -377,7 +378,43 @@ mac-mr9v2j001@CSAMC-FVFDM030P3YW _logs % node -v
 v19.7.0
 ```
 
+<details>
+<summary>解決方法まとめ</summary>
+① echoコマンドを使ってデフォルトシェルを確認する。
 ```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % echo $SHELL
+/bin/zsh
+```
+
+② カレントディレクトリの情報を確認し、設定ファイルが存在するか確認する。zshの場合、「.zshrc」が設定ファイルとなる。
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % ls -a
+```
+
+③ 設定ファイルを編集する。
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % open .zshrc
+```
+
+④　nodebrewのPATHを追記し、PATHを通す。※nodebrewでnode.jsを管理している為
+```
+export PATH=$HOME/.nodebrew/current/bin:$PATH
+```
+
+⑤ 設定ファイルに追記した内容を反映する。
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % source .zshrc
+```
+⑥ node.jsのバージョンを再度設定し、バージョン確認を行う。`npm install`コマンド実行し、エラー解決及びパッケージインストール正常終了確認。
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % nodebrew ls  
+v14.15.4
+v19.7.0
+v21.5.0
+
+current: v21.5.0
+mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % nodebrew use v21.5.0
+use v21.5.0
 mac-mr9v2j001@CSAMC-FVFDM030P3YW whisper-front % node -v
 v21.5.0
 mac-mr9v2j001@CSAMC-FVFDM030P3YW whisper-front % npm install
@@ -389,3 +426,4 @@ added 257 packages, and audited 258 packages in 13s
 
 found 0 vulnerabilities
 ```
+</details>
