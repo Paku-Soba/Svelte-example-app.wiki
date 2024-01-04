@@ -295,3 +295,16 @@ Created PostCSS config file: postcss.config.js
 ### プロジェクト起動、TailwindCSS、daisyUI動作確認
 
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
+PATHを通す方法
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW whisper-front % node -v
+v21.5.0
+mac-mr9v2j001@CSAMC-FVFDM030P3YW whisper-front % npm install
+
+added 257 packages, and audited 258 packages in 13s
+
+57 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+```
