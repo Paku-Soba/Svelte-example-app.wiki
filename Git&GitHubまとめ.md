@@ -129,4 +129,8 @@ Try different ways to input / output information.
 * PlanB
    * Implementation → Finding essential information → Understanding the Content → Implementation
 
+→ In the case of PlanA, it is costly. Because information processing requires time and resources. 
+<br>If there is a prerequisite knowledge of the technology, PlanB is more effective.Allowing for efficient progress in tasks.
+<br>Input and Output are necessary to understand information. For information acquisition, both PlanA and PlanB are effective. Just Try it.
+
 </details>
