@@ -323,7 +323,7 @@ found 0 vulnerabilities
       * Macにnodebrewによるインストール及びバージョン管理方法でnode.jsをインストールしている。
    * debug logからエラー内容確認。
       * `info using node@v19.7.0`エラー内容からnode.jsバージョンの切り替えが反映されてないことを確認。
-      * node.js最新版バージョンインストール後、作業途中でデフォルトシェルを【bash】から【zsh】に変更した為、nodebrewのPATHが通ってなかったのが原因で再度エラー発生。
+      * 作業途中でデフォルトシェルを【bash】から【zsh】に変更した為、nodebrewのPATHが通ってなかったのが原因で再度エラー発生。
       * nodebrewでnode.jsを管理している為、シェルに応じた設定ファイルにて、nodebrewのPATHを追記する必要がある。
 
 <details>
