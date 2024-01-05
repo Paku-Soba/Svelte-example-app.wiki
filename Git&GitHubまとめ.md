@@ -72,9 +72,9 @@ mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % git branch
 * [GitHub Introduction](https://docs.github.com/ja/get-started/quickstart/hello-world#introduction)
 * [About Repositories](https://docs.github.com/ja/repositories/creating-and-managing-repositories/about-repositories)
 * [Creating A NewRepository](https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-new-repository)
-   * ローカルで作成したプロジェクトをGitHubリポジトリにPUSHする。
-   * GitHubリポジトリからプロジェクトを作成しPUSHする。
-     * 今回はGitHubリポジトリからブランチを作成して対応を行う。
+   * ローカルで作成したプロジェクトをGitHubリポジトリにPushる。
+   * GitHubリポジトリからプロジェクトを作成しPushする。
+     * 今回はGitHubリポジトリからブランチを作成して環境構築対応を行う。
 
 ### 参考記事
 * [【GitHub】リポジトリを作成する手順](https://zenn.dev/ymkn8crz/articles/0ce05e8a1e472e)
