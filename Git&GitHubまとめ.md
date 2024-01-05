@@ -1,12 +1,3 @@
-### Git Hub
-
-* [GitHub Introduction](https://docs.github.com/ja/get-started/quickstart/hello-world#introduction)
-* [About Repositories](https://docs.github.com/ja/repositories/creating-and-managing-repositories/about-repositories)
-* [Creating A NewRepository](https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-new-repository)
-   * ローカルで作成したプロジェクトをGitHubリポジトリにPUSHする。
-   * GitHubリポジトリからプロジェクトを作成しPUSHする。
-     * 今回はGitHubリポジトリからブランチを作成して対応を行う。
-
 ### Gitコマンドライン
 * `git init`: ローカルリポジトリを作成する。コマンド実行したディレクトリの配下に、「.git」ディレクトリが自動作成される。
    * この作業でGitでバージョン管理をするための準備は完了となる。 
@@ -18,9 +9,6 @@
    * -mオプションを付けると、コマンドラインから直接コミットメッセージを指定できる。
 * 
 
-
-※ `echo "# Svelte-SampleApp" >> README.md`: 「# Svelte-SampleApp」をREADME.mdに出力する。
-* [【Linux】echoコマンドの使用方法](https://qiita.com/empty948/items/6031785e23d8fdbb1a5a#%E6%96%87%E5%AD%97%E5%88%97%E3%82%92%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E5%87%BA%E5%8A%9B)
 
 ```
 The default interactive shell is now zsh.
@@ -68,6 +56,7 @@ Date:   Wed Dec 20 16:32:11 2023 +0900
 
     first commit
 ```
+* `git branch`:コマンドを実行すると作成済みのブランチ一覧と現在使用中のブランチの確認ができる。
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % git branch
 * #InstallTailwind
@@ -75,14 +64,25 @@ mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % git branch
   main
 ```
 
+※ `echo "# Svelte-SampleApp" >> README.md`: 「# Svelte-SampleApp」をREADME.mdに出力する。
+* [【Linux】echoコマンドの使用方法](https://qiita.com/empty948/items/6031785e23d8fdbb1a5a#%E6%96%87%E5%AD%97%E5%88%97%E3%82%92%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E5%87%BA%E5%8A%9B)
+
+### Git Hub
+
+* [GitHub Introduction](https://docs.github.com/ja/get-started/quickstart/hello-world#introduction)
+* [About Repositories](https://docs.github.com/ja/repositories/creating-and-managing-repositories/about-repositories)
+* [Creating A NewRepository](https://docs.github.com/ja/repositories/creating-and-managing-repositories/creating-a-new-repository)
+   * ローカルで作成したプロジェクトをGitHubリポジトリにPUSHする。
+   * GitHubリポジトリからプロジェクトを作成しPUSHする。
+     * 今回はGitHubリポジトリからブランチを作成して対応を行う。
+
 ### 参考記事
 * [【GitHub】リポジトリを作成する手順](https://zenn.dev/ymkn8crz/articles/0ce05e8a1e472e)
 * [【Github】…or push an existing repository from the command lineとは何か？処理内容を実例で解説](https://prograshi.com/general/git/push-an-existing-repository-from-the-command-line/)
 * [【Git初心者向け】リポジトリの作成からpushまでを解説](https://www.sejuku.net/blog/70775)
+* [GitHubとは？](https://www.sejuku.net/blog/7901)
 * [GitHubでリポジトリを作成した後に出てくるコマンドラインの説明](https://qiita.com/JetNel0/items/052e704ff747380a6c33)
 * [GitHubを使って新規プロジェクト開発を始めるまで](https://qiita.com/daikideal/items/819f63e5f936bd5155fd)
-* [Git](https://www.sejuku.net/blog/7901)
-
 
 <details>
 <summary>Compile Information Plan</summary>
