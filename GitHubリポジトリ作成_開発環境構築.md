@@ -275,21 +275,42 @@ found 0 vulnerabilities
 ## CSSフレームワーク
 
 ### Svelte KitプロジェクトでのTailwindCSS、daisyUI環境構築
+* リモートリポジトリから新しいブランチを作成し、SvelteKitプロジェクト配下にてTailwindCSS、daisyUI環境構築を実施。
+   * ローカルリポジトリ名は、「Svelte-SampleApp」 リモートリポジトリ名は、「whisper-front」.
 
 ```
-mac-mr9v2j001@CSAMC-FVFDM030P3YW whisper-front % npm install -D tailwindcss postcss autoprefixer
+mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npm install
 
-added 70 packages, and audited 328 packages in 11s
+up to date, audited 258 packages in 3s
+
+57 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npm install -D tailwindcss postcss autoprefixer
+
+added 70 packages, changed 1 package, and audited 328 packages in 7s
 
 81 packages are looking for funding
   run `npm fund` for details
 
 found 0 vulnerabilities
-mac-mr9v2j001@CSAMC-FVFDM030P3YW whisper-front % npx tailwindcss init -p
+mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npx tailwindcss init -p
 
 Created Tailwind CSS config file: tailwind.config.js
 Created PostCSS config file: postcss.config.js
+mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % git branch
+* #InstallTailwind
+  CreateSvelteKit
+  main
+mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npm i -D daisyui@latest
 
+added 4 packages, and audited 332 packages in 3s
+
+82 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
 ```
 
 ### プロジェクト起動、TailwindCSS、daisyUI動作確認
