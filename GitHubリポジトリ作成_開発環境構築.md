@@ -297,10 +297,11 @@ Created PostCSS config file: postcss.config.js
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
 * `npm install`コマンド実行時、再度エラー発生。
    * node.js最新版バージョンインストール及び設定済み。
+      * Macにnodebrewによるインストール及びバージョン管理方法でnode.jsをインストールしている。
    * debug logからエラー内容確認。
       * `info using node@v19.7.0`エラー内容からnode.jsバージョンの切り替えが反映されてないことを確認。
       * 作業途中でデフォルトシェルを【bash】から【zsh】に変更した為、nodebrewのPATHが通ってなかったのが原因で再度エラー発生。
-      * シェルに応じた設定ファイルにて、nodebrewのPATHを追記する必要がある。
+      * nodebrewでnode.jsを管理している為、シェルに応じた設定ファイルにて、nodebrewのPATHを追記する必要がある。
 
 <details>
 <summary>debug logエラー内容</summary>
