@@ -7,8 +7,10 @@
    * `git add .`: カントリディレクトリ配下のすべてのファイルを追加する。
 * `git commit -m "first commit"`: ステージングエリアに登録したファイルをコミットする。
    * -mオプションを付けると、コマンドラインから直接コミットメッセージを指定できる。
-* 
-
+   * コマンドを実行するとコミットされてその結果が表示される。 
+* `git branch -M main`
+* `git remote add origin https://github.com/Paku-Soba/Svelte-SampleApp.git`
+* `git push -u origin main`
 
 ```
 The default interactive shell is now zsh.
@@ -41,7 +43,9 @@ CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git push -u origin main
 remote: Support for password authentication was removed on August 13, 2021.
 remote: Please see https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls for information on currently recommended modes of authentication.
 fatal: Authentication failed for 'https://github.com/Paku-Soba/Svelte-SampleApp.git/'
-
+```
+* `git log`:
+```
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git log
 
 commit 9cf74644213663ad8bfbbd130b67282f9fe77f5a (origin/main, origin/HEAD, main)
