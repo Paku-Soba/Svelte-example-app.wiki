@@ -31,7 +31,7 @@
 　 　↑ add
 作業中のディレクトリ
 ```
-
+#### GitHubリポジトリ作成からPushまでの流れ
 ```
 The default interactive shell is now zsh.
 To update your account to use zsh, please run `chsh -s /bin/zsh`.
@@ -64,7 +64,8 @@ remote: Support for password authentication was removed on August 13, 2021.
 remote: Please see https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls for information on currently recommended modes of authentication.
 fatal: Authentication failed for 'https://github.com/Paku-Soba/Svelte-SampleApp.git/'
 ```
-* `git log`:
+* `git log`
+   * 
 ```
 CSAMC-FVFDM030P3YW:Svelte-SampleApp mac-mr9v2j001$ git log
 
@@ -80,7 +81,8 @@ Date:   Wed Dec 20 16:32:11 2023 +0900
 
     first commit
 ```
-* `git branch`:コマンドを実行すると作成済みのブランチ一覧と現在使用中のブランチの確認ができる。
+* `git branch`
+   * コマンドを実行すると作成済みのブランチ一覧と現在使用中のブランチ確認ができる。
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % git branch
 * #InstallTailwind
