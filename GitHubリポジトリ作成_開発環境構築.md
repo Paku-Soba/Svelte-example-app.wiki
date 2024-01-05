@@ -276,7 +276,7 @@ found 0 vulnerabilities
 
 ### Svelte KitプロジェクトでのTailwindCSS、daisyUI環境構築
 * リモートリポジトリから新しいブランチを作成、SvelteKitプロジェクト配下にてTailwindCSS,daisyUI環境構築実施。
-   * GitHubリポジトリ名をWebUI画面から「Svelte-SampleApp」から「whisper-front」へ変更した為
+   * WebUI画面からGitHubリポジトリ名を「Svelte-SampleApp」から「whisper-front」へ変更した為
    * ローカル上のプロジェクト名は「Svelte-SampleApp」 リモートリポジトリ名は、「whisper-front」となる。
 * [TailwindCSS](https://github.com/Paku-Soba/Svelte-example-app/wiki/TailwindCSS_%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%A4%9C%E8%A8%BC#svelte-kit%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%A7%E3%81%AEtailwind-css%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%A4%9C%E8%A8%BC)及び[daisyUIインストール方法手順](https://github.com/Paku-Soba/Svelte-example-app/wiki/Plugin1.%E3%80%80daisyUI_%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%A4%9C%E8%A8%BC#tailwind-css%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%A8%E3%81%97%E3%81%A6daisyui%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%A4%9C%E8%A8%BC)に従って設定ファイルにて環境構築に必要な設定を行う。
 
@@ -316,6 +316,39 @@ found 0 vulnerabilities
 ```
 
 ### プロジェクト起動、TailwindCSS、daisyUI動作確認
+* プロジェクトを起動し、TailwindCSS、daisyUI CSSフレームワームの反映及び動作確認済み。
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npm run dev -- --open
+
+> svelte-sampleapp@0.0.1 dev
+> vite dev --open
+
+Forced re-optimization of dependencies
+
+  VITE v5.0.10  ready in 4826 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+🌼   daisyUI 4.5.0
+├─ ✔︎ 2 themes added            https://daisyui.com/docs/themes
+╰─ ★ Star daisyUI on GitHub     https://github.com/saadeghi/daisyui
+
+
+🌼   daisyUI 4.5.0
+├─ ✔︎ 2 themes added            https://daisyui.com/docs/themes
+╰─ ★ Star daisyUI on GitHub     https://github.com/saadeghi/daisyui
+
+
+🌼   daisyUI 4.5.0
+├─ ✔︎ 2 themes added            https://daisyui.com/docs/themes
+╰─ ★ Star daisyUI on GitHub     https://github.com/saadeghi/daisyui
+
+```
+
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/4b95fd57-7182-4354-8276-2baca003d786
+
 
 ### 環境構築時、発生したエラーの原因調査及び解決方法まとめ
 * `npm install`コマンド実行時、再度エラー発生。
