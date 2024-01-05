@@ -276,8 +276,8 @@ found 0 vulnerabilities
 
 ### Svelte KitプロジェクトでのTailwindCSS、daisyUI環境構築
 * リモートリポジトリから新しいブランチを作成、SvelteKitプロジェクト配下にてTailwindCSS,daisyUI環境構築実施。
-   * GitHubリポジトリ名を「Svelte-SampleApp」から「whisper-front」へ変更した為
-   * ローカルリポジトリ名は、「Svelte-SampleApp」 リモートリポジトリ名は、「whisper-front」となる。
+   * GitHubリポジトリ名をWebUI画面から「Svelte-SampleApp」から「whisper-front」へ変更した為
+   * ローカル上のプロジェクト名は「Svelte-SampleApp」 リモートリポジトリ名は、「whisper-front」となる。
 * [TailwindCSS](https://github.com/Paku-Soba/Svelte-example-app/wiki/TailwindCSS_%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%A4%9C%E8%A8%BC#svelte-kit%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%A7%E3%81%AEtailwind-css%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%A4%9C%E8%A8%BC)及び[daisyUIインストール方法手順](https://github.com/Paku-Soba/Svelte-example-app/wiki/Plugin1.%E3%80%80daisyUI_%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%A4%9C%E8%A8%BC#tailwind-css%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%A8%E3%81%97%E3%81%A6daisyui%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%A4%9C%E8%A8%BC)に従って設定ファイルにて環境構築に必要な設定を行う。
 
 ```
