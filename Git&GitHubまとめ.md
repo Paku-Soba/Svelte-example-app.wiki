@@ -135,7 +135,7 @@ Try different ways to input / output information.
 
 </details>
 
-### ブランチ運用について理解すること
+### 【課題】 Git履歴からブランチ運用について理解すること
 <details>
 <summary>Git log</summary>
 <img width="1628" alt="スクリーンショット 2024-01-05 16 47 14" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/9c8c2d7e-6a6e-46a5-a72f-26b8739bd475">
