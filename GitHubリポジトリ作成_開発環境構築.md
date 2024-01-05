@@ -275,7 +275,7 @@ found 0 vulnerabilities
 ## CSSフレームワーク
 
 ### Svelte KitプロジェクトでのTailwindCSS、daisyUI環境構築
-* リモートリポジトリから新しいブランチを作成し、SvelteKitプロジェクト配下にてTailwindCSS、daisyUI環境構築を実施。
+* リモートリポジトリから新しいブランチを作成、SvelteKitプロジェクト配下にてTailwindCSS,daisyUI環境構築実施。
    * ローカルリポジトリ名は、「Svelte-SampleApp」 リモートリポジトリ名は、「whisper-front」.
 
 ```
