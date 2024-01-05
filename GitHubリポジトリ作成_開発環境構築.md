@@ -404,7 +404,7 @@ mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % ls -a
 mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % open .zshrc
 ```
 
-④　nodebrewのPATHを追記し、PATHを通す。※nodebrewでnode.jsを管理している為
+④ nodebrewのPATHを追記し、PATHを通す。※nodebrewでnode.jsを管理している為
 ```
 export PATH=$HOME/.nodebrew/current/bin:$PATH
 ```
@@ -425,6 +425,8 @@ mac-mr9v2j001@CSAMC-FVFDM030P3YW ~ % nodebrew use v21.5.0
 use v21.5.0
 mac-mr9v2j001@CSAMC-FVFDM030P3YW whisper-front % node -v
 v21.5.0
+
+// SvelteKitプロジェクト配下
 mac-mr9v2j001@CSAMC-FVFDM030P3YW whisper-front % npm install
 
 added 257 packages, and audited 258 packages in 13s
