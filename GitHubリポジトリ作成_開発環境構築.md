@@ -277,7 +277,8 @@ found 0 vulnerabilities
 ### Svelte KitプロジェクトでのTailwindCSS、daisyUI環境構築
 * リモートリポジトリから新しいブランチを作成、SvelteKitプロジェクト配下にてTailwindCSS,daisyUI環境構築実施。
    * GitHubリポジトリ名を変更した為
-　　　　　　* ローカルリポジトリ名は、「Svelte-SampleApp」 リモートリポジトリ名は、「whisper-front」となる。
+   * ローカルリポジトリ名は、「Svelte-SampleApp」 リモートリポジトリ名は、「whisper-front」となる。
+* [](),[]()手順に従って設定ファイル
 
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npm install
