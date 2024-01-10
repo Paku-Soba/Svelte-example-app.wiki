@@ -5,3 +5,5 @@ https://daisyui.com/docs/themes/
 https://github.com/saadeghi/theme-change
 
 https://daisyui.com/docs/config/
+
+https://daisyui.com/theme-generator/
