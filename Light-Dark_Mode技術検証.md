@@ -1,4 +1,5 @@
 * daisyUIのthemesを使って画面のLight/Dark_Modeの技術検証を行う。
 
 https://daisyui.com/docs/themes/
+
 https://github.com/saadeghi/theme-change
