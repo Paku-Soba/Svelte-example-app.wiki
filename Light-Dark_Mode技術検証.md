@@ -29,7 +29,7 @@ https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2a4c13fb-db1c-4224-8795-c58def02076b
 
 ◾️ Themes設定修正内容
-* tailwind.config.jsファイルにてdaisyUI設定方法修正
+* tailwind.config.jsファイルにてdaisyUI themes設定方法修正
 * 変更前
    * Tailwind config としてthemesを記載 
 ```
