@@ -60,7 +60,7 @@ export default {
     prefix: "", // prefix for daisyUI classnames (components, modifiers and responsive class names. Not colors)
     logs: true, // Shows info about daisyUI version and used config in the console when building your CSS
     themeRoot: ":root", // The element that receives theme color CSS variables
-  },　← daisyUI configとして記載
+  },　← daisyUIのthemesを反映させる為には、daisyUI configとして記載する必要がある
 }
 ```
 
