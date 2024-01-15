@@ -137,8 +137,8 @@ Try different ways to input / output information.
 
 ### 【課題】 Git履歴からブランチ運用について理解すること
 <details>
-<summary>Git log</summary>
-<img width="1628" alt="スクリーンショット 2024-01-05 16 47 14" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/9c8c2d7e-6a6e-46a5-a72f-26b8739bd475">
+<summary>Git Log</summary>
+<img width="1844" alt="GitLog" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/f5ae6b61-b348-4577-9f72-8186d88cd317">
 </details>
 
 https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches
