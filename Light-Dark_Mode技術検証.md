@@ -38,7 +38,6 @@ export default {
     extend: {},
     themes: ["cupcake", "dark", "cmyk"],← ここでthemesを記載した
   },
-
 ```
 * 変更後
 ```
