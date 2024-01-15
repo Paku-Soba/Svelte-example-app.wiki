@@ -66,6 +66,10 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/762901b2-3984-4d
 * ページ全体にモード変換を反映させる場合
    * app.htmlファイルにてモード変換のスイッチボタンを実装する必要がある。
 
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/188866e7-80ef-4433-a2c0-a89e1a110f66
+
+
+
 ### 【課題】How to add a new color to daisyUI themes？
 * Light/Dark_Mode変換に色指定の可能性あり。
    * 指定の色設定にコストがかかる場合、他のライブラリ検証もしくはdaisyUI themes中での使用を検討する。
