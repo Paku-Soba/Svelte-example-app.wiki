@@ -71,6 +71,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/762901b2-3984-4d
 
 ### 【課題】How to add a new color to daisyUI themes？
 * Light/Dark_Mode変換に色指定の可能性あり。
+   * 指定の色設定にコストがかかる場合、他のライブラリ検証もしくはdaisyUI themes中での使用を検討する。
 
 https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
 
