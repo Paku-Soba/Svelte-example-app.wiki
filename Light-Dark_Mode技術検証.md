@@ -15,7 +15,6 @@ https://github.com/saadeghi/theme-change
 [Svelte DaisyUi Light & Dark Theme Switcher](https://www.google.com/search?q=daisyui+theme+changer&rlz=1C5GCEM_en&oq=&gs_lcrp=EgZjaHJvbWUqCQgAECMYJxjqAjIJCAAQIxgnGOoCMgkIARAjGCcY6gIyCQgCECMYJxjqAjIJCAMQIxgnGOoCMgkIBBAjGCcY6gIyCQgFECMYJxjqAjIJCAYQIxgnGOoCMgkIBxAjGCcY6gLSAQkzMjY2ajBqMTWoAgiwAgE&sourceid=chrome&ie=UTF-8#fpstate=ive&vld=cid:7aeec68c,vid:EuLS-k1ZSqA,st:0)
  Adding The theme Controller Switch Button
 
-https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
 
 * How to use daisyUI themes?
    * To use a theme, add its name in tailwind.config.js and activate it by adding data-theme attribute to HTML tag:
@@ -73,4 +72,5 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/762901b2-3984-4d
 ### 【課題】How to add a new color to daisyUI themes？
 * Light/Dark_Mode変換に色指定の可能性あり。
 
+https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
 
