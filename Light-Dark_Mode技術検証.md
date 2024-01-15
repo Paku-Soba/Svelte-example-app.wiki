@@ -19,7 +19,7 @@ https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
 
 * How to use daisyUI themes?
    * To use a theme, add its name in tailwind.config.js and activate it by adding data-theme attribute to HTML tag:
-   * tailwind.config.jsファイルにthemeを追加
+   * tailwind.config.jsファイルにthemesを追加
    * HTMLタグにdata-themを記載
 * Theme Controller
    * ThemeControllerでモード変換は可能
