@@ -31,6 +31,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2a4c13fb-db1c-42
 ◾️ Themes設定修正内容
 * tailwind.config.jsファイルにてdaisyUI設定方法修正
 * 変更前
+   * Tailwind config としてthemesを記載 
 ```
 export default {
   content: ['./src/**/*.{html,js,svelte,ts}'],
@@ -40,7 +41,7 @@ export default {
   },
 ```
 * 変更後
-   * daisyUIのthemesを反映させる為には、daisyUIconfigとして記載する必要がある
+   * daisyUIのthemesを反映させる為には、daisyUI configとして記載する必要がある
 ```
 export default {
   content: ['./src/**/*.{html,js,svelte,ts}'],
