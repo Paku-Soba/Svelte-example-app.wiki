@@ -22,7 +22,7 @@ https://github.com/saadeghi/theme-change
 * Theme Controller
    * ThemeControllerでモード変換は可能
    * 色は反映されない為、調査
-
+      * 色の指定方法も合わせて調査 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2a4c13fb-db1c-4224-8795-c58def02076b
 
 
