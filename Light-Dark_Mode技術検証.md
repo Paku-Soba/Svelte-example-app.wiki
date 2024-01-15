@@ -46,7 +46,6 @@ export default {
   content: ['./src/**/*.{html,js,svelte,ts}'],
   theme: {
     extend: {},
-    themes: ["cupcake", "dark", "cmyk"],
   },
   plugins: [require("daisyui")],
 
