@@ -58,7 +58,13 @@ export default {
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/762901b2-3984-4d06-a526-634ea00530a5
 
-
+* +page.svelteファイルにてモード変換のスイッチボタンを実装した場合
+   * そのページのみモード変換となる。
+```
+<input type="checkbox" value="aqua" class="toggle theme-controller"/>
+```
+* ページ全体にモード変換を反映させる場合
+   * app.htmlファイルにてモード変換のスイッチボタンを実装する必要がある。
 
 ### 【課題】How to add a new color to daisyUI themes？
 * Light/Dark_Mode変換に色指定の可能性あり。
