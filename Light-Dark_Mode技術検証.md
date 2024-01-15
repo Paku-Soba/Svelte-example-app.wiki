@@ -24,7 +24,7 @@ https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
 * Theme Controller
    * ThemeControllerでモード変換は可能
    * 色は反映されない為、反映仕組み調査
-      * 色の指定方法も合わせて調査
+      * 色の指定方法も合わせて調査（文字、線など画面要素の変更含む）
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2a4c13fb-db1c-4224-8795-c58def02076b
 
