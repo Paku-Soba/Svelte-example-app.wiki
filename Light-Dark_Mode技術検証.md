@@ -40,6 +40,7 @@ export default {
   },
 ```
 * 変更後
+   * daisyUIのthemesを反映させる為には、daisyUIconfigとして記載する必要がある
 ```
 export default {
   content: ['./src/**/*.{html,js,svelte,ts}'],
