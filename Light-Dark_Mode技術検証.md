@@ -26,6 +26,11 @@ https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
    * 色は反映されない為、反映仕組み調査
       * 色の指定方法も合わせて調査
 
+◾️ 修正内容
+* tailwind.config.jsファイルにてdaisyUI設定方法修正
+* 変更前
+
+* 変更後
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2a4c13fb-db1c-4224-8795-c58def02076b
 
 
