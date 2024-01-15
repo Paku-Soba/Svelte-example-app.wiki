@@ -26,12 +26,43 @@ https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
    * 色は反映されない為、反映仕組み調査
       * 色の指定方法も合わせて調査
 
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2a4c13fb-db1c-4224-8795-c58def02076b
+
 ◾️ 修正内容
 * tailwind.config.jsファイルにてdaisyUI設定方法修正
 * 変更前
+```
+export default {
+  content: ['./src/**/*.{html,js,svelte,ts}'],
+  theme: {
+    extend: {},
+    themes: ["cupcake", "dark", "cmyk"],← ここでthemesを記載した
+  },
 
+```
 * 変更後
-https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2a4c13fb-db1c-4224-8795-c58def02076b
+```
+export default {
+  content: ['./src/**/*.{html,js,svelte,ts}'],
+  theme: {
+    extend: {},
+    themes: ["cupcake", "dark", "cmyk"],
+  },
+  plugins: [require("daisyui")],
+
+  // daisyUI config (optional - here are the default values)
+  daisyui: {
+    themes: true, // false: only light + dark | true: all themes | array: specific themes like this ["light", "dark", "cupcake"]
+    darkTheme: "dark", // name of one of the included themes for dark mode
+    base: true, // applies background color and foreground color for root element by default
+    styled: true, // include daisyUI colors and design decisions for all components
+    utils: true, // adds responsive and modifier utility classes
+    prefix: "", // prefix for daisyUI classnames (components, modifiers and responsive class names. Not colors)
+    logs: true, // Shows info about daisyUI version and used config in the console when building your CSS
+    themeRoot: ":root", // The element that receives theme color CSS variables
+  },　← daisyUI configとして記載
+}
+```
 
 
   
