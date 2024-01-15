@@ -66,5 +66,8 @@ export default {
 ```
 
 
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/762901b2-3984-4d06-a526-634ea00530a5
+
+
   
 
