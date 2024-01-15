@@ -69,5 +69,8 @@ export default {
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/762901b2-3984-4d06-a526-634ea00530a5
 
 
-  
+
+### 【課題】How to add a new color to daisyUI themes？
+* Light/Dark_Mode変換に色指定の可能性あり。
+
 
