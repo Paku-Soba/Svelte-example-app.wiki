@@ -8,6 +8,8 @@ https://daisyui.com/theme-generator/
 
 https://daisyui.com/docs/config/
 
+https://daisyui.com/components/theme-controller/
+
 https://github.com/saadeghi/theme-change
 
 
