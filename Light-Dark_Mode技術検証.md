@@ -12,7 +12,7 @@
    * To use a theme, add its name in tailwind.config.js and activate it by adding data-theme attribute to HTML tag:
    * tailwind.config.jsファイルにthemesを追加
    * HTMLタグにdata-themを記載
-* Theme Controller
+* Theme Controller コンポーネント
    * ThemeControllerでモード変換は可能
    * 色は反映されない為、反映仕組み調査
       * 色の指定方法も合わせて調査（文字、線など画面要素の変更含む。）
