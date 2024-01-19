@@ -75,7 +75,12 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/188866e7-80ef-44
    * 指定の色設定にコストがかかる場合、他のライブラリ検証もしくはdaisyUI themes中での使用を検討する。 
       * daisyUI themesを使用する場合、themesによって色だけではなくUIも異なる。(ボタンや入力フォームなど)
 
-
 https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
 
 [Extending themes](https://daisyui.com/blog/how-to-update-daisyui-4/#4-extending-themes)
+
+* [Svelte Dark Mode - Flowbite](https://flowbite-svelte.com/docs/components/darkmode)
+* [Tailwind CSS ベースのUIフレームワークまとめ](https://zenn.dev/kkeisuke/scraps/c3d668e6388676)
+* [Tailwind CSS のテンプレートサイト【まとめ】](https://qiita.com/Masahiro111/items/f7d6ad8280ae92717f0f)
+
+
