@@ -79,7 +79,7 @@ https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
 
 [Extending themes](https://daisyui.com/blog/how-to-update-daisyui-4/#4-extending-themes)
 
-* [Svelte Dark Mode - Flowbite](https://flowbite-svelte.com/docs/components/darkmode)
+* [Svelte Dark Mode - Flowbite](https://flowbite-svelte.com/docs/components/darkmode)⭐️
 * [Tailwind CSS ベースのUIフレームワークまとめ](https://zenn.dev/kkeisuke/scraps/c3d668e6388676)
 * [Tailwind CSS のテンプレートサイト【まとめ】](https://qiita.com/Masahiro111/items/f7d6ad8280ae92717f0f)
 
