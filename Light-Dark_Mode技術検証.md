@@ -85,3 +85,7 @@ https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
 * [Tailwind CSS のテンプレートサイト【まとめ】](https://qiita.com/Masahiro111/items/f7d6ad8280ae92717f0f)
 
 https://preline.co/docs/dark-mode.html#dark-mode-switcher
+
+headlessui ：svelteでの使用例のソースコードなし。
+Konsta UI　：WEBよりアプリUIデザインiOS & Material Design themes
+
