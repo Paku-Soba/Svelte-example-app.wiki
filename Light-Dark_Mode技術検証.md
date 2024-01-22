@@ -89,7 +89,7 @@ https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
 
 https://preline.co/docs/dark-mode.html#dark-mode-switcher
 
-* headlessui ：svelteでの使用例のソースコードなし。
-* Konsta UI ：WEBよりアプリUIデザインコンポーネント iOS & Material Design themes
+* headlessui ：Svelteでの使用例ソースコードなし。
+* Konsta UI ：WEBよりアプリUIデザインコンポーネント。iOS & Material Design themes
 
 
