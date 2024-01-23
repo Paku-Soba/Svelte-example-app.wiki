@@ -85,7 +85,7 @@ https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
    * Flowbiteライブラリ試してみる。
    * [Install Flowbite Svelte](https://flowbite-svelte.com/docs/pages/introduction#Install_Flowbite_Svelte)
 * [Preline UI Dark Mode](https://preline.co/docs/dark-mode.html#dark-mode-switcher) 
-   * [Installation](https://preline.co/docs/index.html) 
+   * [Preline UI Installation](https://preline.co/docs/index.html) 
 * [Tailwind CSS ベースのUIフレームワークまとめ](https://zenn.dev/kkeisuke/scraps/c3d668e6388676)
 * [Tailwind CSS のテンプレートサイト【まとめ】](https://qiita.com/Masahiro111/items/f7d6ad8280ae92717f0f)
 * [【厳選】おすすめのTailwind CSSの便利ツール・プラグイン14選](https://blog.cohu.dev/tailwind-css-tools)
