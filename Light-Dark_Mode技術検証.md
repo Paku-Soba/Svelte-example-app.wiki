@@ -78,6 +78,10 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/188866e7-80ef-44
 https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
 
 [Extending themes](https://daisyui.com/blog/how-to-update-daisyui-4/#4-extending-themes)
+→ Extending themesで何がどこまでできたか試した内容をまとめる。
+→ 順次、他のライブラリを試していく。
+→ 現段階では、デザインがまだ上がってない為、使用できそうな技術検証を続けてみる。
+→ デザインができたら何を使用するか判断する。
 
 * [TailwindCSSでダークモード](https://azukiazusa.dev/blog/tailwindcss-dark-mode/)
    * https://tailwindcss.com/docs/dark-mode
