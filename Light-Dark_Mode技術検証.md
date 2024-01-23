@@ -107,4 +107,4 @@ The emotion is just emotion, not a fact.
 MEMO
 * デザイン上がったタイミングで検討すること
     * Switch Buttonのデザインは、ライブラリごとに異なる。
-    * color 　 
+    * toggle, swap
