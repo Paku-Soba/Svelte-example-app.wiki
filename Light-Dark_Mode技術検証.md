@@ -89,5 +89,9 @@ https://daisyui.com/blog/how-to-add-new-colors-to-daisyui/
 * [【厳選】おすすめのTailwind CSSの便利ツール・プラグイン14選](https://blog.cohu.dev/tailwind-css-tools)
    * headlessui ：Svelteでの使用例ソースコードなし。
    * Konsta UI ：WEBよりアプリUIデザインコンポーネント。iOS & Material Design themes
+* 目的を見失わないこと。
+   * Don't get distracted by my emotions and lose sight of my purpose.
+The emotion is just emotion, not a fact.
+ 
 
 
