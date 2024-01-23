@@ -7,6 +7,7 @@
 * [[TailwindCSS_環境構築検証]]
    * [[Plugin1.　daisyUI_環境構築検証]]
       * [[Light Dark_Mode技術検証]] 
+   * [[Plugin2.　FlowbiteSvelte_環境構築検証]] 
 
 ## 開発環境構築
 * [[GitHubリポジトリ作成_開発環境構築]]
