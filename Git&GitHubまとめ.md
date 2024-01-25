@@ -155,3 +155,4 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
 * 上記の二つのブランチをorigin/mainブランチへマージ状態で#FlowbiteSvelteブランチを作成。
 * #TryThemブランチも同様。
    * daisyUI Themesの検証をまだ続けている為、origin/mainブランチへマージしていない。
+   * #TryThem, #FlowbiteSvelteブランチにて、DarkModeの検証を行なっている。
