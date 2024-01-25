@@ -97,7 +97,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/b8614628-5f2c-43
   
 
 <details>
-<summary>FlowbiteSvelteコンポーネント Label, Input, GradientButton, Alertサンプルコード</summary>
+<summary>Flowbite Svelteコンポーネント Label, Input, GradientButton, Alertサンプルコード</summary>
 
 * src/routes/flowbite/+page.svelte
 ```
