@@ -8,7 +8,7 @@
 ② 「tailwind.config.js」設定ファイルにて
    *  `module.exports = {
   //...
-  plugins: [require("daisyui")],
+  plugins: [require('daisyui')],
 };`
       * プラグインとしてdaisyuiを追記する。
 
