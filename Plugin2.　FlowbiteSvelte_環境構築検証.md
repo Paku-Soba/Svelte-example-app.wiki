@@ -1,9 +1,9 @@
-### Tailwind CSSプラグインとしてFlowbiteSvelte環境構築検証
-　**◾️ FlowbiteSvelteインストール及び設定方法手順**
+### Tailwind CSSプラグインとしてFlowbite Svelte環境構築検証
+　**◾️ Flowbite Svelteインストール及び設定方法手順**
 
 ① SvelteKitプロジェクト配下にて
    * `npm i -D flowbite-svelte flowbite`
-      * FlowbiteSvelteをインストールするコマンドを実行する。
+      * Flowbite Svelteをインストールするコマンドを実行する。
 
 ② 「tailwind.config.js」設定ファイルにて
    *  `module.exports = {
@@ -76,3 +76,89 @@ Re-optimizing dependencies because lockfile has changed
 3:52:01 PM [vite] ✨ optimized dependencies changed. reloading
 
 ```
+
+### Flowbite Svelteサンプルコード作成及び動作確認
+* .svelteファイルにてFlowbite Svelte_コンポーネントを使用したサンプルコード作成。
+* ブラウザ上にてFlowbite Svelte_コンポーネントでスタイリングしたページの動作確認済み。
+
+
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/b8614628-5f2c-43df-a3cc-d6e8dd938cc9
+
+
+**◾️使用した Flowbite Svelteコンポーネント**
+      
+* Components
+   * Alert
+      * [alert #Default_alert](https://flowbite-svelte.com/docs/components/alert#Default_alert)
+   * Buttons
+      * [buttons #Gradient_duotone](https://flowbite-svelte.com/docs/components/buttons#Gradient_duotone)
+   * Forms
+      * [forms #Input_Sizes](https://flowbite-svelte.com/docs/components/forms#Input_Sizes)
+  
+
+<details>
+<summary>FlowbiteSvelteコンポーネント Label, Input, GradientButton, Alertサンプルコード</summary>
+
+* src/routes/flowbite/+page.svelte
+```
+<script>
+    import { Label, Input, GradientButton, Alert } from 'flowbite-svelte';
+</script>
+
+<!-- Svelte Forms - Flowbite (Input Sizes) -->
+<div class="py-5 font-mono text-4xl text-purple-500 font-bold">
+    Svelte Forms - Flowbite
+</div>
+<div class="mb-6">
+    <Label for="large-input" class="block mb-2">Large input</Label>
+    <Input id="large-input" size="lg" placeholder="Large input" />
+</div>
+<div class="mb-6">
+    <Label for="default-input" class="block mb-2">Default input</Label>
+    <Input id="default-input" placeholder="Default input" />
+</div>
+<div class="mb-6">
+    <Label for="small-input" class="block mb-2">Small input</Label>
+    <Input id="small-input" size="sm" placeholder="Small input" />
+</div>
+
+<div class="flex justify-end">
+<GradientButton color="purpleToPink"><a href="https://flowbite-svelte.com/docs/components/forms#Input_Sizes">Input Sizes →</a></GradientButton>
+</div>
+
+
+<!-- Svelte Alert - Flowbite (Default alert) -->
+<div class="py-5 font-mono text-4xl text-blue-500 font-bold">
+    Svelte Alert - Flowbite
+</div>
+<Alert>
+    <span class="font-medium">Default alert!</span>
+    Change a few things up and try submitting again.
+</Alert>
+<Alert color="blue">
+    <span class="font-medium">Info alert!</span>
+    Change a few things up and try submitting again.
+</Alert>
+<Alert color="red">
+    <span class="font-medium">Danger alert!</span>
+    Change a few things up and try submitting again.
+</Alert>
+<Alert color="green">
+    <span class="font-medium">Success alert!</span>
+    Change a few things up and try submitting again.
+</Alert>
+<Alert color="yellow">
+    <span class="font-medium">Warning alert!</span>
+    Change a few things up and try submitting again.
+</Alert>
+<Alert color="dark">
+    <span class="font-medium">Dark alert!</span>
+    Change a few things up and try submitting again.
+</Alert>
+
+<div class="py-5 flex justify-end">
+    <GradientButton color="cyanToBlue"><a href="https://flowbite-svelte.com/docs/components/alert#Default_alert">Default alert →</a></GradientButton>
+</div>
+
+```
+</details>
