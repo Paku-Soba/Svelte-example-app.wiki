@@ -11,15 +11,14 @@ content: ['./src/**/*.{html,js,svelte,ts}','./node_modules/flowbite-svelte/**/*.
   //...
   plugins: [require('daisyui', 'flowbite/plugin')],
 };`
-      * 　contentプロパティにflowbite-svelteモジュールを追記する。
+      * contentプロパティにflowbite-svelteモジュールを追記する。
       * プラグインとしてflowbiteを追記する。 
 
 ③ `npm run dev -- --open`コマンドを実行、プロジェクトを起動フレームワーク反映を確認する。
    * FlowbiteSvelteインストール及び設定方法は、公式ドキュメントを参考にする。
-      * [Install_Flowbite_Svelte](https://flowbite-svelte.com/docs/pages/introduction#Install_Flowbite_Svelte)
+      * [Install　Flowbite　Svelte](https://flowbite-svelte.com/docs/pages/introduction#Install_Flowbite_Svelte)
 
-
-
+```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npm install
 
 up to date, audited 352 packages in 982ms
@@ -76,3 +75,4 @@ Re-optimizing dependencies because lockfile has changed
 3:52:01 PM [vite] ✨ new dependencies optimized: @neoconfetti/svelte
 3:52:01 PM [vite] ✨ optimized dependencies changed. reloading
 
+```
