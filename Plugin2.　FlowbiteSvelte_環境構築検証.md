@@ -16,7 +16,7 @@ content: ['./src/**/*.{html,js,svelte,ts}','./node_modules/flowbite-svelte/**/*.
 
 ③ `npm run dev -- --open`コマンドを実行、プロジェクトを起動フレームワーク反映を確認する。
    * FlowbiteSvelteインストール及び設定方法は、公式ドキュメントを参考にする。
-      * [Install　Flowbite　Svelte](https://flowbite-svelte.com/docs/pages/introduction#Install_Flowbite_Svelte)
+      * [Install Flowbite Svelte](https://flowbite-svelte.com/docs/pages/introduction#Install_Flowbite_Svelte)
 
 ```
 mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npm install
