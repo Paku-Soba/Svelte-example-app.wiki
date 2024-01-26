@@ -162,3 +162,39 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/b8614628-5f2c-43
 
 ```
 </details>
+
+
+最初のインストール時エラー発生
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npm i -D flowbite-svelte flowbite
+
+added 20 packages, and audited 352 packages in 13s
+
+84 packages are looking for funding
+  run `npm fund` for details
+
+2 high severity vulnerabilities
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+npm notice 
+npm notice New minor version of npm available! 10.2.4 -> 10.4.0
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v10.4.0
+npm notice Run npm install -g npm@10.4.0 to update!
+npm notice 
+mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npm install
+
+up to date, audited 352 packages in 982ms
+
+84 packages are looking for funding
+  run `npm fund` for details
+
+2 high severity vulnerabilities
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+```
