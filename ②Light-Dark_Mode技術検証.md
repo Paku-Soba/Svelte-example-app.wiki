@@ -16,4 +16,4 @@ https://flowbite-svelte.com/docs/components/darkmode
 
 Technology alone is not enough.
 It's technology married with liberal arts and the humanities that yields us the result that makes our heart sing.
-何を実現する？
+何を実現する？　Better is not enough.Be different.
