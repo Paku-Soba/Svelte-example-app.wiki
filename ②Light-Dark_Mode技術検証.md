@@ -14,4 +14,6 @@ https://flowbite-svelte.com/docs/components/darkmode
 <DarkMode />
 ```
 
+core value
+
 
