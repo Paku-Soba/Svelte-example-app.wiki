@@ -198,3 +198,5 @@ To address all issues, run:
 
 Run `npm audit` for details.
 ```
+
+2 high severity vulnerabilities
