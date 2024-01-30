@@ -17,12 +17,14 @@ https://flowbite-svelte.com/docs/components/darkmode
 * ページ全体に反映されない状態
    * コンポーネントのみモード変換となる。
    * 使い方再度確認する。 
-      * importしたコンポーネントを全体に反映させる。 
+      * importしたコンポーネントをページ全体に反映させる。 
          * そもそも可能？ 
          * flowbite-svelte 公式ホームページにてDarkMode変換実装有り。 
-            * html　タグでの設定確認する。 
-            * コンポーネントをimportしているファイル確認する。 
-      * svelteファイル内でコンポーネントを使用している。 
+            * DarkModeコンポーネント使用ではなく、Buttonタグを使用している。 
+               * html　タグでの設定確認する。 
+               * コンポーネントをimportしているファイル確認する。 
+      * svelteファイル内でDarkMode変換するコンポーネントを使用している。 
+         *  観点を変える必要がありそう。
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ce51283a-0f56-4864-b145-92a037bb66ba
 
