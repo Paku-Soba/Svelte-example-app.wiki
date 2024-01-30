@@ -14,6 +14,9 @@ https://flowbite-svelte.com/docs/components/darkmode
 <DarkMode />
 ```
 
-core value
+* ページ全体に反映されない状態
+   * コンポーネントのみモード変換となる 
+
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ce51283a-0f56-4864-b145-92a037bb66ba
 
 
