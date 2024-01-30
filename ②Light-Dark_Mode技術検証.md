@@ -24,7 +24,8 @@ https://flowbite-svelte.com/docs/components/darkmode
                * html　タグでの設定確認する。 
                * コンポーネントをimportしているファイル確認する。 
       * svelteファイル内でDarkMode変換するコンポーネントを使用している。 
-         *  観点を変える必要がありそう。
+         * Dark Mode変換するコンポーネントを使用している為、その部分のみ変換となるのは妥当。
+         * 観点を変える必要がありそう。
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ce51283a-0f56-4864-b145-92a037bb66ba
 
