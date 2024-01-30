@@ -18,8 +18,14 @@ https://flowbite-svelte.com/docs/components/darkmode
    * コンポーネントのみモード変換となる。
    * 使い方再度確認する。 
       * importしたコンポーネントを全体に反映させる。 
+         * そもそも可能？ 
+         * flowbite-svelte 公式ホームページにてDarkMode変換実装有り。 
+            * html　タグでの設定確認する。 
       * svelteファイル内でコンポーネントを使用している。 
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ce51283a-0f56-4864-b145-92a037bb66ba
+
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/b6318d0b-ef0a-4e6f-af88-d9e9a30bc39d
+
 
 
