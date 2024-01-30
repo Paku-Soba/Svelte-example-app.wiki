@@ -31,7 +31,7 @@ https://flowbite-svelte.com/docs/components/darkmode
    * Flowbite Svelteコンポーネント(=部品)の場合、全体ではなくコンポーネント部分のみモード変換となる為
       * Light/Darkモード変換技術として適切ではないと判断、検討する技術から外す。
 
-→ これ以上コストかける必要性はない為、Flowbite Svelteライブラリの検証は完了とする。 
+→ これ以上コストかける必要性はない為、Flowbite SvelteライブラリのDark Mode検証は完了とする。 
 
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ce51283a-0f56-4864-b145-92a037bb66ba
