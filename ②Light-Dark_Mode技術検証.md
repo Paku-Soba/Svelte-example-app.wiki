@@ -1,7 +1,7 @@
 ### Svelte Dark Mode - Flowbite
 
 * Flowbite SvelteライブラリのDark Mode検証を行う。
-   * [Components darkmode](https://flowbite-svelte.com/docs/components/darkmode) 
+   * [Components Darkmode](https://flowbite-svelte.com/docs/components/darkmode) 
 
 ```
 <!-- src/routes/+layout.svelte -->
