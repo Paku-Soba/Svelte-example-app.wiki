@@ -1,6 +1,6 @@
-Svelte Dark Mode - Flowbite
+### Svelte Dark Mode - Flowbite
 
-Flowbite SvelteライブラリのDark Mode検証を行う。
+* Flowbite SvelteライブラリのDark Mode検証を行う。
 
 https://flowbite-svelte.com/docs/components/darkmode
 
@@ -26,6 +26,13 @@ https://flowbite-svelte.com/docs/components/darkmode
       * svelteファイル内でDarkMode変換するコンポーネントを使用している。 
          * Dark Mode変換するコンポーネントを使用している為、その部分のみ変換となるのは妥当。
          * 観点を変える必要がありそう。考える。
+* 今回のLight/Darkモード変換技術として適切であるかどうかの観点から考える。
+   * スイッチボタンをクリックした際、モード変換は全体に反映させる必要あり。 
+   * Flowbite Svelteコンポーネント(=部品)の場合、全体ではなくコンポーネント部分のみモード変換となる為
+      * Light/Darkモード変換技術として適切ではないと判断、検討する技術から外す。
+
+→ これ以上コストかける必要性はない為、Flowbite Svelteライブラリの検証は完了とする。 
+
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ce51283a-0f56-4864-b145-92a037bb66ba
 
