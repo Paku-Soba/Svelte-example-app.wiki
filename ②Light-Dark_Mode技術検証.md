@@ -21,6 +21,7 @@ https://flowbite-svelte.com/docs/components/darkmode
          * そもそも可能？ 
          * flowbite-svelte 公式ホームページにてDarkMode変換実装有り。 
             * html　タグでの設定確認する。 
+            * コンポーネントをimportしているファイル確認する。 
       * svelteファイル内でコンポーネントを使用している。 
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ce51283a-0f56-4864-b145-92a037bb66ba
