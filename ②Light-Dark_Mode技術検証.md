@@ -23,7 +23,7 @@ https://flowbite-svelte.com/docs/components/darkmode
             * DarkModeコンポーネント使用ではなく、Buttonタグを使用している。 
                * html　タグでの設定確認する。 
                * コンポーネントをimportしているファイル確認する。 
-      * svelteファイル内でDarkMode変換するコンポーネントを使用している。 
+      * svelteファイル内でDark Mode変換するコンポーネントを使用している。 
          * Dark Mode変換するコンポーネントを使用している為、その部分のみ変換となるのは妥当。
          * 観点を変える必要がありそう。考える。
 * 今回のLight/Darkモード変換技術として適切であるかどうかの観点から考える。
