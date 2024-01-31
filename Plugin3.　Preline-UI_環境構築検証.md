@@ -13,3 +13,4 @@ First, you need to make sure that you have a working [Tailwind CSS](https://tail
 https://stackblitz.com/edit/preline-v2-svelte?file=tailwind.config.js
 
 [Preline UI - License](https://preline.co/docs/license.html#it-requires-you-to)
+* ライセンス内容確認しておく。
