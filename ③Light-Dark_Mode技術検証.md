@@ -1,1 +1,1 @@
-UI
+[Preline UI Dark Mode](https://preline.co/docs/dark-mode.html#dark-mode-switcher)
