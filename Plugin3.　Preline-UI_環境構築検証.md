@@ -9,3 +9,5 @@ First, you need to make sure that you have a working [Tailwind CSS](https://tail
 * Setting up Preline UI in a Svelte project using Tailwind CSS.
 * Quick Svelte setup
    * Svelte is a JS framework for building fast, efficient web apps. If you haven't set up Tailwind CSS yet, check out [SvelteKit Tailwind CSS](https://tailwindcss.com/docs/guides/sveltekit) installation guides.
+
+https://stackblitz.com/edit/preline-v2-svelte?file=tailwind.config.js
