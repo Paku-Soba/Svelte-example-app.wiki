@@ -21,3 +21,22 @@ Preline UI is released under the MIT license and is copyright 2023 Htmlstream. B
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+[It requires you to:](https://preline.co/docs/license.html#it-requires-you-to)
+Keep the license and copyright notice included in Preline UI's CSS and JavaScript files when you use them in your works
+If the source code is downloaded and used as a JS script, follow the terms of the MIT license
+[It permits you to:](https://preline.co/docs/license.html#it-permits-you-to)
+Freely download and use Preline UI, in whole or in part, for personal, private, company internal, or commercial purposes
+Use Preline UI in packages or distributions that you create
+Modify the source code
+Grant a sublicense to modify and distribute Preline UI to third parties not included in the license
+[It forbids you to:](https://preline.co/docs/license.html#it-forbids-you-to)
+Hold the authors and license owners liable for damages as Preline UI is provided without warranty
+Hold the creators or copyright holders of Preline UI liable
+Redistribute any piece of Preline UI without proper attribution
+Use any marks owned by Htmlstream in any way that might state or imply that Htmlstream endorses your distribution
+Use any marks owned by Htmlstream in any way that might state or imply that you created the Htmlstream software in question
+[It does not require you to:](https://preline.co/docs/license.html#it-does-not-require-you-to)
+Include the source of Preline UI itself, or of any modifications you may have made to it, in any redistribution you may assemble that includes it
+Submit changes that you make to Preline UI back to the Preline UI project (though such feedback is encouraged)
+Credit Preline UI when using HTML components only
