@@ -2,6 +2,7 @@
 　**◾️ Preline UIインストール及び設定方法手順**
 
 プロジェクト起動時、`npm run dev -- --open`エラー発生
+解決方法考える。
 
 ```
 SvelteKitError: Not found: /preline/preline.js
