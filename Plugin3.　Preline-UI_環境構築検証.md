@@ -2,6 +2,16 @@
 　**◾️ Preline UIインストール及び設定方法手順**
 
 * プロジェクト起動時、`npm run dev -- --open`エラー発生。解決方法考える。
+   * src/app.html　ファイルにてscriptタグ設定Preline UI JavaScriptファイル埋め込み。
+```
+<body data-sveltekit-preload-data="hover">
+   ...
+   <script src="%sveltekit.assets%/preline/preline.js"></script>
+</body>
+```
+*  エラー内容　Not found: /preline/preline.js
+   * preline/preline.jsファイルはどこから呼び出している？どこにある？ 
+ 
 
 ```
 SvelteKitError: Not found: /preline/preline.js
