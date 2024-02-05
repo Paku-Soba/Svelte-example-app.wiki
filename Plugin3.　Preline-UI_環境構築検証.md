@@ -13,7 +13,6 @@ SvelteKitError: Not found: /preline/preline.js
   status: 404,
   text: 'Not Found'
 }
-
 ```
 
 [Quick setup](https://preline.co/docs/index.html#quick-setup)
