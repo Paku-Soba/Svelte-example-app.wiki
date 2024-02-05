@@ -1,6 +1,21 @@
 ### Tailwind CSSプラグインとしてPreline UI環境構築検証
 　**◾️ Preline UIインストール及び設定方法手順**
 
+プロジェクト起動時、`npm run dev -- --open`エラー発生
+
+```
+SvelteKitError: Not found: /preline/preline.js
+    at resolve (/Users/mac-mr9v2j001/Documents/GitHub/Svelte-SampleApp/node_modules/@sveltejs/kit/src/runtime/server/respond.js:485:13)
+    at resolve (/Users/mac-mr9v2j001/Documents/GitHub/Svelte-SampleApp/node_modules/@sveltejs/kit/src/runtime/server/respond.js:285:5)
+    at #options.hooks.handle (/Users/mac-mr9v2j001/Documents/GitHub/Svelte-SampleApp/node_modules/@sveltejs/kit/src/runtime/server/index.js:59:56)
+    at Module.respond (/Users/mac-mr9v2j001/Documents/GitHub/Svelte-SampleApp/node_modules/@sveltejs/kit/src/runtime/server/respond.js:282:40)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  status: 404,
+  text: 'Not Found'
+}
+
+```
+
 [Quick setup](https://preline.co/docs/index.html#quick-setup)
 This guide will help you get started with Preline UI, including how to run, customize, update, and integrate your project!
 
