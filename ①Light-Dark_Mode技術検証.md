@@ -1,4 +1,4 @@
-#### daisyUI themes
+### daisyUI themes
 * daisyUIのthemesを使って画面のLight/Dark_Modeの技術検証を行う。
 * [config](https://daisyui.com/docs/config/)
 * [themes](https://daisyui.com/docs/themes/)
