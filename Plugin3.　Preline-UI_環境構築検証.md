@@ -2,7 +2,7 @@
 　**◾️ Preline UIインストール及び設定方法手順**
 
 * プロジェクト起動時、`npm run dev -- --open`エラー発生。解決方法考える。
-   * src/app.html　ファイルにてscriptタグ設定Preline UI JavaScriptファイル埋め込み。
+   * src/app.htmlファイルにてscriptタグ設定Preline UI JavaScriptファイル埋め込み。
 ```
 <body data-sveltekit-preload-data="hover">
    ...
