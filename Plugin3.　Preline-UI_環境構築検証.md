@@ -13,6 +13,8 @@
    * preline/preline.jsファイルはどこから呼び出している？どこにある？ 
 
 https://stackoverflow.com/questions/76322961/prelineui-plugin-not-working-causing-a-few-components-which-uses-javascript-to
+
+https://qiita.com/Kaos_laboratory/items/c9df35a276a32873ec93
  
 
 ```
