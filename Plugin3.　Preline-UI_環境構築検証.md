@@ -15,6 +15,8 @@
 https://stackoverflow.com/questions/76322961/prelineui-plugin-not-working-causing-a-few-components-which-uses-javascript-to
 
 https://qiita.com/Kaos_laboratory/items/c9df35a276a32873ec93
+
+https://medium.com/@FArcieri/install-praline-ui-on-sveltekit-9af72b988744
  
 
 ```
