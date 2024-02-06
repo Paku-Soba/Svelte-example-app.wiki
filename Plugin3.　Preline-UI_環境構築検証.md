@@ -9,6 +9,8 @@
    <script src="%sveltekit.assets%/preline/preline.js"></script>
 </body>
 ```
+Add the Preline UI JavaScript
+Include Preline UI JavaScript to the projects_root_directory/src/app.html file.
 *  エラー内容　Not found: /preline/preline.js
    * preline/preline.jsファイルはどこから呼び出している？どこにある？ 
       * config設定見直す。 
