@@ -13,7 +13,10 @@ Add the Preline UI JavaScript
 Include Preline UI JavaScript to the projects_root_directory/src/app.html file.
 *  エラー内容　Not found: /preline/preline.js
    * preline/preline.jsファイルはどこから呼び出している？どこにある？ 
-      * config設定見直す。 
+      * config設定見直す。
+      * 設定見直したが、`npm run dev -- --open`時のエラーは解消されず。
+         * Preline UIのコンポーネントは使用できる状態。
+         * コンポーネントは使用できる状態の為、エラー解決後回し、取り急ぎDark Mode検証を進める。
 
 https://stackoverflow.com/questions/76322961/prelineui-plugin-not-working-causing-a-few-components-which-uses-javascript-to
 
