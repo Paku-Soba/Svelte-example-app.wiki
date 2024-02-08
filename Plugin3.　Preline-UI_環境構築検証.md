@@ -19,7 +19,7 @@ Include Preline UI JavaScript to the projects_root_directory/src/app.html file.
          * コンポーネントは使用できる状態の為、エラー解決は現段階では後回し、取り急ぎDark Mode検証を進める。
             * ただし、設定状況により使用できないコンポーネントがあるかもしれない。 
             * その可能性も踏まえて検証を進める。
-               *　 検証がうまくいかなかった場合、SveltekitプロジェクトでのPreline UIインストール及び反映含み再度設定を見直す。
+               * 検証がうまくいかなかった場合、SveltekitプロジェクトでのPreline UIインストール及び反映含み再度設定を見直す。
 
 https://stackoverflow.com/questions/76322961/prelineui-plugin-not-working-causing-a-few-components-which-uses-javascript-to
 
