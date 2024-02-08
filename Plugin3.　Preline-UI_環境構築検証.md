@@ -12,6 +12,7 @@
 Add the Preline UI JavaScript
 Include Preline UI JavaScript to the projects_root_directory/src/app.html file.
 
+* tailwindcss.config.jsファイルにて設定contentプロパティのmodules内容修正
 ```
 export default {
   content: ['./src/**/*.{html,js,svelte,ts}','./node_modules/preline/dist/*.{html,js,svelte,ts}'],
