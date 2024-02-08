@@ -16,6 +16,7 @@ Include Preline UI JavaScript to the projects_root_directory/src/app.html file.
 ```
 export default {
   content: ['./src/**/*.{html,js,svelte,ts}','./node_modules/preline/dist/*.{html,js,svelte,ts}'],
+・・・
 ```
 *  エラー内容　Not found: /preline/preline.js
    * preline/preline.jsファイルはどこから呼び出している？どこにある？ 
