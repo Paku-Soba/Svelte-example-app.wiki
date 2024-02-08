@@ -1,7 +1,9 @@
 * Preline UIライブラリのDark Mode検証を行う。
    * [Preline UI Dark Mode](https://preline.co/docs/dark-mode.html#dark-mode-switcher)
-* +page.svelteファイルにてDarkMdoeコンポーネントを実装。
+* +page.svelteファイルにてDarkMdoeコードを実装。
    * スウィッチボタンクリックした際、 全体は反映されず。 
+[Switcher](https://preline.co/docs/dark-mode.html#dark-mode-switcher)
+Use data-hs-theme-switch If you want to create a dark mode switcher for Tailwind CSS and Preline UI, you'll have to add some JavaScript code and a toggle element that a user can use to change their preferences.
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/4bbb5a2c-2d02-40fc-a674-3e062021df3b
 * PrelineUIライブラリによるとスイッチボタンをクリックするとモード変換は全体へ反映される。
