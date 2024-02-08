@@ -156,3 +156,6 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
 * #TryThemブランチも同様。
    * daisyUI Themesの検証をまだ続けている為、origin/mainブランチへマージしていない。
    * #TryThem, #FlowbiteSvelteブランチにて、DarkModeの検証を行なっている。
+
+▪️2/8時点_開発環境Git履歴
+<img width="1419" alt="Git履歴" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/86a1a6ec-9314-4864-b414-be3a17c9d32f">
