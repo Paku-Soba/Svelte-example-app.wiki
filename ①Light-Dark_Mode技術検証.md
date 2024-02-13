@@ -108,3 +108,9 @@ MEMO
 * デザイン上がったタイミングで検討すること
     * Switch Buttonのデザインは、ライブラリごとに異なる。
     * toggle, swap, icons
+* 2/13時点_モード変換検証状況
+    * daisyUI themes反映なし(色反映なし、白黒）→ daisyUI機能なのか、TailwindCSSなのか確認必要。
+    * daisyUI themes反映あり
+    * daisyUI themesカスタマイズ検証中
+    * Preline UIライブラリ設定見直し中
+    * flowbite-svelteライブラリは検討から外す
