@@ -159,3 +159,5 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
 
 ◾️2/8時点_開発環境Git履歴
 <img width="1419" alt="Git履歴" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/86a1a6ec-9314-4864-b414-be3a17c9d32f">
+
+→ 現段階では技術検証実施中のブランチがメインとなる為、リポジトリの資産連携時、整理する必要有り。
