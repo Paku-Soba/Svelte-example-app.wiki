@@ -11,6 +11,7 @@
       * [[②Light Dark_Mode技術検証]]
    * [[Plugin3.　Preline UI_環境構築検証]]
       * [[③Light Dark_Mode技術検証]]
+* [[UIデザイン検証まとめ]]
 
 ## 開発環境構築
 * [[GitHubリポジトリ作成_開発環境構築]]
