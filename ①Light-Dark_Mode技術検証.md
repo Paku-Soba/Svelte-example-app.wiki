@@ -110,6 +110,8 @@ MEMO
     * toggle, swap, icons
 * 2/13時点_モード変換検証状況
     * daisyUI themes反映なし(色反映なし、白黒）→ daisyUI機能なのか、TailwindCSSなのか確認必要。
+       * daisyUI themes設定ではなく、Tailwind configのthemeプロパティにthemesを記載した為
+       * TailwindCSSのデフォルトモード変換の可能性が高い。
     * daisyUI themes反映あり
     * daisyUI themesカスタマイズ検証中
     * Preline UIライブラリ設定見直し中
