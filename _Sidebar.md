@@ -9,7 +9,7 @@
       * [[①Light Dark_Mode技術検証]] 
    * [[Plugin2.　FlowbiteSvelte_環境構築検証]] 
       * [[②Light Dark_Mode技術検証]]
-   * [[Plugin3.　Preline UI_環境構築検証]]
+   * [[【保留】Plugin3.　Preline UI_環境構築検証]]
       * [[③Light Dark_Mode技術検証]]
 * [[UIデザイン検証まとめ]]
 
