@@ -15,7 +15,7 @@
 
 ### TODO
 * XD開発者用リンクでUIデザイン確認
-   * [デザインスペック共有について](https://helpx.adobe.com/jp/xd/help/publish-design-specs.html)
+   * [デザインスペック共有](https://helpx.adobe.com/jp/xd/help/publish-design-specs.html)について確認する。
    * マージン、色、フォント、アイコンなどをSVGの状態でダウンロードを試す。
    * 活用方法確認する。 
       * コード便利書く方法模索する。
