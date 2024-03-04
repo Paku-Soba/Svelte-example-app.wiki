@@ -13,6 +13,9 @@
       * 対応できるデザインと調査が必要なデザインを区別する為
          * 必要に応じて、ライブラリ調査する。
 
+***
+
+
 ### TODO
 * XD開発者用リンクでUIデザイン確認。
    * [デザインスペック共有](https://helpx.adobe.com/jp/xd/help/publish-design-specs.html)について確認する。
