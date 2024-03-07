@@ -15,3 +15,9 @@
 
 * アイコンのSVGダウンロードうまくいかない為、後回し。
    * まとめて対応する。  
+
+### ◾️画像のダウンロード方法
+
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/4b0370e1-b106-494a-a366-c74854779332
+
+
