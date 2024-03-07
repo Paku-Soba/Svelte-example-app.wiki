@@ -161,3 +161,18 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
 <img width="1419" alt="Git履歴" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/86a1a6ec-9314-4864-b414-be3a17c9d32f">
 
 → 現段階では技術検証実施中のブランチがメインとなる為、リポジトリの資産連携時、整理する必要有り。
+
+◾️3/7時点_開発環境Git履歴
+<img width="1592" alt="0307Gitlog" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/35441de5-30b8-4f32-b194-c7b093a3945b">
+
+* サンプルコード実装ブランチ運用について
+* #UIsampleCode ブランチで大まかなUIサンプルコード実装を進める。
+   * 現段階でのブランチは、ほとんど検証状態のブランチな為 
+   * 複数のブランチでサンプルコードを実装するより一つのブランチでまとめて実装した方が効率的であると判断。
+   * 但し、実装したコード（修正含む）は、部品単位でこまめにpushするようにする。
+      * 部品作りを優先して進めている為、Layout（Header,Main,Footer）どうするか、考える。 
+      * アイコンSVG対応は、まとめて行う。 
+         * mainブランチへmargeする際、競合が発生することを認識しておく。
+         * 競合解決等は、margeするタイミングで考える。  
+
+
