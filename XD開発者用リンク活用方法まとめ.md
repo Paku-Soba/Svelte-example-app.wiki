@@ -12,14 +12,14 @@
 
 → XD開発者用リンクからCSSコードをコピーして使えることもできるが、今回使用するライブラリは、Tailwind CSSの為、Tailwind CSS使用を優先する。
 
-### ◾️XD開発者リンクよりSVGダウンロードについて
+### ◾️XD開発者リンクより SVGダウンロードについて
 * 3/7(木) 時点_アイコンのSVGダウンロードうまくいかない為、後回し。
    * まとめて対応する。  
       * ダウンロードできなかった原因について(※ 3/8(金) 時点_ 実装対応時、原因判明)
          * アイコンが画像としてデザインされている要素と画像ではない要素が混在していた為
          * デザインスペックタブに切り替えを行い、アイコンを選択しても「アセット」が表示されない要素も存在する。
  
-### ◾️画像のSVGダウンロード方法
+### ◾️画像の SVGダウンロード方法
 1. 右レールの </> アイコンをクリックしてデザインスペックのタブに切り替える。
 1. デザインスペックタブに切り替えて「アセット」を選択する。
 1. ダウンロードする画像を選択し、「ダウンロード」ボタンをクリックする。
@@ -27,7 +27,7 @@
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/4b0370e1-b106-494a-a366-c74854779332
 
-### ◾️pxサイズ確認及びスタイリング指定方法
+### ◾️pxサイズ 確認及び スタイリング指定方法
 1. 右レールの </> アイコンをクリックしてデザインスペックのタブに切り替える。
 1. デザインスペックタブに切り替えた状態で、pxサイズを確認するデザイン要素をクリックする。<br>※ 例） エラーダイアログ pxサイズ確認。
 1. 右上の四角形 width、heightのpxサイズを確認する。
@@ -43,4 +43,27 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/4b0370e1-b106-49
 ```
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/b9646290-e2c0-44e8-bee2-ffcafbf089d0
 
+### ◾️GradationColor 確認方法
+1. 右レールの </> アイコンをクリックしてデザインスペックのタブに切り替える。
+1. デザインスペックタブに切り替えた状態で「アピアランス」を選択する。
+1. 線型グラデーションカラーを選択するとカラーがコピーできる。
+1. コピーしたカラーをtailwind.congif ファイルにてcolorsプロパティを使用し設定する。
+
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/075c99f4-2bb7-49fb-a29e-80fa9f1adb1a
+
+
+### ◾️Tailwind CSSでの GradationColor 及び 文字間隔指定方法
+1. [TailwindCSSの**gradientユーティリティ**](https://tailwindcss.com/docs/gradient-color-stops)を使用しグラデーションを実装する
+1. <header>タグにて、`bg-gradient-to-{グラデーション方向}`を指定し、クラデーションで表現する色を`from-{color}`、`to-{color}`ユーティリティで指定する。
+1. 文字の間隔は、[TailwindCSSの**tracking-{size}ユーティリティ**](https://tailwindcss.com/docs/letter-spacing)を使用し実装する。
+1. 今回の場合、headerのサイト名表記を`tracking-widest`クラスを使用し文字の間隔を実装。
+
+```
+...
+<header class="bg-gradient-to-b from-headerColor02 to-headerColor01">
+	<span class="px-5 py-2 text-white font-thin text-4xl tracking-widest">SCRIBE ASSIST</span>
+</header>
+...
+```
+<img width="1465" alt="headerGradation" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/7cf8ee7b-46dd-493a-ae82-7d2f052361f2">
 
