@@ -18,6 +18,8 @@
       * ダウンロードできなかった原因について(※ 3/8(金) 時点_ 実装対応時、原因判明)
          * アイコンが画像としてデザインされている要素と画像ではない要素が混在していた為
          * デザインスペックタブに切り替えを行い、アイコンを選択しても「アセット」が表示されない要素も存在する。
+
+→ 画像としてSVGダウンロードできないアイコンは、アイコンライブラリを使用する。
  
 ### ◾️画像の SVGダウンロード方法
 1. 右レールの </> アイコンをクリックしてデザインスペックのタブに切り替える。
@@ -53,7 +55,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/075c99f4-2bb7-49
 
 
 ### ◾️Tailwind CSSでの GradationColor 及び 文字間隔指定方法
-1. [TailwindCSSの**gradientユーティリティ**](https://tailwindcss.com/docs/gradient-color-stops)を使用しグラデーションを実装する
+1. [TailwindCSSの**gradientユーティリティ**](https://tailwindcss.com/docs/gradient-color-stops)を使用しグラデーションを実装する。
 1. <header>タグにて、`bg-gradient-to-{グラデーション方向}`を指定し、クラデーションで表現する色を`from-{color}`、`to-{color}`ユーティリティで指定する。
 1. 文字の間隔は、[TailwindCSSの**tracking-{size}ユーティリティ**](https://tailwindcss.com/docs/letter-spacing)を使用し実装する。
 1. 今回の場合、headerのサイト名表記を`tracking-widest`クラスを使用し文字の間隔を実装。
