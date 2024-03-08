@@ -56,7 +56,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/075c99f4-2bb7-49
 
 ### ◾️Tailwind CSSでの GradationColor 及び 文字間隔指定方法
 1. [TailwindCSSの**gradientユーティリティ**](https://tailwindcss.com/docs/gradient-color-stops)を使用しグラデーションを実装する。
-1. <header>タグにて、`bg-gradient-to-{グラデーション方向}`を指定し、クラデーションで表現する色を`from-{color}`、`to-{color}`ユーティリティで指定する。
+1. <header> タグにて、`bg-gradient-to-{グラデーション方向}`を指定、クラデーションとして表現する色を`from-{color}`、`to-{color}`ユーティリティで指定する。
 1. 文字の間隔は、[TailwindCSSの**tracking-{size}ユーティリティ**](https://tailwindcss.com/docs/letter-spacing)を使用し実装する。
 1. 今回の場合、headerのサイト名表記を`tracking-widest`クラスを使用し文字の間隔を実装。
 
