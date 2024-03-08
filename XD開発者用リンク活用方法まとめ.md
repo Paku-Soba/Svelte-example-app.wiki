@@ -67,5 +67,6 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/075c99f4-2bb7-49
 </header>
 ...
 ```
+* layout Header及びご利用にあたって画面実装
 <img width="1465" alt="headerGradation" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/7cf8ee7b-46dd-493a-ae82-7d2f052361f2">
 
