@@ -33,8 +33,8 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/4b0370e1-b106-49
 ```
 <style>
 .modal-box {
-		max-width: 692px;
-		max-height: 100px;
+	max-width: 692px;
+	max-height: 100px;
 	}
 </style>
 ```
