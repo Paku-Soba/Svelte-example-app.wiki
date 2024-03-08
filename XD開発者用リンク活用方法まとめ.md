@@ -24,4 +24,20 @@
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/4b0370e1-b106-494a-a366-c74854779332
 
+### ◾️pxサイズ確認及びスタイリング指定方法
+1. 右レールの </> アイコンをクリックしてデザインスペックのタブに切り替える。
+1. デザインスペックタブに切り替えた状態で、pxサイズを確認するデザイン要素をクリックする。
+1. 右上の四角形width,heightのpxサイズを確認する。
+1. <style>タグにて、max-width,max-height使用してpxサイズのCSSコードを書く。
+
+```
+<style>
+.modal-box {
+		max-width: 692px;
+		max-height: 100px;
+	}
+</style>
+```
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/b9646290-e2c0-44e8-bee2-ffcafbf089d0
+
 
