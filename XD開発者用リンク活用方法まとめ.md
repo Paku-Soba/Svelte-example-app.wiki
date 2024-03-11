@@ -12,6 +12,8 @@
 
 → XD開発者用リンクからCSSコードをコピーして使えることもできるが、今回使用するライブラリは、Tailwind CSSの為、Tailwind CSS使用を優先する。
 
+## 1. 画像
+
 ### ◾️XD開発者リンクより SVGダウンロードについて
 * 3/7(木) 時点_アイコンのSVGダウンロードうまくいかない為、後回し。
    * まとめて対応する。  
@@ -29,6 +31,8 @@
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/4b0370e1-b106-494a-a366-c74854779332
 
+
+## 2. pxサイズ
 ### ◾️pxサイズ 確認及び スタイリング指定方法
 1. 右レールの </> アイコンをクリックしてデザインスペックのタブに切り替える。
 1. デザインスペックタブに切り替えた状態で、pxサイズを確認するデザイン要素をクリックする。<br>※ 例） エラーダイアログ pxサイズ確認。
@@ -45,6 +49,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/4b0370e1-b106-49
 ```
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/b9646290-e2c0-44e8-bee2-ffcafbf089d0
 
+## 3. カラー
 ### ◾️GradationColor 確認方法
 1. 右レールの </> アイコンをクリックしてデザインスペックのタブに切り替える。
 1. デザインスペックタブに切り替えた状態で「アピアランス」を選択する。
@@ -70,6 +75,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/075c99f4-2bb7-49
 * layout Header及びご利用にあたって画面実装
 <img width="1465" alt="headerGradation" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/7cf8ee7b-46dd-493a-ae82-7d2f052361f2">
 
+## 4. 文字
 ### ◾️文字のコピー方法
 1. 右レールの </> アイコンをクリックしてデザインスペックのタブに切り替える。
 1. デザインスペックタブに切り替えて「コンテンツ」を選択する。
