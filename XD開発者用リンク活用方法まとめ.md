@@ -2,7 +2,7 @@
 * [1. 画像](https://github.com/Paku-Soba/Svelte-example-app/wiki/XD%E9%96%8B%E7%99%BA%E8%80%85%E7%94%A8%E3%83%AA%E3%83%B3%E3%82%AF%E6%B4%BB%E7%94%A8%E6%96%B9%E6%B3%95%E3%81%BE%E3%81%A8%E3%82%81#1-%E7%94%BB%E5%83%8F)
 * [2. pxサイズ](https://github.com/Paku-Soba/Svelte-example-app/wiki/XD%E9%96%8B%E7%99%BA%E8%80%85%E7%94%A8%E3%83%AA%E3%83%B3%E3%82%AF%E6%B4%BB%E7%94%A8%E6%96%B9%E6%B3%95%E3%81%BE%E3%81%A8%E3%82%81#2-px%E3%82%B5%E3%82%A4%E3%82%BA)
 * [3. カラー](https://github.com/Paku-Soba/Svelte-example-app/wiki/XD%E9%96%8B%E7%99%BA%E8%80%85%E7%94%A8%E3%83%AA%E3%83%B3%E3%82%AF%E6%B4%BB%E7%94%A8%E6%96%B9%E6%B3%95%E3%81%BE%E3%81%A8%E3%82%81#3-%E3%82%AB%E3%83%A9%E3%83%BC)
-* [4. 文字]()
+* [4. 文字](https://github.com/Paku-Soba/Svelte-example-app/wiki/XD%E9%96%8B%E7%99%BA%E8%80%85%E7%94%A8%E3%83%AA%E3%83%B3%E3%82%AF%E6%B4%BB%E7%94%A8%E6%96%B9%E6%B3%95%E3%81%BE%E3%81%A8%E3%82%81#4-%E6%96%87%E5%AD%97)
 ## XD開発者用リンク活用方法
    * XD開発者用リンク活用方法まとめる。
       * [デザインスペックの表示および確認方法](https://helpx.adobe.com/jp/xd/help/inspect-design-specs.html)
