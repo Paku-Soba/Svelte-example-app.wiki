@@ -70,3 +70,11 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/075c99f4-2bb7-49
 * layout Header及びご利用にあたって画面実装
 <img width="1465" alt="headerGradation" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/7cf8ee7b-46dd-493a-ae82-7d2f052361f2">
 
+### ◾️文字のコピー方法
+1. 右レールの </> アイコンをクリックしてデザインスペックのタブに切り替える。
+1. デザインスペックタブに切り替えて「コンテンツ」を選択する。
+1. コンテンツを選択すると文字のコピーができる。
+
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/360b28cd-5014-465c-b0e6-4c5ecca340c9
+
+
