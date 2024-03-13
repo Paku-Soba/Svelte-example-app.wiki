@@ -16,12 +16,12 @@
 | 7 |要約の変更画面  |src/routes/historyList/+page.svelte||  
 | 8 |プロンプト一覧画面  |src/routes/promptList/+page.svelte||  
 | 9 |新規プロンプト作成画面 |src/routes/promptList/+page.svelte||  
-| 10 |ご利用にあたって画面 |src/routes/about/+page.svelte||  
+| 10 |ご利用にあたって画面 |src/routes/about/+page.svelte|進行中|  
 * リファクタリング観点について
    * 反映されないコード、必要ないコード、重複するコードは削除する。
    * 使う技術は統一させる。
    * TailwindCSSクラスのスタイリングの順番を統一させる。
-      * Flex&Grid,Spacing,Sizing,Typography(Font,Text),Backgrounds
+      * Flex&Grid、Spacing、Sizing、Typography(Font,Text)、Backgrounds
    * リファクタリングするブランチは、#UIsampleCode ブランチを再利用する。    
 
 ### ◾️UIデザイン画面について
