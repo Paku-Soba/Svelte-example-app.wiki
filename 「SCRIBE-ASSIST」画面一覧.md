@@ -73,13 +73,13 @@
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2ca02282-2bbc-46c2-87a4-4934e94cc825
 
 3.サンプルコードに使用したアイコン
-* 開発者用XDリンクにて画像としてSVGダウンロードできたなかったアイコンもあった為、アイコンライブラリを使用。
+* 2/28時点の開発者用XDリンクにて画像としてSVGダウンロードできたなかったアイコンもあった為、アイコンライブラリを使用。
    * 阿久津さんより、アイコンは変わらない為、本番の時はダウンロードできるように設定見直すとのこと。
    * サンプルコードで使用したアイコンは[heroicons](https://heroicons.com/outline)ライブラリを使用している。
-      * 構築する際は画像ではなくベクターデータの方が良いと思うので、[使用する際はSVGで問題ない。](https://credit-saison.slack.com/archives/C058TPMRMJS/p1710296510844099?thread_ts=1709017211.898719&cid=C058TPMRMJS)
+      * 構築する際は画像ではなくベクターデータの方が良い、[使用する際はSVGで問題ない。](https://credit-saison.slack.com/archives/C058TPMRMJS/p1710296510844099?thread_ts=1709017211.898719&cid=C058TPMRMJS)
 
 
 4.ライト/ダークモード変換機能
-* TailwindCSSライブラリを使用し、モード変換の技術検証を行ったが
-   * [阿久津さんとのMTGより](https://github.com/Paku-Soba/Svelte-example-app/wiki/UI%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E6%A4%9C%E8%A8%BC%E3%81%BE%E3%81%A8%E3%82%81#memo)、 現段階では優先順位が低いとのこと。
+* 複数のTailwindCSSライブラリを使用し、モード変換の技術検証を行ったが
+   * [2/27時点_阿久津さんとのMTGより](https://github.com/Paku-Soba/Svelte-example-app/wiki/UI%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E6%A4%9C%E8%A8%BC%E3%81%BE%E3%81%A8%E3%82%81#memo)、 現段階では優先順位が低いとのこと。
    * ユーザー側よりニーズがあれば、対応可能性がある。
