@@ -7,9 +7,17 @@ https://shiftasia.com/ja/column/ci-cd%E3%81%A8%E3%81%AF/#:~:text=CI%2FCD%E3%81%A
 https://www.sbbit.jp/article/cont1/81640
 
 https://www.kagoya.jp/howto/it-glossary/develop/cicd/
+
 https://qiita.com/shinkai_/items/13e76a5641d9ec9a41d2
 
 https://unity.com/ja/solutions/what-ci-cd
+
+https://it-trend.jp/cicd_tool/article/937-874
+
+https://www.atlassian.com/ja/continuous-delivery
+
+https://www.offshore-kaihatsu.com/contents/general/cicd/
+
 
 https://www.stylez.co.jp/aws_columns/realization_of_ci-cd_in_aws/flow_of_cicd_implementation_using_aws/
 
