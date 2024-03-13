@@ -17,6 +17,10 @@
 | 8 |プロンプト一覧画面  |src/routes/promptList/+page.svelte||  
 | 9 |新規プロンプト作成画面 |src/routes/promptList/+page.svelte||  
 | 10 |ご利用にあたって画面 |src/routes/about/+page.svelte||  
+* リファクタリング観点について
+   * 反映されないコード、必要ないコード、重複するコードは削除する。
+   * 使う技術は統一させる。
+   * TailwindCSSクラスのスタイリングの順番を統一させる。     
 
 ### ◾️UIデザイン画面について
 * 現段階での画面、機能をまとめる。
