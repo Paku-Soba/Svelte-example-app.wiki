@@ -185,8 +185,8 @@ Try different ways to input / output information.
 
 | No.  | ブランチ名|用途|状態|備考|
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| 1 |main||||
-| 2 |#TryThem||||
-| 3 |#FlowbiteSvelte||||
-| 4 |#PrelineUI||||
-| 5 |#UIsampleCode||||
+| 1 |main|Defaultブランチ|最新版状態|-|
+| 2 |#TryThem|daisyUIライブラり検証ブランチ|daisyUIのThemes検証状態|daisyUIの他の技術も検証可|
+| 3 |#FlowbiteSvelte|FlowbiteSvelteライブラり検証ブランチ|FlowbiteSvelteのモード変換検証状態|Flowbiteも検証可|
+| 4 |#PrelineUI|PrelineUIライブラリ検証ブランチ|PrelineUIライブラリ設定が必要な状態|ライブラリが必要であれば、使用可|
+| 5 |#UIsampleCode|UIサンプルコード実装ブランチ|mainブランチへマージ済み状態|サンプルコード実装するブランチとして利用可|
