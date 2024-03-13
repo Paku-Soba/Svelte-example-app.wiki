@@ -148,6 +148,7 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
 
 https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests
 
+## GitLog
 ◾️1/25時点_開発環境Git履歴
 <img width="1656" alt="0125_GitLog" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/5516ea57-3a0c-434b-9723-e665fcd5d1b3">
 
