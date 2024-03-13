@@ -20,6 +20,8 @@
 * https://www.kagoya.jp/howto/it-glossary/develop/githubactions/
 * https://docs.github.com/ja/actions/migrating-to-github-actions/manually-migrating-to-github-actions/migrating-from-gitlab-cicd-to-github-actions
 * https://www.ap-com.co.jp/cloudnative/training/azure_devops-github-cicd/
+* https://github.co.jp/features/actions
+
 
 CI/CD構成が正しいかどうか、ソースコードのビルドが成功するかどうか、CI/CDテストはGitHubActionsがするのか？
 
