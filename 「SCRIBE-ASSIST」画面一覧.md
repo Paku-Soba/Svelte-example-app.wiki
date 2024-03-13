@@ -20,8 +20,9 @@
 * リファクタリング観点について
    * 反映されないコード、必要ないコード、重複するコードは削除する。
    * 使う技術は統一させる。
-   * TailwindCSSクラスのスタイリングの順番を統一させる。  
-      * リファクタリングするブランチは、#UIsampleCode ブランチを再利用する。    
+   * TailwindCSSクラスのスタイリングの順番を統一させる。
+      * Flex&Grid,Spacing,Sizing,Typography(Font,Text),Backgrounds
+　　　　　　* リファクタリングするブランチは、#UIsampleCode ブランチを再利用する。    
 
 ### ◾️UIデザイン画面について
 * 現段階での画面、機能をまとめる。
