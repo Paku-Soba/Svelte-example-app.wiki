@@ -195,3 +195,11 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
 | 5 |||||
 | 6 |||||
 | 7 ||||| 
+
+ #FlowbiteSvelte
+  #InstallTailwind
+  #PrelineUI
+  #TryThem
+* #UIsampleCode
+  CreateSvelteKit
+  main
