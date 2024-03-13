@@ -21,11 +21,11 @@
 * https://docs.github.com/ja/actions/migrating-to-github-actions/manually-migrating-to-github-actions/migrating-from-gitlab-cicd-to-github-actions
 * https://www.ap-com.co.jp/cloudnative/training/azure_devops-github-cicd/
 
+CI/CD構成が正しいかどうか、ソースコードのビルドが成功するかどうか、CI/CDテストはGitHubActionsがするのか？
+
+CI/CD構成において、ソースコードビルドが成功する判断基準は何になるのか。環境構築のビルドが成功すればOKとなる？
+
 ### AWS CodePipeline
 
 * https://www.stylez.co.jp/aws_columns/realization_of_ci-cd_in_aws/flow_of_cicd_implementation_using_aws/
 * https://dev.classmethod.jp/articles/devio2023-video-10-aws-github-cicd/
-
-
-CI/CD構成が正しいかどうか、ソースコードのビルドが成功するかどうか、CI/CDテストはGitHubActionsがするのか？
-CI/CD構成において、ソースコードビルドが成功する判断基準は何になるのか。環境構築のビルドが成功すればOKとなる？
