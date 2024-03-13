@@ -15,12 +15,13 @@
 
 ### GitHub Actions CI/CD
 
+* https://github.co.jp/features/actions
+* https://docs.github.com/ja/actions
+* https://docs.github.com/ja/actions/migrating-to-github-actions/manually-migrating-to-github-actions/migrating-from-gitlab-cicd-to-github-actions
 * https://qiita.com/kozukata1993/items/fbbdec14645c3f6f2fb2
 * https://knowledge.sakura.ad.jp/23478/
 * https://www.kagoya.jp/howto/it-glossary/develop/githubactions/
-* https://docs.github.com/ja/actions/migrating-to-github-actions/manually-migrating-to-github-actions/migrating-from-gitlab-cicd-to-github-actions
 * https://www.ap-com.co.jp/cloudnative/training/azure_devops-github-cicd/
-* https://github.co.jp/features/actions
 
 
 CI/CD構成が正しいかどうか、ソースコードのビルドが成功するかどうか、CI/CDテストはGitHubActionsがするのか？
