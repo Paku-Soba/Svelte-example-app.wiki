@@ -7,7 +7,7 @@
 
 | No.  | 作成画面|デレクトリ |リファクタリング状況|
 | ------------- | ------------- | ------------- | ------------- |
-| 1 |要約と議事録作成画面  |src/routes/home/+page.svelte||
+| 1 |要約と議事録作成画面  |src/routes/home/+page.svelte|進行中|
 | 2 |Step1.プロンプト選択画面   |src/routes/step1/+page.svelte||
 | 3 |Step2.ファイルアップロード画面  |src/routes/step2/+page.svelte||
 | 4 |アップロードローディング中画面   |src/routes/loading/+page.svelte||
