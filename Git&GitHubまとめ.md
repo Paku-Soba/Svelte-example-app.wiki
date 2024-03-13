@@ -148,8 +148,10 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
 
 https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests
 
-## GitLog
-◾️1/25時点_開発環境Git履歴
+## 開発環境Git履歴まとめ
+<details>
+<summary>◾️1/25時点_開発環境Git履歴</summary>
+
 <img width="1656" alt="0125_GitLog" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/5516ea57-3a0c-434b-9723-e665fcd5d1b3">
 
 * CreateSvelteKitブランチ、#Install Tailwindブランチは、origin/mainブランチへマージ済み。
@@ -157,13 +159,18 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
 * #TryThemブランチも同様。
    * daisyUI Themesの検証をまだ続けている為、origin/mainブランチへマージしていない。
    * #TryThem, #FlowbiteSvelteブランチにて、DarkModeの検証を行なっている。
+</details>
 
-◾️2/8時点_開発環境Git履歴
+<details>
+<summary>◾️2/8時点_開発環境Git履歴</summary>
 <img width="1419" alt="Git履歴" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/86a1a6ec-9314-4864-b414-be3a17c9d32f">
 
 → 現段階では技術検証実施中のブランチがメインとなる為、リポジトリの資産連携時、整理する必要有り。
+</details>
 
-◾️3/7時点_開発環境Git履歴
+<details>
+<summary>◾️3/7時点_開発環境Git履歴</summary>
+
 <img width="1592" alt="0307Gitlog" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/35441de5-30b8-4f32-b194-c7b093a3945b">
 
 * サンプルコード実装ブランチ運用について
@@ -175,6 +182,6 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
       * アイコンSVG対応は、まとめて行う。 → XD開発用リンクからの対応がコストかかる場合、ライブラリ使用を検討する。
          * mainブランチへmargeする際、競合が発生することを認識しておく。
          * 競合解決等は、margeするタイミングで考える。  
-
+</details>
 
 ## ブランチ状況まとめ
