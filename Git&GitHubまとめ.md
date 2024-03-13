@@ -176,3 +176,4 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
          * 競合解決等は、margeするタイミングで考える。  
 
 
+## ブランチ状況まとめ
