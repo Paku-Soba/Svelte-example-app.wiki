@@ -11,7 +11,7 @@
       * [[②Light Dark_Mode技術検証]]
    * [[【保留】Plugin3.　Preline UI_環境構築検証]]
       * [[③Light Dark_Mode技術検証]]
-* [[UIデザイン検証まとめ]]
+* [[UIデザイン確認まとめ]]
    * [[XD開発者用リンク活用方法まとめ]]
    * [[「SCRIBE ASSIST」画面一覧]]
 
