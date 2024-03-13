@@ -39,6 +39,6 @@
    * 作成したリポジトリにてUI、CSSフレームワークの環境構築方法を確認することができる。
       * [[Git&GitHubまとめ]]
          * Git及びGitHubに関する調査内容をまとめたドキュメントである。
-         * GitコマンドやGit履歴の確認、GitHubについて知識取得をすることができある。
+         * GitコマンドやGit履歴の確認、GitHubについて知識取得をすることができる。
          * [構築したリポジトリのブランチ状況](https://github.com/Paku-Soba/Svelte-example-app/wiki/Git%26GitHub%E3%81%BE%E3%81%A8%E3%82%81#%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E7%8A%B6%E6%B3%81%E3%81%BE%E3%81%A8%E3%82%81)も確認できる。 
  
