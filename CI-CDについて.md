@@ -27,4 +27,5 @@
 * https://dev.classmethod.jp/articles/devio2023-video-10-aws-github-cicd/
 
 
-CI/CD構成が正常であるかどうか、ソースコードのビルドが成功するかどうか、CI/CDテストはGitHubActionsがするのか？
+CI/CD構成が正しいかどうか、ソースコードのビルドが成功するかどうか、CI/CDテストはGitHubActionsがするのか？
+CI/CD構成において、ソースコードビルドが成功する判断基準は何になるのか。環境構築のビルドが成功すればOKとなる？
