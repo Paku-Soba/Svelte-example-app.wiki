@@ -188,18 +188,8 @@ https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/propos
 
 | No.  | ブランチ名|用途|状態|備考|
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| 1 |||||
-| 2 |||||
-| 3 |||||
-| 4 |||||
-| 5 |||||
-| 6 |||||
-| 7 ||||| 
-
- #FlowbiteSvelte
-  #InstallTailwind
-  #PrelineUI
-  #TryThem
-* #UIsampleCode
-  CreateSvelteKit
-  main
+| 1 |main||||
+| 2 |#TryThem||||
+| 3 |#FlowbiteSvelte||||
+| 4 |#PrelineUI||||
+| 5 |#UIsampleCode||||
