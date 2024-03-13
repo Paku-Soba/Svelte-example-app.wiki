@@ -27,3 +27,4 @@
 * https://dev.classmethod.jp/articles/devio2023-video-10-aws-github-cicd/
 
 
+CI/CD構成が正常であるかどうか、ソースコードのビルドが成功するかどうか、CI/CDテストはGitHubActionsがするのか？
