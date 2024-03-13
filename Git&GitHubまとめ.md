@@ -137,14 +137,14 @@ Try different ways to input / output information.
 
 ### 【課題】 Git履歴からブランチ運用について理解すること
 <details>
-<summary>Git Log</summary>
+<summary>Git履歴</summary>
 <img width="1848" alt="GItLog" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/8308ce8e-f553-4aba-a2d2-9bb5b1d65837">
 
 </details>
 
 * [ブランチ概要](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches#about-branches)
 * [リポジトリ内でブランチを作成および削除する](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-and-deleting-branches-within-your-repository)
-* [](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests
+* [プルリクエスト中でのブランチの比較について](https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests
 )
 
 
