@@ -8,14 +8,14 @@
 | No.  | 作成画面|デレクトリ |リファクタリング状況|
 | ------------- | ------------- | ------------- | ------------- |
 | 1 |要約と議事録作成画面  |src/routes/home/+page.svelte|進行中|
-| 2 |Step1.プロンプト選択画面   |src/routes/step1/+page.svelte||
-| 3 |Step2.ファイルアップロード画面  |src/routes/step2/+page.svelte||
-| 4 |アップロードローディング中画面   |src/routes/loading/+page.svelte||
-| 5 |時間指定エラー画面 |src/routes/step2/+page.svelte|| 
-| 6 |履歴一覧画面  |src/routes/historyList/+page.svelte||
-| 7 |要約の変更画面  |src/routes/historyList/+page.svelte||  
-| 8 |プロンプト一覧画面  |src/routes/promptList/+page.svelte||  
-| 9 |新規プロンプト作成画面 |src/routes/promptList/+page.svelte||  
+| 2 |Step1.プロンプト選択画面   |src/routes/step1/+page.svelte|進行中|
+| 3 |Step2.ファイルアップロード画面  |src/routes/step2/+page.svelte|進行中|
+| 4 |アップロードローディング中画面   |src/routes/loading/+page.svelte|進行中|
+| 5 |時間指定エラー画面 |src/routes/step2/+page.svelte|進行中| 
+| 6 |履歴一覧画面  |src/routes/historyList/+page.svelte|進行中|
+| 7 |要約の変更画面  |src/routes/historyList/+page.svelte|進行中|  
+| 8 |プロンプト一覧画面  |src/routes/promptList/+page.svelte|進行中|  
+| 9 |新規プロンプト作成画面 |src/routes/promptList/+page.svelte|進行中|  
 | 10 |ご利用にあたって画面 |src/routes/about/+page.svelte|進行中|  
 * リファクタリング観点について
    * 反映されないコード、必要ないコード、重複するコードは削除する。
