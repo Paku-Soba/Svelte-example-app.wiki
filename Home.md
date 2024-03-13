@@ -1,4 +1,4 @@
-Welcome to the Svelte-example-app wiki!
+フロント側のUI、CSSフレームワーク環境構築に関するドキュメントとなる。
 
 # 目次
 
