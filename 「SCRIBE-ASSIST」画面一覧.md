@@ -12,10 +12,10 @@
 | 3 |Step2.ファイルアップロード画面  |src/routes/step2/+page.svelte|○|
 | 4 |アップロードローディング中画面   |src/routes/loading/+page.svelte削除、src/routes/step2/+page.svelteへ移植|○|
 | 5 |時間指定エラー画面 |src/routes/step2/+page.svelte|○| 
-| 6 |履歴一覧画面  |src/routes/historyList/+page.svelte|進行中|
-| 7 |要約の変更画面  |src/routes/historyList/+page.svelte|進行中|  
-| 8 |プロンプト一覧画面  |src/routes/promptList/+page.svelte|進行中|  
-| 9 |新規プロンプト作成画面 |src/routes/promptList/+page.svelte|進行中|  
+| 6 |履歴一覧画面  |src/routes/historyList/+page.svelte|○|
+| 7 |要約の変更画面  |src/routes/historyList/+page.svelte|○|  
+| 8 |プロンプト一覧画面  |src/routes/promptList/+page.svelte|○|  
+| 9 |新規プロンプト作成画面 |src/routes/promptList/+page.svelte|○|  
 | 10 |ご利用にあたって画面 |src/routes/about/+page.svelte|○|  
 * リファクタリング観点について
    * 反映されないコード、必要ないコード、重複するコードは削除する。
