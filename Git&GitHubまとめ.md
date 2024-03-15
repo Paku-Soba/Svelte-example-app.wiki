@@ -184,10 +184,11 @@ Try different ways to input / output information.
 <details>
 <summary>◾️3/15時点_開発環境Git履歴</summary>
 <img width="1547" alt="0315" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/56fdf0cd-7cf0-4334-ad92-2685cbe8f4c4">
-
+* #UIsampleCodeブランチにてコードリファクタリング対応を行なっている。
+   * ブランチ状況は3/13時点と変わらない状況ですある。
 </details>
 
-## ブランチ状況まとめ
+## 3/13時点_ブランチ状況まとめ
 
 | No.  | ブランチ名|用途|状態|備考|
 | ------------- | ------------- | ------------- | ------------- |------------- |
