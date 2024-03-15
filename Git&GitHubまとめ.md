@@ -181,6 +181,12 @@ Try different ways to input / output information.
          * 競合解決等は、margeするタイミングで考える。  
 </details>
 
+<details>
+<summary>◾️3/15時点_開発環境Git履歴</summary>
+<img width="1547" alt="0315" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/56fdf0cd-7cf0-4334-ad92-2685cbe8f4c4">
+
+</details>
+
 ## ブランチ状況まとめ
 
 | No.  | ブランチ名|用途|状態|備考|
