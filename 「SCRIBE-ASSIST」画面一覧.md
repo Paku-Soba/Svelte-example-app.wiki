@@ -29,7 +29,7 @@
 ### ◾️画面上、動き見直し
 * select選択した時のinputUI表示
 
-| No.  | 作成画面|デレクトリ |作業状況|
+| No.  | 作成画面|デレクトリ|作業状況|
 | ------------- | ------------- | ------------- |-------------|
 | 1 |Step1.プロンプト選択画面   |src/routes/step1/+page.svelte|進行中|
 | 2 |要約の変更画面  |src/routes/historyList/+page.svelte|進行中|
@@ -85,9 +85,11 @@
 </details>
 
 * アコディオンUI
+   * [daisyui Accordion](https://daisyui.com/components/accordion/) 
 * Table編集inputUI表示
+
 | No.  | 作成画面|デレクトリ |作業状況|
-| ------------- | ------------- | ------------- |-------------|
+| ------------- | ------------- | ------------- |------------- |
 | 1 |プロンプト一覧画面|src/routes/promptList/+page.svelte|進行中|
 
 * マウスホバ吹き出し
