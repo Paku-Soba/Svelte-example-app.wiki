@@ -26,12 +26,13 @@
 
 → 上記のコードリファクタリング対応を3/15(金)時点完了した為、3/18(月)阿久津さんへデザイン修正確認しつつ、動きの見直しをどうするか考える。
 * select選択した時のinputUI表示
-| No.  | 作成画面|作業状況|デレクトリ |
-| ------------- | ------------- |------------- |-------------|
-| 1 |Step1.プロンプト選択画面   |進行中|src/routes/step1/+page.svelte|
-| 2 |要約の変更画面  |進行中|src/routes/historyList/+page.svelte| 
-* selectデータのbindingがうまくいかない状況
-   * consle上、特にエラーはなし。
+
+| No.  | 作成画面|デレクトリ |作業状況|
+| ------------- | ------------- | ------------- |-------------|
+| 1 |Step1.プロンプト選択画面   |src/routes/step1/+page.svelte|進行中|
+| 2 |要約の変更画面  |src/routes/historyList/+page.svelte|進行中|
+* selectデータのbindingがundefinedうまくいかない状況、なぜ？
+   * console上、特にエラーはなし。
    * 原因突き詰める。
   
 <img width="1534" alt="undefined" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/55956e23-1331-4a7b-9263-1f1dd2580233">
