@@ -36,7 +36,7 @@
 <details>
 <summary>◾️3/18時点_select-bindings状況</summary>
 
-* selectデータのbindingがundefinedうまくいかない状況、なぜ？
+* selectデータのbindingがundefinedうまくいかない状況、なぜ?????
    * console上、ターミナル上、特にエラーは発生していない。
    * 原因突き詰める。
 1. Console上  
