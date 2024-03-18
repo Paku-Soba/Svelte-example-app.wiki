@@ -39,7 +39,7 @@
 * selectデータのbindingがundefinedうまくいかない状況、なぜ?
    * console上、ターミナル上、特にエラーは発生していない。
    * 原因突き詰める。
-     * Svelteのバインディングりアクティビティを見直す。
+     * Svelteのバインディングリアクティビティを見直す。
 1. Console上  
 <img width="1534" alt="undefined" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/55956e23-1331-4a7b-9263-1f1dd2580233">
 2. ターミナル上
