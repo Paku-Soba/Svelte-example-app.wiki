@@ -85,7 +85,7 @@
 </details>
 
 * アコディオンUI
-   * [daisyui Accordion](https://daisyui.com/components/accordion/) 
+   * [daisyui Accordion](https://daisyui.com/components/accordion/) コンポーネントで検証を行う。
 * Table編集inputUI表示
 
 | No.  | 作成画面|デレクトリ |作業状況|
