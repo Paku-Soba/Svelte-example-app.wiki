@@ -44,6 +44,44 @@
 <img width="1534" alt="undefined" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/55956e23-1331-4a7b-9263-1f1dd2580233">
 2. ターミナル上
 <img width="1579" alt="ターミナル" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ddd404e0-6e37-463e-842c-deb3e94ac39f">
+
+#### ◾️原因及び解決方法まとめ
+* セレクト要素へのバインディング
+  * bind:valueにて変数指定の間違い。
+     * <script>にて変数宣言を行う。
+     * bind:valueを使って<select>要素へのバインディングを行う。
+     * バインドした変数には、選択中の<option>要素のvalue属性の値が代入されるが、
+        * bind:valueにて、宣言してないpromptList変数のvalue属性を指定した為、<option>要素のvalue属性の値がバインディングされずundefinedと表示。 
+* コード修正前
+```
+<script>
+    import { page } from '$app/stores';
+
+    let promptList　='';   
+</script>
+
+...
+           <select class="w-full px-3 py-3 font-semibold text-textColor text-sm border rounded-md" bind:value={promptList.value}>
+                <option selected>プロンプトを選択</option>
+                <option value="1">01.直接入力する</option>
+                <option value="2">02.議事録を要約する</option>
+                ...
+
+            </select>
+```
+* コード修正後
+```
+...
+            <select class="w-full px-3 py-3 font-semibold text-textColor text-sm border rounded-md" bind:value={promptList}>
+                <option selected>プロンプトを選択</option>
+                <option value="1">01.直接入力する</option>
+                <option value="2">02.議事録を要約する</option>
+                ...
+
+            </select>
+```
+<img width="1536" alt="セレクトバインディング" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ab016b5d-b136-402c-9a1b-8cebd345d8c9">
+
 </details>
 
 * アコディオンUI
