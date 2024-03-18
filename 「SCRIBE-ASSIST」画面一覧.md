@@ -31,13 +31,16 @@
 | ------------- | ------------- | ------------- |-------------|
 | 1 |Step1.プロンプト選択画面   |src/routes/step1/+page.svelte|進行中|
 | 2 |要約の変更画面  |src/routes/historyList/+page.svelte|進行中|
+<details>
+<summary>◾️3/18時点_select-bindings状況</summary>
 * selectデータのbindingがundefinedうまくいかない状況、なぜ？
    * console上、ターミナル上、特にエラーは発生していない。
    * 原因突き詰める。
-  
+* Console上  
 <img width="1534" alt="undefined" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/55956e23-1331-4a7b-9263-1f1dd2580233">
+* ターミナル上
 <img width="1579" alt="ターミナル" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ddd404e0-6e37-463e-842c-deb3e94ac39f">
-
+</details>
 * アコディオンUI
 * Table編集inputUI表示
 * マウスホバ吹き出し
