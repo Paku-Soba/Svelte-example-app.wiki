@@ -31,8 +31,8 @@
 
 | No.  | 作成画面|デレクトリ|作業状況|
 | ------------- | ------------- | ------------- |-------------|
-| 1 |Step1.プロンプト選択画面   |src/routes/step1/+page.svelte|進行中|
-| 2 |要約の変更画面  |src/routes/historyList/+page.svelte|進行中|
+| 1 |Step1.プロンプト選択画面   |src/routes/step1/+page.svelte|○|
+| 2 |要約の変更画面  |src/routes/historyList/+page.svelte|○|
 <details>
 <summary>◾️3/18時点_select-bindings状況</summary>
 
