@@ -52,3 +52,4 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/93f370f3-dc0f-4f
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ffb3d2ef-eb5d-4a82-95e5-1fde4ff38c48
 
 → 検証②と検証③にて、TableUIでの編集アイコンをクリックした時のinputUI表示検証を行う。
+※来週、阿久津さんよりデザイン修正連携してもらう時、ご意見を伺う。
