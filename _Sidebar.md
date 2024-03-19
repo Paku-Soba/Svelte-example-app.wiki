@@ -7,6 +7,7 @@
 * [[TailwindCSS_環境構築検証]]
    * [[Plugin1.　daisyUI_環境構築検証]]
       * [[①Light Dark_Mode技術検証]] 
+      * [[①Accordion UI_技術検証]] 
    * [[Plugin2.　FlowbiteSvelte_環境構築検証]] 
       * [[②Light Dark_Mode技術検証]]
    * [[【保留】Plugin3.　Preline UI_環境構築検証]]
