@@ -10,8 +10,8 @@
 ### ◾️ 検証① Accordion UI
 * [collapse](https://daisyui.com/components/collapse/) コンポーネントを使ってAccordionの動きやデータのディスプレイはうまくできる状態。
    * 但し、collapse コンポーネントの中で `collapse-title`クラスは1つのみ使用できる為
-      * 変更、削除アイコンの配置がうまくできない。
-      * collapse コンポーネントを使用したプロンプト一覧画面の実装は限界があり。
+      * 変更、削除アイコンの配置がうまくできない状況。
+      * collapse コンポーネントを使用したプロンプト一覧画面の実装には限界があり。
       * 検証①での試しは終了とし、検証②と検証③でデザイン実現を試す。 
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/504e62ef-5e08-4551-a9f7-e31de16c4ea5
