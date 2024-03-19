@@ -16,5 +16,5 @@
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/504e62ef-5e08-4551-a9f7-e31de16c4ea5
 
-
+### ◾️ 検証② Table コンポーネント
 
