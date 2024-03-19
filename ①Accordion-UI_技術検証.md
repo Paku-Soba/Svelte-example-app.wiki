@@ -43,4 +43,12 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/93f370f3-dc0f-4f
 </details>
 
 ### ◾️ 検証③ Table コンポーネントの中にAccordion コンポーネント使用検証
+* Table コンポーネント中にcollapse コンポーネントを使用し、再度動きを確認。
+   * アコディオンUIの動きとしては一番自然なUIの動きである。
+   * こちらの実装でもアコディオン動きで編集、削除アイコンの配置が固定されず、共に動くところが気になるポイント。
+     * Tableコンポーネント中でのアコディオン使用の場合、`collapse-title`クラスは一つの列になる為、アイコンも同じ列として扱われる。
+     * アイコン配置の固定は検証②と試す。
 
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ffb3d2ef-eb5d-4a82-95e5-1fde4ff38c48
+
+→ 検証②と検証③にて、TableUIでの編集アイコンをクリックした時のinputUI表示検証を行う。
