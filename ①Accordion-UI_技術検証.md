@@ -1,2 +1,9 @@
 * 3つの方法でAccordion UIの技術検証を行う。
-https://daisyui.com/components/accordion/
+   * 検証①　[Accordion UI](https://daisyui.com/components/accordion/)コンポーネント検証　 
+      * 但し、阿久津さんのデザインとは変わる可能性あり。
+   * 検証② Table コンポーネント検証　 
+      * Table コンポーネントの中でAccordionUIの動きができるか検証。
+   * 検証③ Table　コンポーネントの中にAccordionコンポーネント使用を再度検証 
+      * コンポーネントの使用箇所が間違っている可能性がある為、再度検証。
+
+### ◾️ 検証① Accordion UI
