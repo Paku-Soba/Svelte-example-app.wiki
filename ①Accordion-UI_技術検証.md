@@ -42,5 +42,5 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/93f370f3-dc0f-4f
 
 </details>
 
-
+### ◾️ 検証③ Table コンポーネントの中にAccordion コンポーネント使用検証
 
