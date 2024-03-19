@@ -7,3 +7,5 @@
       * コンポーネントの使用箇所が間違っている可能性がある為、再度検証。
 
 ### ◾️ 検証① Accordion UI
+
+https://daisyui.com/components/collapse/
