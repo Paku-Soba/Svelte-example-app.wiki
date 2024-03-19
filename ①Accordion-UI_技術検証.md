@@ -17,6 +17,12 @@
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/504e62ef-5e08-4551-a9f7-e31de16c4ea5
 
 ### ◾️ 検証② Table コンポーネント
+* Svelte if文{#if}構文を使ってTable コンポーネントにアコディオンUIの動きを実装。
+   * テキストデータをどこに配置するかによって表示箇所が異なる。
+   * アコディオン動きで編集、削除アイコンの配置が固定されず、変わるところが気になるポイント。
+      * 目的であるアコディオンUIの動きは実装できた為、アイコン配置の固定は後回しする。
+
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/93f370f3-dc0f-4f8c-abc4-1afd657a99d4
 
 
 <details>
