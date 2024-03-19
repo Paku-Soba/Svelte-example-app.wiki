@@ -101,7 +101,7 @@
          * 1.Accordion コンポーネント検証　 → 但し、阿久津さんのデザインとは変わる可能性あり。
          * 2.Table コンポーネント検証　 → Table コンポーネントの中でAccordionUIの動きができるか検証。
          * 3.Table　コンポーネントの中にAccordionコンポーネント使用を再度検証 　→ コンポーネントの使用箇所が間違っている可能性がある為、再度検証。
-
+* 上記の検証内容は、[①Accordion UI技術検証](https://github.com/Paku-Soba/Svelte-example-app/wiki/%E2%91%A0Accordion-UI_%E6%8A%80%E8%A1%93%E6%A4%9C%E8%A8%BC)にまとめる。
 
 </details>
 
