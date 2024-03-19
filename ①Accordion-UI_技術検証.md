@@ -17,7 +17,7 @@
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/504e62ef-5e08-4551-a9f7-e31de16c4ea5
 
 ### ◾️ 検証② Table コンポーネント
-SyntaxError: Unexpected token 条件分岐エラー解決する。
+SyntaxError: Unexpected token 条件分岐エラー解決する。Svelte if文構文間違い　→{#if} #必要
 <img width="1292" alt="error" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/753d8f9c-f734-4180-968e-2dd773ad5b0c">
 
 
