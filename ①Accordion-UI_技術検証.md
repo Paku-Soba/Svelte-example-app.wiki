@@ -74,7 +74,8 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/3076bf8a-46d9-42
 
 * 検証②同様アコディオン動きで編集、削除アイコンの配置が固定されず、変わる点について
    * Table コンポーネントの中でのAccordion コンポーネントの場合、`collapse-title`クラスと`collapse-content`クラスが一つのrowとして扱われる為
-   * アイコンも同じ列としてアコディオン動きと同時に動く。
+   * アイコンも同じ列としてアコディオン動きと同時に動くように見える。
+      * タイトル部分をクリックすると、アコディオンUIの動きになる。
 * 検証③での編集アイコンをクリックした時のinputUI表示は可能。
    * `collapse-content`クラスで指定しているinput要素には問題なく入力内容の編集ができる。 
    * 但し、Accordion コンポーネントのアコディオン動きがinput要素のtype属性checkbox　指定で実現している為
