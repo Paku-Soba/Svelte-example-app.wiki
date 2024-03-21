@@ -58,9 +58,12 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/ffb3d2ef-eb5d-4a
 * Accordion UI検証②と検証③にてTable編集inputUI表示検証実施。
 <details>
   <summary>検証② Table コンポーネント中で編集inputUI表示</summary>
-* アコディオン動きで編集、削除アイコンの配置が固定されず、変わるところが気になるポイント。
-   * <th>タグにwidthサイズを指定することで、アイコン配置固定できた為、アコディオン動きで同時に動かなくなった。
-   * 編集アイコンをクリックした時のinputUI表示は、input要素のサイズ調整が反映されない状況である。 
+
+* アコディオン動きで編集、削除アイコンの配置が固定されず、変わる点について
+   * thタグにwidthサイズを指定することで、アイコン配置固定できた為、アコディオン動きで同時に動かなくなった。
+   * 編集アイコンをクリックした時のinputUI表示は、Svelteのif文条件分岐を使用しinput要素を表示することができる。
+   * 但し、input要素のサイズ調整のクラス指定が反映されない状況である。 
+
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/3076bf8a-46d9-4212-8cb2-410cbf508d41
 
 
