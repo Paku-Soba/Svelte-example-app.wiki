@@ -72,6 +72,20 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/3076bf8a-46d9-42
 <details>
   <summary>検証③ Table コンポーネントの中にAccordion コンポーネントを使用し、編集inputUI表示</summary>
 
+* 検証②同様アコディオン動きで編集、削除アイコンの配置が固定されず、変わる点について
+   * Table コンポーネントの中でのAccordion コンポーネントの場合、`collapse-title`クラスと`collapse-content`クラスが一つのrowとして扱われる為
+   * アイコンも同じ列としてアコディオン動きと同時に動く。
+* 検証③での編集アイコンをクリックした時のinputUI表示は可能。
+   * `collapse-content`クラスで指定しているinput要素には問題なく入力内容の編集ができる。 
+   * 但し、Accordion コンポーネントのアコディオン動きがinput要素のtype属性checkbox　指定で実現している為
+   * タイトルでの編集input要素では、入力ができない状況である。→ 表示は可能だが、入力はできない状態。
+      * タイトルでの編集input要素をクリックすると、アコディオン動きとして`collapse-content`クラスで指定しているディスプレイが閉じられる。
+
+→ AccordionUIの動きと編集inputUIが自然に表示できるUI(案)を考える。
+
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/f9cac04b-89ec-4999-b4d9-88b06c2f8619
+
+
 
 
 </details>
