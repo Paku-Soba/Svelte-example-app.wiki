@@ -110,6 +110,7 @@
 <summary>◾️3/21時点_AccordionUI及びinputUI表示状況</summary>
 
 * Accordion UI検証②と検証③にてTable編集inputUI表示検証実施中。
+   * src/routes/promptList01/+page.svelteにて、検証実施。
    * 検証②でのアイコン配置固定及びinputUI表示は、inputUIのサイズ調整が反映されない状態であるが検証済み。
    * 検証③でのinputUI表示は、検証中である。
       * 検証内容は、[Table編集inputUI表示検証
