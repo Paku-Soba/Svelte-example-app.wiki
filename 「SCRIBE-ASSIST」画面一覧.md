@@ -106,6 +106,16 @@
    * Accordion UI技術検証は完了。検証②と検証③のアコディオンUIでTable編集inputUI表示の実装を行う。
 
 </details>
+<details>
+<summary>◾️3/21時点_AccordionUI及びinputUI表示状況</summary>
+
+* Accordion UI検証②と検証③にてTable編集inputUI表示検証実施中。
+   * 検証②でのアイコン配置固定及びinputUI表示は、inputUIのサイズ調整が反映されない状態であるが検証済み。
+   * 検証③でのinputUI表示は、検証中である。
+      * 検証内容は、[Table編集inputUI表示検証
+](https://github.com/Paku-Soba/Svelte-example-app/wiki/%E2%91%A0Accordion-UI_%E6%8A%80%E8%A1%93%E6%A4%9C%E8%A8%BC#%EF%B8%8F-table%E7%B7%A8%E9%9B%86inputui%E8%A1%A8%E7%A4%BA%E6%A4%9C%E8%A8%BC)にまとめる。
+
+</details>
 
 * マウスホバ吹き出し
    * プレービュー画面作成する。
