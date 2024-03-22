@@ -119,6 +119,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/f9cac04b-89ec-49
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/f31ba7d0-40c7-4c70-b84b-9bce16c832a1
 
-
-
 </details>
+
+◾️コードリファクタリング
+* Accordion UI技術検証で実装したコードのリファクタリングを行う。
