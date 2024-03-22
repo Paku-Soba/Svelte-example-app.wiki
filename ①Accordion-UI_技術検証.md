@@ -101,6 +101,9 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/3076bf8a-46d9-42
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/f9cac04b-89ec-4999-b4d9-88b06c2f8619
 
 
+</details>
 
+<details>
+  <summary>UI(案)AccordionUIの動きと編集inputUI表示</summary>
 
 </details>
