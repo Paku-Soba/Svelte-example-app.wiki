@@ -121,5 +121,11 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/f31ba7d0-40c7-4c
 
 </details>
 
-◾️コードリファクタリング
+※◾️検証用コードリファクタリング
 * Accordion UI技術検証で実装したコードのリファクタリングを行う。
+   * コード移管にコストがかかる為、検証の実装は検証ブランチを使用する。 
+
+| No.  | 作成画面|デレクトリ |対応内容| 作業状況|
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 |プロンプト一覧画面 |src/routes/promptList/+page.svelte|Accordion UI、dialog UI移植|進行中|
+| 2 |プロンプト一覧画面(検証用)  |src/routes/promptList/+page.svelte|検証ブランチへ移管|進行中|
