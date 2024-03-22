@@ -106,4 +106,19 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/f9cac04b-89ec-49
 <details>
   <summary>UI(案)AccordionUIの動きと編集inputUI表示</summary>
 
+* UI/UXを考える時、デザインの一貫性、統一性が肝となる。
+   * プロンプト一覧画面での一部分のみではなく、阿久津さんがデザインした全体の大枠を考慮して考える。
+   * プロンプト一覧画面にて、新しくプロンプトを作成する時のユーザーインタフェースinputUI表示は、ダイアログUIとなる。
+      * また、履歴一覧画面での「要約の変更(再作成)画面」 も同様。ユーザーインタフェースはダイアログUI。
+   * Table UIは、情報を一覧形式で表示しユーザーに一目瞭然見やすくするのが目的となる。
+   * Accordion UIも同様、データのディスプレイが目的となり、ユーザーが情報へアクセスしやすくする。
+
+→ デザインの一貫性を最優先としてUIを考慮した場合、プロンプトの編集inputUI表示もダイアログUIを使用した方が<br>ユーザーが操作する時コストかけず無意識に操作できると判断。
+阿久津さんのご意見を伺う。
+
+
+https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/f31ba7d0-40c7-4c70-b84b-9bce16c832a1
+
+
+
 </details>
