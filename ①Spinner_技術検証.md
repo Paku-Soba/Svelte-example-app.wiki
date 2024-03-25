@@ -1,0 +1,1 @@
+* [Tailwind CSS Spinner - Flowbite](https://flowbite.com/docs/components/spinner/#spinner-with-card)
