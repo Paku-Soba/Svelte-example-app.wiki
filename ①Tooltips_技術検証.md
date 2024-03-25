@@ -13,3 +13,5 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/25bed4a7-8842-45
 
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/c0fd2d16-9fea-4a0d-9e73-c56fb1811a62
 
+
+https://github.com/saadeghi/daisyui/issues/84
