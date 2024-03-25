@@ -63,10 +63,10 @@
    * [daisyui Accordion](https://daisyui.com/components/accordion/) コンポーネントで検証を行う。
 * Table編集inputUI表示
    * 検証内容は、[こちらのWiki](https://github.com/Paku-Soba/Svelte-example-app/wiki/%E2%91%A0Accordion-UI_%E6%8A%80%E8%A1%93%E6%A4%9C%E8%A8%BC#%EF%B8%8F-table%E7%B7%A8%E9%9B%86inputui%E8%A1%A8%E7%A4%BA%E6%A4%9C%E8%A8%BC) にまとめる。
-
+   * 検証内容ブランチ移管及び移植対応完了。 
 | No.  | 作成画面|デレクトリ |作業状況|
 | ------------- | ------------- | ------------- |------------- |
-| 1 |プロンプト一覧画面|src/routes/promptList/+page.svelte|進行中|
+| 1 |プロンプト一覧画面|src/routes/promptList/+page.svelte|○|
 <details>
 <summary>◾️3/19時点_AccordionUI状況</summary>
 <img width="1536" alt="collapse" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/c3c17e2e-2408-4358-b031-5f67c384eccc">
