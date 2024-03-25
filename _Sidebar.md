@@ -12,6 +12,7 @@
    * [[Plugin2.　FlowbiteSvelte_環境構築検証]] 
       * [[②Light Dark_Mode技術検証]]
       * [[②Tooltips_技術検証]]
+      * [[①Spinner_技術検証]] 
    * [[【保留】Plugin3.　Preline UI_環境構築検証]]
       * [[③Light Dark_Mode技術検証]]
 * [[UIデザイン確認まとめ]]
