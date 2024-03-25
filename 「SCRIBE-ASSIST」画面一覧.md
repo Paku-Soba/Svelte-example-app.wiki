@@ -1,30 +1,5 @@
 ### TODO
-### ◾️コードリファクタリング
-* UIサンプルコードのリファクタリングを行う。 → 3/15(金)対応完了。
-* 阿久津さんからデザイン修正依頼があれば、コード修正対応を行う。　
 
-→ 3/18(月)現段階でデザイン修正が発生していない。[来週仕様について](https://credit-saison.slack.com/archives/C058TPMRMJS/p1710724324950779?thread_ts=1709017211.898719&cid=C058TPMRMJS)打ち合わせ予定とのこと。
-
-| No.  | 作成画面|デレクトリ |リファクタリング状況|
-| ------------- | ------------- | ------------- | ------------- |
-| 1 |要約と議事録作成画面  |src/routes/home/+page.svelte|○|
-| 2 |Step1.プロンプト選択画面   |src/routes/step1/+page.svelte|○|
-| 3 |Step2.ファイルアップロード画面  |src/routes/step2/+page.svelte|○|
-| 4 |アップロードローディング中画面   |src/routes/loading/+page.svelte削除、src/routes/step2/+page.svelteへ移植|○|
-| 5 |時間指定エラー画面 |src/routes/step2/+page.svelte|○| 
-| 6 |履歴一覧画面  |src/routes/historyList/+page.svelte|○|
-| 7 |要約の変更画面  |src/routes/historyList/+page.svelte|○|  
-| 8 |プロンプト一覧画面  |src/routes/promptList/+page.svelte|○|  
-| 9 |新規プロンプト作成画面 |src/routes/promptList/+page.svelte|○|  
-| 10 |ご利用にあたって画面 |src/routes/about/+page.svelte|○|  
-* リファクタリング観点について
-   * 反映されないコード、必要ないコード、重複するコードは削除する。
-   * 使う技術は統一させる。
-   * TailwindCSSクラスのスタイリングの順番を統一させる。
-      * Flex&Grid、Spacing、Sizing、Typography(Font,Text)、Backgrounds
-   * リファクタリングするブランチは、#UIsampleCode ブランチを再利用する。 
-
-→ 上記のコードリファクタリング対応を3/15(金)時点完了した為、3/18(月)阿久津さんへデザイン修正確認しつつ、動きの見直しをどうするか考える。
 
 ### ◾️画面上、動き見直し
 * select選択した時のinputUI表示
@@ -183,6 +158,33 @@
       * データの取り扱い、バインディングや動きの確認にコストを要する為
       * イベント発火は、on:clickメソッドに統一させて画面遷移実装時、まとめて対応を行う。
    * スタイリングした画面作成を優先して実装する。
+
+### ◾️コードリファクタリング
+* UIサンプルコードのリファクタリングを行う。 → 3/15(金)対応完了。
+* 阿久津さんからデザイン修正依頼があれば、コード修正対応を行う。　
+
+→ 3/18(月)現段階でデザイン修正が発生していない。[来週仕様について](https://credit-saison.slack.com/archives/C058TPMRMJS/p1710724324950779?thread_ts=1709017211.898719&cid=C058TPMRMJS)打ち合わせ予定とのこと。
+
+| No.  | 作成画面|デレクトリ |リファクタリング状況|
+| ------------- | ------------- | ------------- | ------------- |
+| 1 |要約と議事録作成画面  |src/routes/home/+page.svelte|○|
+| 2 |Step1.プロンプト選択画面   |src/routes/step1/+page.svelte|○|
+| 3 |Step2.ファイルアップロード画面  |src/routes/step2/+page.svelte|○|
+| 4 |アップロードローディング中画面   |src/routes/loading/+page.svelte削除、src/routes/step2/+page.svelteへ移植|○|
+| 5 |時間指定エラー画面 |src/routes/step2/+page.svelte|○| 
+| 6 |履歴一覧画面  |src/routes/historyList/+page.svelte|○|
+| 7 |要約の変更画面  |src/routes/historyList/+page.svelte|○|  
+| 8 |プロンプト一覧画面  |src/routes/promptList/+page.svelte|○|  
+| 9 |新規プロンプト作成画面 |src/routes/promptList/+page.svelte|○|  
+| 10 |ご利用にあたって画面 |src/routes/about/+page.svelte|○|  
+* リファクタリング観点について
+   * 反映されないコード、必要ないコード、重複するコードは削除する。
+   * 使う技術は統一させる。
+   * TailwindCSSクラスのスタイリングの順番を統一させる。
+      * Flex&Grid、Spacing、Sizing、Typography(Font,Text)、Backgrounds
+   * リファクタリングするブランチは、#UIsampleCode ブランチを再利用する。 
+
+→ 上記のコードリファクタリング対応を3/15(金)時点完了した為、3/18(月)阿久津さんへデザイン修正確認しつつ、動きの見直しをどうするか考える。
 
 ## 連携事項 
 ### **MEMO**
