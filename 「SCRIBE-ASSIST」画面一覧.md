@@ -99,6 +99,7 @@
       * ライブラリごとにUIコンポーネント検証を行う。 
          * 検証① daisyUI Tooltipの色、サイズ調整の検証を行う。
          * 検証② Flowbite TooltipStyleのlight検証を行う。
+         * 検証内容は、それぞれ[①Tooltips_技術検証](),[②Tooltips_技術検証]()にまとめる。
 
 
 ※UIデザイン修正対象画面
