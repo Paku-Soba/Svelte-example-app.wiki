@@ -7,7 +7,7 @@
 <summary>Svelteエラー</summary>
 
 * code: 'ERR_MODULE_NOT_FOUND'
-   * Cannot find module 'flowbite-svelte' モジュールエラー発生。
+   * Cannot find module 'flowbite-svelte' モジュール読み込みのエラー発生。
    * `flowbite-svelte` 、`flowbite`を再度npmインストールを実施し、エラー解決。
 
 <img width="1455" alt="flowbiteerror" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/f00b49b3-cb35-47b5-a16d-efbcde869895">
