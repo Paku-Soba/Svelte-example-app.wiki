@@ -3,5 +3,54 @@
       * 検証ブランチ#FlowbiteSvelte にてFlowbiteライブラり使用が可能か環境設定確認後、検証を行う。
 
 
+<details>
+<summary>Svelteエラー</summary>
+
 * code: 'ERR_MODULE_NOT_FOUND'
+   * Cannot find module 'flowbite-svelte' モジュールエラー発生。
+   * `flowbite-svelte` 、`flowbite`を再度npmインストールを実施し、エラー解決。
+
 <img width="1455" alt="flowbiteerror" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/f00b49b3-cb35-47b5-a16d-efbcde869895">
+
+```
+mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npm i -D flowbite-svelte
+
+added 19 packages, removed 1 package, and audited 352 packages in 10s
+
+84 packages are looking for funding
+  run `npm fund` for details
+
+2 high severity vulnerabilities
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npm i -D flowbite
+
+up to date, audited 352 packages in 1s
+
+84 packages are looking for funding
+  run `npm fund` for details
+
+2 high severity vulnerabilities
+
+To address all issues, run:
+  npm audit fix
+
+Run `npm audit` for details.
+mac-mr9v2j001@CSAMC-FVFDM030P3YW Svelte-SampleApp % npm run dev -- --open   
+
+> svelte-sampleapp@0.0.1 dev
+> vite dev --open
+
+Re-optimizing dependencies because lockfile has changed
+
+  VITE v5.0.10  ready in 2102 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+```
+</details>
