@@ -228,6 +228,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2ca02282-2bbc-46
 
 5.その他連携について
 * 3/29時点_サンプルソースコード連携に当たり
+* 取り急ぎ、[3/15(金)時点_リファクタリングが完了したサンプルコード](https://github.com/Paku-Soba/Svelte-example-app/wiki/%E3%80%8CSCRIBE-ASSIST%E3%80%8D%E7%94%BB%E9%9D%A2%E4%B8%80%E8%A6%A7#%EF%B8%8F%E3%82%B3%E3%83%BC%E3%83%89%E3%83%AA%E3%83%95%E3%82%A1%E3%82%AF%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0)を動く状態にして連携する。
 * 下記の画面は、デザイン上存在しないが、未作成ページを知らせる画面として仮で作成した画面となる。 
 
 | No.  | 作成画面|デレクトリ|
