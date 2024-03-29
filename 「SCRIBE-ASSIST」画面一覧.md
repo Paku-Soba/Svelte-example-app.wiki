@@ -156,8 +156,7 @@
 | 8 |プロンプト一覧画面  |layout,table,text,icons |○|○|src/routes/promptList/+page.svelte|  
 | 9 |新規プロンプト作成画面 |dialog,input,select,button,text   |○|-|src/routes/promptList/+page.svelte|  
 | 10 |ご利用にあたって画面 |layout,text,icons,border  |○|○|src/routes/about/+page.svelte| 
-| 11 |未作成ページ画面 |icon,button,text, |○|○|src/routes/notyet/+page.svelte|
- 
+
 * コード実装方針について
    * UIデザインのスタイリングは、可能な限りそのまま使用できる状態に実装する。 
    * 部品として再利用できるように実装する。
@@ -184,7 +183,9 @@
 | 7 |要約の変更画面  |src/routes/historyList/+page.svelte|○|  
 | 8 |プロンプト一覧画面  |src/routes/promptList/+page.svelte|○|  
 | 9 |新規プロンプト作成画面 |src/routes/promptList/+page.svelte|○|  
-| 10 |ご利用にあたって画面 |src/routes/about/+page.svelte|○|  
+| 10 |ご利用にあたって画面 |src/routes/about/+page.svelte|○|
+| 11 |未作成ページお知らせ画面 |src/routes/notyet/+page.svelte|○|
+   
 * リファクタリング観点について
    * 反映されないコード、必要ないコード、重複するコードは削除する。
    * 使う技術は統一させる。
