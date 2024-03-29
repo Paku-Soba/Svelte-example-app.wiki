@@ -248,4 +248,4 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2ca02282-2bbc-46
 
 * 連携する段階でのCSSフレームワークは、TailwindCSS、daisyUIとなる。
    *  検証状況及び修正内容反映により、その他ライブラリを使用する可能性あり。
-* 環境構築に関する参考及び注意事項は、[こちらのWiki](https://github.com/Paku-Soba/Svelte-example-app/wiki/%E9%96%8B%E7%99%BA_%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%AE%B5%E5%8F%96%E3%82%8A#%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85)を確認。
+* 環境構築に関する前提及び注意事項は、[こちらのWiki](https://github.com/Paku-Soba/Svelte-example-app/wiki/%E9%96%8B%E7%99%BA_%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%AE%B5%E5%8F%96%E3%82%8A#%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85)を確認。
