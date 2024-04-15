@@ -108,7 +108,7 @@
 | No.  | 作成画面|デレクトリ|作業状況|
 | ------------- | ------------- | ------------- |-------------|
 | 1 |※Step3.要約と議事録化完了画面   |src/routes/step3/+page.svelte|○|
-| 2 |※プレビュー画面  |src/routes/preview/+page.svelte|進行中|
+| 2 |※プレビュー画面  |src/routes/preview/+page.svelte|○|
 
 
 ### ◾️UIデザイン画面について
@@ -258,17 +258,45 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2ca02282-2bbc-46
 ### サンプルコード一覧
 | No.  | 作成画面|デレクトリ |対応内容|
 | ------------- | ------------- | ------------- | ------------- |
-| 1 |要約と議事録作成画面  |src/routes/home/+page.svelte||
-| 2 |Step3.議事録作成完了画面   |src/routes/step3/+page.svelte||
-| 3 |再作成画面   |src/routes/step3/+page.svelte||
-| 4 |単語登録画面 |src/routes/word/+page.svelte||
-| 5 |登録文字数エラー画面|src/routes/word/+page.svelte||
-| 6 |登録した単語削除確認画面画面 |src/routes/word/+page.svelte|| 
-| 7 |履歴がない画面  |src/routes/nothistory/+page.svelte||
-| 8 |プレビュー（文字起こし）画面  |src/routes/preview/+page.svelte||  
-| 9 |音声ファイルコピー確認画面 |src/routes/preview/+page.svelte||
-| 10 |音声ファイルコピー(話者含む)確認画面 |src/routes/preview/+page.svelte|| 
-| 11 |ご利用にあたって画面 |src/routes/about/+page.svelte||
-| 12 |知ろう!便利なつかい方画面 |src/routes/howtouse/+page.svelte||
+| 1 |要約と議事録作成画面  |src/routes/home/+page.svelte|アイコン差し替え、サイドメニュー修正、テキスト内容、カラー修正、お知らせtableUI追加実装|
+| 2 |Step3.議事録作成完了画面   |src/routes/step3/+page.svelte|ページ、部品追加実装、プレジュー（文字起こし）画面へ遷移|
+| 3 |再作成画面   |src/routes/step3/+page.svelte|テキスト、カラー含むデザイン修正、時間指定inputUI追加実装|
+| 4 |単語登録画面 |src/routes/word/+page.svelte|ページ、部品追加実装|
+| 5 |登録文字数エラー画面|src/routes/word/+page.svelte|部品追加実装|
+| 6 |登録した単語削除確認画面 |src/routes/word/+page.svelte|部品追加実装| 
+| 7 |履歴がない画面  |src/routes/nothistory/+page.svelte|ページ、部品追加実装|
+| 8 |プレビュー（文字起こし）画面  |src/routes/preview/+page.svelte|ページ、部品追加実装、アイコン差し替え|  
+| 9 |音声ファイルコピー確認画面 |src/routes/preview/+page.svelte|部品追加実装|
+| 10 |音声ファイルコピー(話者含む)確認画面 |src/routes/preview/+page.svelte|部品追加実装| 
+| 11 |ご利用にあたって画面 |src/routes/about/+page.svelte|テキスト内容、カラー修正|
+| 12 |知ろう!便利なつかい方画面 |src/routes/howtouse/+page.svelte|ページ追加実装|
 
-### 連携事項
+### 追加連携事項
+* 4/11時点 _ 連携された[SCRIBE ASSIST newUI](https://xd.adobe.com/view/cd55ea57-ec52-4cf6-bffa-611a35d3f152-9806/specs/)に基づいてサンプルコード修正及び追加実装を実施。
+* すでに連携したサンプルコード及びサーバー側実装への影響が少ない範囲で対応。
+   * また、XDリンクのコメント内容上、UIの修正が発生する可能性がありそうな為
+      * 動きは最低限に実装し、主にレイアウト修正、アイコンの差し替え、テキスト内容、カラー等スタイリングに関わる部分を対応済み。
+* ライブラリの関係上、検証ブランチのサンプルコード連携となる。
+   * すでに連携したサンプルコードは、mainブランチの内容となる為、ディレクトリ構成が一部異なる。
+* 前回連携した内容を基に環境構築されている状態なのであれば、今回連携するサンプルコードも問題なく動く想定となる。
+   * 上記のサンプルコード一覧を参考に必要な部品を利用すれば良いかと思う。
+      * 下記の3つの画面のみ修正対応となり、その他の画面は追加実装対応となる。
+
+| No.  | 作成画面|デレクトリ |
+| ------------- | ------------- | ------------- |
+| 1 |要約と議事録作成画面  |src/routes/home/+page.svelte|
+| 2 |再作成画面   |src/routes/step3/+page.svelte|
+| 3 |ご利用にあたって画面 |src/routes/about/+page.svelte|
+* サンプルコードとなる為、部品の再利用方法や命名規則含むルールなどは議事録システムチームに委ねる。
+* **プレビュー（文字起こし）画面について**
+   * テキストマウスオーバーで編集アイコンが表示される仕様は、svelteのon:mouseover技術を使って実装。
+      * 右側サイドメニューの「作成済み」の議事録をクリック後の吹き出しUI状況。
+      * サンプルコード上、flowbite-svelte のTooltipコンポーネントで実装。
+         * アコディオンUIが親要素となり、吹き出しUIが子要素となる為、吹き出しUIが親要素内で表示される状態となる。
+         * 表示状態の確認は、[こちらのWik](https://github.com/Paku-Soba/Svelte-example-app/wiki/%E2%91%A1Tooltips_%E6%8A%80%E8%A1%93%E6%A4%9C%E8%A8%BC#%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E6%96%87%E5%AD%97%E8%B5%B7%E3%81%93%E3%81%97%E7%94%BB%E9%9D%A2%E3%81%A7%E3%81%AE%E5%90%B9%E3%81%8D%E5%87%BA%E3%81%97ui)にて確認できる。
+            * UIの検討もしくは独自で実装できるかどうか検証に時間がかかるかと考えられる。
+            * UIの検討をするか、それとも独自実装の検証にコストをかけるかの判断は、議事録システムチームに任せる。
+               * flowbite-svelte のTooltipコンポーネントを使用するかどうかにより、flowbite-svelte環境構築が必要となる。
+               * flowbite-svelteライブラリを使用する場合、環境構築は [こちらのWiki](https://github.com/Paku-Soba/Svelte-example-app/wiki/Plugin2.%E3%80%80FlowbiteSvelte_%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%A4%9C%E8%A8%BC)を参考にする。
+      * 音声再生に関するUIは、独自の音声再生コントロールを実装するとのことだった為、スタイリングのみコードを書いてある。
+* その他サンプルコード上にはなく、XDリンクを参考にデザイン実装を行う場合、[XD開発者用リンク活用方法](https://github.com/Paku-Soba/Svelte-example-app/wiki/XD%E9%96%8B%E7%99%BA%E8%80%85%E7%94%A8%E3%83%AA%E3%83%B3%E3%82%AF%E6%B4%BB%E7%94%A8%E6%96%B9%E6%B3%95%E3%81%BE%E3%81%A8%E3%82%81)を参考にする。
