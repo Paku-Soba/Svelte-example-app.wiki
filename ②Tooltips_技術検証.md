@@ -9,6 +9,12 @@
 https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/52a64e39-5b08-457e-8081-50a2c93dd64e
 
 
+### プレビュー（文字起こし）画面での吹き出しUI
+* flowbite-svelteコンポーネント使用
+<img width="1509" alt="tooltips01" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/f6ba5d70-060d-493b-aa6b-9001a32ac544">
+* CSSスタイルにて実装
+<img width="1509" alt="tooltips02" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/23098400-aa96-4d94-87f0-c2a20534548f">
+
 
 <details>
 <summary>Svelteエラー</summary>
