@@ -253,3 +253,22 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2ca02282-2bbc-46
 * 連携する段階でのCSSフレームワークは、TailwindCSS、daisyUIとなる。
    *  検証状況及び修正内容反映により、その他ライブラリを使用する可能性あり。
 * 環境構築に関する前提及び注意事項は、[こちらのWiki](https://github.com/Paku-Soba/Svelte-example-app/wiki/%E9%96%8B%E7%99%BA_%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E6%AE%B5%E5%8F%96%E3%82%8A#%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85)を確認。
+
+## 新UI_サンプルコード修正及び追加実装
+### サンプルコード一覧
+| No.  | 作成画面|デレクトリ |対応内容|
+| ------------- | ------------- | ------------- | ------------- |
+| 1 |要約と議事録作成画面  |src/routes/home/+page.svelte||
+| 2 |Step3.議事録作成完了画面   |src/routes/step3/+page.svelte||
+| 3 |再作成画面   |src/routes/step3/+page.svelte||
+| 4 |単語登録画面 |src/routes/word/+page.svelte||
+| 5 |登録文字数エラー画面|src/routes/word/+page.svelte||
+| 6 |登録した単語削除確認画面画面 |src/routes/word/+page.svelte|| 
+| 7 |履歴がない画面  |src/routes/nothistory/+page.svelte||
+| 8 |プレビュー（文字起こし）画面  |src/routes/preview/+page.svelte||  
+| 9 |音声ファイルコピー確認画面 |src/routes/preview/+page.svelte||
+| 10 |音声ファイルコピー(話者含む)確認画面 |src/routes/preview/+page.svelte|| 
+| 11 |ご利用にあたって画面 |src/routes/about/+page.svelte||
+| 12 |知ろう!便利なつかい方画面 |src/routes/howtouse/+page.svelte||
+
+### 連携事項
