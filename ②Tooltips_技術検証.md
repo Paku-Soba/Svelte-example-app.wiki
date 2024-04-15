@@ -17,6 +17,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/52a64e39-5b08-45
 <img width="1509" alt="tooltips02" src="https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/23098400-aa96-4d94-87f0-c2a20534548f">
 
 * src/routes/preview/+page.svelte
+   * 連携するサンプルコードには、コメントアウトした状態でコード内容を残してある。 
 ```
 ...
 <li class="px-4">
