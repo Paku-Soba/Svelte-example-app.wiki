@@ -292,7 +292,7 @@ https://github.com/Paku-Soba/Svelte-example-app/assets/77097783/2ca02282-2bbc-46
    * 右側サイドメニューの「作成済み」の議事録をクリック後、吹き出しUI状況。
       * サンプルコード上、flowbite-svelte のTooltipコンポーネントで実装。
          * アコディオンUIが親要素となり、吹き出しUIが子要素となる為、吹き出しUIが親要素内で表示される状態となる。
-         * 表示状態の確認は、[こちらのWik](https://github.com/Paku-Soba/Svelte-example-app/wiki/%E2%91%A1Tooltips_%E6%8A%80%E8%A1%93%E6%A4%9C%E8%A8%BC#%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E6%96%87%E5%AD%97%E8%B5%B7%E3%81%93%E3%81%97%E7%94%BB%E9%9D%A2%E3%81%A7%E3%81%AE%E5%90%B9%E3%81%8D%E5%87%BA%E3%81%97ui)にて確認できる。
+         * 表示状態の確認は、[こちらのWiki](https://github.com/Paku-Soba/Svelte-example-app/wiki/%E2%91%A1Tooltips_%E6%8A%80%E8%A1%93%E6%A4%9C%E8%A8%BC#%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E6%96%87%E5%AD%97%E8%B5%B7%E3%81%93%E3%81%97%E7%94%BB%E9%9D%A2%E3%81%A7%E3%81%AE%E5%90%B9%E3%81%8D%E5%87%BA%E3%81%97ui)にて確認できる。
             * UIの検討もしくは独自で実装できるかどうか検証に時間がかかるかと考えられる。
             * UIの検討をするか、それとも独自実装の検証にコストをかけるかの判断は、議事録システムチームに任せる。
                * flowbite-svelte のTooltipコンポーネントを使用するかどうかにより、flowbite-svelte環境構築が必要となる。
