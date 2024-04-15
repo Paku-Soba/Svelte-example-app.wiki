@@ -1,3 +1,87 @@
+### ◾️UIデザイン画面について
+
+* 現段階での画面、機能をまとめる。
+   * 現段階とは、XD開発者用リンクが連携された時点_2/28(水)を指す。 
+   * 機能及びUIデザイン仕様が固まってなく、これから変更が生じる為
+      * 洗い出した内容を元にサンプルコードとして実装する画面を選別する。  
+      * 選別基準は、「議事録システム」チームで参考にできるUIデザインをコードで起こす。 
+
+### ◾️画面洗い出し
+* **要約と議事録作成画面**
+   * Step1.プロンプト選択画面※ → サンプルコード実装
+   * Step2.ファイルアップロード画面※　→ サンプルコード実装
+      * 時間指定エラー画面(ダイアログUI)※
+      * アップロードローディング中（ローディングUI）※
+   * Step3.要約・議事録完了画面　→ UI変更予定の為、実装しない。 
+* **プレビュー画面**　→ UI変更予定の為、実装しない。 
+   * マウスオーバーで吹き出しUI（余裕があれば実装したい感あり） 
+* **履歴一覧画面**
+   * 一覧表示（Table UI）※→　サンプルコード実装
+   * 要約の変更画面（ダイアログUI）※　→ 再作成画面となる
+   * 検索機能は削除予定の為、実装しない。
+* **プロンプト一覧画面**
+   * 一覧表示（Table UI）※→　サンプルコード実装
+   * 新規プロンプト作成画面（ダイアログUI）※ 
+* **学習データ提供画面**　→ 機能としてペンディング及び検討状態の為、実装しない。
+* **ご利用にあたって画面**※
+   * テキスト表示　→ サンプルコード実装
+
+→ 使用するUI調べる。3/5(火)時点_選別した10画面(ダイアログ画面含む。)※実装進めてみて前後する可能性有り。
+
+## 「SCRIBE ASSIST」サンプルコード画面
+### ◾️UIサンプルコード実装画面
+
+| No.  | 作成画面|デザイン要素|作業状況|画面遷移| デレクトリ |
+| ------------- | ------------- | ------------- | ------------- |------------- |-------------|
+| 1 |要約と議事録作成画面  |layout,text,button,icons  |○|○|src/routes/home/+page.svelte|
+| 2 |Step1.プロンプト選択画面   |layout,input,select,button,text  |○|○|src/routes/step1/+page.svelte|
+| 3 |Step2.ファイルアップロード画面  |layout,input,button,text  |○|○|src/routes/step2/+page.svelte| 
+| 4 |アップロードローディング中画面   |layout,input,loading,button,text,icons  |○|-|src/routes/loading/+page.svelte|
+| 5 |時間指定エラー画面 |dialog,text,icons  |○|-|src/routes/step2/+page.svelte| 
+| 6 |履歴一覧画面  |layout,table,text,icons  |○|○|src/routes/historyList/+page.svelte| 
+| 7 |要約の変更画面  |dialog,input,select,button,text  |○|-|src/routes/historyList/+page.svelte|  
+| 8 |プロンプト一覧画面  |layout,table,text,icons |○|○|src/routes/promptList/+page.svelte|  
+| 9 |新規プロンプト作成画面 |dialog,input,select,button,text   |○|-|src/routes/promptList/+page.svelte|  
+| 10 |ご利用にあたって画面 |layout,text,icons,border  |○|○|src/routes/about/+page.svelte| 
+
+* コード実装方針について
+   * UIデザインのスタイリングは、可能な限りそのまま使用できる状態に実装する。 
+   * 部品として再利用できるように実装する。
+      * コメントの記載は、利用する側がわかりやすく書けるようにする。 
+   * 改修コストを抑える観点から動きは最低限に実装する。
+      * データの取り扱い、バインディングや動きの確認にコストを要する為
+      * イベント発火は、on:clickメソッドに統一させて画面遷移実装時、まとめて対応を行う。
+   * スタイリングした画面作成を優先して実装する。
+
+### ◾️コードリファクタリング
+* UIサンプルコードのリファクタリングを行う。 → 3/15(金)対応完了。
+* 阿久津さんからデザイン修正依頼があれば、コード修正対応を行う。　
+
+→ 3/18(月)現段階でデザイン修正が発生していない。[来週仕様について](https://credit-saison.slack.com/archives/C058TPMRMJS/p1710724324950779?thread_ts=1709017211.898719&cid=C058TPMRMJS)打ち合わせ予定とのこと。
+
+| No.  | 作成画面|デレクトリ |リファクタリング状況|
+| ------------- | ------------- | ------------- | ------------- |
+| 1 |要約と議事録作成画面  |src/routes/home/+page.svelte|○|
+| 2 |Step1.プロンプト選択画面   |src/routes/step1/+page.svelte|○|
+| 3 |Step2.ファイルアップロード画面  |src/routes/step2/+page.svelte|○|
+| 4 |アップロードローディング中画面   |src/routes/loading/+page.svelte削除、src/routes/step2/+page.svelteへ移植|○|
+| 5 |時間指定エラー画面 |src/routes/step2/+page.svelte|○| 
+| 6 |履歴一覧画面  |src/routes/historyList/+page.svelte|○|
+| 7 |要約の変更画面  |src/routes/historyList/+page.svelte|○|  
+| 8 |プロンプト一覧画面  |src/routes/promptList/+page.svelte|○|  
+| 9 |新規プロンプト作成画面 |src/routes/promptList/+page.svelte|○|  
+| 10 |ご利用にあたって画面 |src/routes/about/+page.svelte|○|
+| 11 |未作成ページお知らせ画面 |src/routes/notyet/+page.svelte|○|
+   
+* リファクタリング観点について
+   * 反映されないコード、必要ないコード、重複するコードは削除する。
+   * 使う技術は統一させる。
+   * TailwindCSSクラスのスタイリングの順番を統一させる。
+      * Flex&Grid、Spacing、Sizing、Typography(Font,Text)、Backgrounds
+   * リファクタリングするブランチは、#UIsampleCode ブランチを再利用する。 
+
+→ 上記のコードリファクタリング対応を3/15(金)時点完了した為、3/18(月)阿久津さんへデザイン修正確認しつつ、動きの見直しをどうするか考える。
+
 ### TODO
 
 
@@ -109,91 +193,6 @@
 | ------------- | ------------- | ------------- |-------------|
 | 1 |※Step3.要約と議事録化完了画面   |src/routes/step3/+page.svelte|○|
 | 2 |※プレビュー画面  |src/routes/preview/+page.svelte|○|
-
-
-### ◾️UIデザイン画面について
-
-* 現段階での画面、機能をまとめる。
-   * 現段階とは、XD開発者用リンクが連携された時点_2/28(水)を指す。 
-   * 機能及びUIデザイン仕様が固まってなく、これから変更が生じる為
-      * 洗い出した内容を元にサンプルコードとして実装する画面を選別する。  
-      * 選別基準は、「議事録システム」チームで参考にできるUIデザインをコードで起こす。 
-
-### ◾️画面洗い出し
-* **要約と議事録作成画面**
-   * Step1.プロンプト選択画面※ → サンプルコード実装
-   * Step2.ファイルアップロード画面※　→ サンプルコード実装
-      * 時間指定エラー画面(ダイアログUI)※
-      * アップロードローディング中（ローディングUI）※
-   * Step3.要約・議事録完了画面　→ UI変更予定の為、実装しない。 
-* **プレビュー画面**　→ UI変更予定の為、実装しない。 
-   * マウスオーバーで吹き出しUI（余裕があれば実装したい感あり） 
-* **履歴一覧画面**
-   * 一覧表示（Table UI）※→　サンプルコード実装
-   * 要約の変更画面（ダイアログUI）※　→ 再作成画面となる
-   * 検索機能は削除予定の為、実装しない。
-* **プロンプト一覧画面**
-   * 一覧表示（Table UI）※→　サンプルコード実装
-   * 新規プロンプト作成画面（ダイアログUI）※ 
-* **学習データ提供画面**　→ 機能としてペンディング及び検討状態の為、実装しない。
-* **ご利用にあたって画面**※
-   * テキスト表示　→ サンプルコード実装
-
-→ 使用するUI調べる。3/5(火)時点_選別した10画面(ダイアログ画面含む。)※実装進めてみて前後する可能性有り。
-
-## 「SCRIBE ASSIST」サンプルコード画面
-### ◾️UIサンプルコード実装画面
-
-| No.  | 作成画面|デザイン要素|作業状況|画面遷移| デレクトリ |
-| ------------- | ------------- | ------------- | ------------- |------------- |-------------|
-| 1 |要約と議事録作成画面  |layout,text,button,icons  |○|○|src/routes/home/+page.svelte|
-| 2 |Step1.プロンプト選択画面   |layout,input,select,button,text  |○|○|src/routes/step1/+page.svelte|
-| 3 |Step2.ファイルアップロード画面  |layout,input,button,text  |○|○|src/routes/step2/+page.svelte| 
-| 4 |アップロードローディング中画面   |layout,input,loading,button,text,icons  |○|-|src/routes/loading/+page.svelte|
-| 5 |時間指定エラー画面 |dialog,text,icons  |○|-|src/routes/step2/+page.svelte| 
-| 6 |履歴一覧画面  |layout,table,text,icons  |○|○|src/routes/historyList/+page.svelte| 
-| 7 |要約の変更画面  |dialog,input,select,button,text  |○|-|src/routes/historyList/+page.svelte|  
-| 8 |プロンプト一覧画面  |layout,table,text,icons |○|○|src/routes/promptList/+page.svelte|  
-| 9 |新規プロンプト作成画面 |dialog,input,select,button,text   |○|-|src/routes/promptList/+page.svelte|  
-| 10 |ご利用にあたって画面 |layout,text,icons,border  |○|○|src/routes/about/+page.svelte| 
-
-* コード実装方針について
-   * UIデザインのスタイリングは、可能な限りそのまま使用できる状態に実装する。 
-   * 部品として再利用できるように実装する。
-      * コメントの記載は、利用する側がわかりやすく書けるようにする。 
-   * 改修コストを抑える観点から動きは最低限に実装する。
-      * データの取り扱い、バインディングや動きの確認にコストを要する為
-      * イベント発火は、on:clickメソッドに統一させて画面遷移実装時、まとめて対応を行う。
-   * スタイリングした画面作成を優先して実装する。
-
-### ◾️コードリファクタリング
-* UIサンプルコードのリファクタリングを行う。 → 3/15(金)対応完了。
-* 阿久津さんからデザイン修正依頼があれば、コード修正対応を行う。　
-
-→ 3/18(月)現段階でデザイン修正が発生していない。[来週仕様について](https://credit-saison.slack.com/archives/C058TPMRMJS/p1710724324950779?thread_ts=1709017211.898719&cid=C058TPMRMJS)打ち合わせ予定とのこと。
-
-| No.  | 作成画面|デレクトリ |リファクタリング状況|
-| ------------- | ------------- | ------------- | ------------- |
-| 1 |要約と議事録作成画面  |src/routes/home/+page.svelte|○|
-| 2 |Step1.プロンプト選択画面   |src/routes/step1/+page.svelte|○|
-| 3 |Step2.ファイルアップロード画面  |src/routes/step2/+page.svelte|○|
-| 4 |アップロードローディング中画面   |src/routes/loading/+page.svelte削除、src/routes/step2/+page.svelteへ移植|○|
-| 5 |時間指定エラー画面 |src/routes/step2/+page.svelte|○| 
-| 6 |履歴一覧画面  |src/routes/historyList/+page.svelte|○|
-| 7 |要約の変更画面  |src/routes/historyList/+page.svelte|○|  
-| 8 |プロンプト一覧画面  |src/routes/promptList/+page.svelte|○|  
-| 9 |新規プロンプト作成画面 |src/routes/promptList/+page.svelte|○|  
-| 10 |ご利用にあたって画面 |src/routes/about/+page.svelte|○|
-| 11 |未作成ページお知らせ画面 |src/routes/notyet/+page.svelte|○|
-   
-* リファクタリング観点について
-   * 反映されないコード、必要ないコード、重複するコードは削除する。
-   * 使う技術は統一させる。
-   * TailwindCSSクラスのスタイリングの順番を統一させる。
-      * Flex&Grid、Spacing、Sizing、Typography(Font,Text)、Backgrounds
-   * リファクタリングするブランチは、#UIsampleCode ブランチを再利用する。 
-
-→ 上記のコードリファクタリング対応を3/15(金)時点完了した為、3/18(月)阿久津さんへデザイン修正確認しつつ、動きの見直しをどうするか考える。
 
 ## 連携事項 
 ### **MEMO**
